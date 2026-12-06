@@ -1,23 +1,22 @@
 [
  {
   "id": "lg-oled-g5",
-  "texte": "Les quatre tests lus ont porté sur le 65 pouces. Multiplayer.it précise que le gain de luminosité de la nouvelle dalle concerne les tailles à partir de 55 pouces, seuls les 48 et 97 pouces en étant privés, ce que What Hi-Fi? confirme pour ces deux tailles. La luminosité est le grand progrès : environ 2 300 nits sur une fenêtre de 10 % chez L&B Tech, 2 268 chez Multiplayer.it, 2 200 en mode calibré chez FlatpanelsHD, qui mesure aussi 360 nits en plein écran, soit 50 % de plus que la G4.\n\nPour le jeu, les quatre HDMI 2.1 et la VRR jusqu'à 165 Hz sont salués, avec une latence d'environ 10 ms à 60 Hz (L&B Tech, FlatpanelsHD). Multiplayer.it note une luminosité réduite en mode Jeu et met en garde contre le marquage en usage PC prolongé. FlatpanelsHD juge les reflets bien maîtrisés, Multiplayer.it seulement correctement pour les reflets directs.\n\nRéserves communes : des bandes sur certains dégradés (L&B Tech, FlatpanelsHD), un son en retrait de l'image et l'absence de DTS, d'où le conseil d'ajouter une barre de son (What Hi-Fi?, FlatpanelsHD), et des publicités dans webOS selon FlatpanelsHD. Pour qui veut une image OLED très lumineuse et prévoit un système audio séparé.",
   "sources": [
-   "L&B Tech",
-   "Multiplayer.it",
-   "What Hi-Fi?",
-   "FlatpanelsHD"
-  ]
+   "TechRadar",
+   "01net",
+   "What Hi-Fi?"
+  ],
+  "texte": "Les trois tests lus portent sur la version 65 pouces, pas sur le 55 pouces de cette fiche ; What Hi-Fi? précise que le 55 pouces reçoit bien la nouvelle dalle Primary RGB Tandem, contrairement aux 48 et 97 pouces. La luminosité revient dans chaque test : TechRadar mesure 2 268 nits sur une fenêtre de 10 % en mode Filmmaker et 01net 2 340 cd/m², assez pour regarder dans une pièce éclairée sans perdre les détails sombres. Côté couleurs, TechRadar relève un Delta-E moyen de 1,2 et 01net de 3,46 en réglage d'usine, ce dernier signalant aussi un léger banding sur certains dégradés sombres.\n\nPour le jeu, les quatre ports HDMI 2.1 acceptent la 4K à 165 Hz avec VRR, G-Sync et FreeSync Premium, et TechRadar mesure 9,2 ms de latence en mode Boost. La postérisation en Dolby Vision diffusé en streaming, constatée au lancement, a été corrigée par une mise à jour logicielle selon What Hi-Fi?.\n\nLe son 4.2 de 60 W déçoit davantage : dialogues ternes dans les films pour What Hi-Fi?, manque de basses profondes pour 01net, et les deux conseillent d'ajouter une barre de son. Il faut aussi composer avec l'absence de HDR10+ et de DTS, une bannière publicitaire en haut de l'accueil webOS et une télécommande privée de touche de sélection des entrées."
  },
  {
   "id": "samsung-qn90f-50",
-  "texte": "Aucun des tests lus ne porte sur le 50 pouces : le Labo Fnac a évalué le 43 pouces, Clubic et L&B Tech le 65, Android Headlines le 75. Clubic précise que le 50 pouces garde une dalle 120 Hz, sans les fréquences plus élevées des 55 pouces et plus, alors que le 43 pouces descend à 60 Hz avec un rétroéclairage moins dense.\n\nLe traitement anti-reflets fait l'unanimité : Clubic le juge utilisable en plein jour près d'une baie vitrée, L&B Tech ne voit plus le reflet de la fenêtre et Android Headlines le trouve décisif dans un salon ensoleillé. La luminosité est forte : 2 672 cd/m² en HDR sur 10 % de l'écran chez Clubic, environ 2 500 nits chez L&B Tech. Clubic et L&B Tech relèvent un léger halo autour des zones claires en conditions extrêmes.\n\nLes angles de vision divisent : Clubic les trouve nettement meilleurs que ceux des dalles VA classiques, le Labo Fnac un peu serrés et L&B Tech limités à 45°. Pas de Dolby Vision (Clubic, Android Headlines). En jeu, Clubic mesure 9,6 ms de latence en mode Jeu. À considérer pour un salon lumineux.",
   "sources": [
-   "Labo Fnac",
-   "Clubic",
-   "Android Headlines",
-   "L&B Tech"
-  ]
+   "TechRadar",
+   "RTings",
+   "Les Numériques",
+   "Clubic"
+  ],
+  "texte": "Aucun des tests lus ne porte sur le 50 pouces : Les Numériques, Clubic et TechRadar ont mesuré un 65 pouces, RTings un 75 pouces. RTings précise que le 50\" se passe du traitement Neo Quantum HDR+ des grandes tailles, qu'il sera donc probablement moins lumineux et moins coloré, et qu'il n'a qu'un son 2.2 de 40 W. Clubic ajoute qu'il conserve une dalle 120 Hz, sans les fréquences supérieures réservées aux versions de 55 pouces et plus.\n\nSur ces grands modèles, le filtre antireflet convainc les quatre rédactions : Les Numériques mesure une réflectance de 8 %, et TechRadar n'a constaté aucun reflet sous l'éclairage de sa pièce. Le pic HDR sur fenêtre de 10 % atteint 2 630 cd/m² chez Les Numériques et 2 672 cd/m² chez Clubic, et la latence en jeu tourne autour de 10 ms. En revanche, RTings trouve les couleurs plus ternes en pièce très éclairée, et Clubic note des noirs un peu moins profonds face à un reflet direct.\n\nLes angles de vision divisent : Les Numériques les juge limités, avec des halos très visibles de côté, quand Clubic, TechRadar et RTings les trouvent larges pour un écran LCD. RTings relève aussi davantage de blooming en mode Jeu. Le Dolby Vision manque toujours, et Les Numériques décrit un son plat et pauvre en graves : prévoyez une barre de son si l'audio compte pour vous."
  },
  {
   "id": "sony-bravia-3-55",
@@ -65,13 +64,13 @@
  },
  {
   "id": "lg-oled-c5-48",
-  "texte": "Sept médias notent l'OLED C5, pour une moyenne de 8,2/10. ComputerHoy se montre le plus enthousiaste avec 9,4 ; RTings, PhonAndroid, Chip.de, Trusted Reviews, Clubic.com et IGN s'accordent tous sur 8. Aucun avis négatif : l'écart entre les notes extrêmes est de 1,4 point, et la presse converge nettement. Les tests portent sur la série C5 ; le prix suivi est celui du 48 pouces.\n\nLes tests recensés retiennent un rapport de contraste quasi infini, des noirs parfaits sans halo, un angle de vision très large et des couleurs vibrantes, réalistes et précises. Côté réserves : un HDR10 avec un contour inhabituel dans les scènes sombres, une dalle assez réfléchissante, des sources lumineuses directes visibles à l'écran et une classe énergétique F.",
   "sources": [
-   "ComputerHoy",
+   "Chip.de",
    "RTings",
    "Clubic",
-   "IGN"
-  ]
+   "FlatpanelsHD"
+  ],
+  "texte": "Aucun des tests lus ne porte sur le 48 pouces. Chip.de a mesuré le 42 pouces, la taille la plus proche : environ 865 cd/m² en mode cinéma et 1 144 cd/m² en mode dynamique, 98,2 % de l'espace DCI-P3, 13 ms de latence en jeu et seulement de légers doubles contours en mouvement. RTings, Clubic et FlatpanelsHD ont testé le 65 pouces, et RTings précise que les 42 et 48 pouces n'ont pas le Brightness Booster, donc qu'ils montent moins haut en luminosité.\n\nSur ce 65 pouces, Clubic relève une calibration d'usine très juste en mode Filmmaker et 13,1 ms d'input lag ; FlatpanelsHD mesure environ 1 200 nits en HDR sur petite fenêtre mais près de 200 nits en plein écran, avec un écart minime par rapport au C4. Quatre ports HDMI 2.1, VRR et 144 Hz : les trois médias le jugent adapté au jeu sur console comme sur PC.\n\nLes points faibles reviennent d'un test à l'autre : pas de HDR10+, plus de DTS selon FlatpanelsHD et RTings, des reflets nets face à une fenêtre ou une lampe, et des publicités dans webOS, désactivables d'après FlatpanelsHD. Ce dernier note aussi des ombres un peu bouchées en HDR10, Chip.de près de 100 W consommés en HDR sur le 42 pouces, et RTings un risque de marquage avec des éléments fixes."
  },
  {
   "id": "samsung-s90f-42",
@@ -103,11 +102,12 @@
  {
   "id": "samsung-s90f-65",
   "sources": [
-   "Clubic",
-   "Tom's Guide",
-   "PhonAndroid"
+   "Labo Fnac",
+   "Frandroid",
+   "PhonAndroid",
+   "RTings"
   ],
-  "texte": "Sur la version 65 pouces, Clubic.com, Tom's Guide et PhonAndroid dressent un portrait voisin. Clubic.com décrit une image équilibrée, avec des noirs profonds, du détail dans les ombres et un mode Filmmaker très bien étalonné d'usine ; le pic mesuré avoisine 1 424 cd/m² sur une fenêtre de 10 %. Tom's Guide juge le contraste et le volume colorimétrique très bons, avec une luminosité SDR supérieure à celle du LG C5 et un HDR à peu près au même niveau.\n\nLes réserves se recoupent aussi. Le Dolby Vision manque, ce que les trois tests soulignent. La dalle brillante renvoie la lumière directe : Tom's Guide évoque des difficultés en plein jour, Clubic.com un léger reflet violacé en pièce claire. Le son est jugé moyen, avec peu de graves. Pour le jeu, la fluidité est saluée (144 Hz, VRR, latence d'environ 9 ms). PhonAndroid regrette enfin une télécommande sans rétroéclairage et un pied central peu compatible avec une barre de son."
+  "texte": "Les quatre tests lus portent sur le 65 pouces, et ce détail compte : selon Frandroid et PhonAndroid, c'est la seule diagonale de la série dotée d'une dalle QD-OLED, les autres tailles recevant une dalle W-OLED. Leurs constats ne valent donc pas pour les autres formats. En mode Filmmaker, Frandroid a mesuré un Delta E moyen de 1,39 en SDR et 1,33 en HDR, un pic de 1 493 cd/m² sur 10 % de l'écran et 291 cd/m² en plein écran. Le Labo Fnac relève une dalle uniforme, des angles de vision larges et des couleurs justes, mais une échelle de gris un peu hésitante.\n\nPhonAndroid prévient que le mode d'optimisation IA actif par défaut modifie les couleurs : passez en Filmmaker. Ni Dolby Vision ni DTS, rappelle RTings. La dalle brillante, sans le filtre antireflet du S95F, divise : Frandroid la juge nettement sensible aux reflets et la conseille pour une pièce sombre, quand PhonAndroid et RTings trouvent les reflets bien contenus ; RTings note que les noirs tirent vers le gris en pièce éclairée.\n\nPour le jeu, les quatre HDMI 2.1 gèrent la 4K à 144 Hz, le VRR et l'ALLM, avec 9,3 ms de retard mesurés par Frandroid. Le son 2.1 de 40 W suffit pour la télévision selon PhonAndroid, Frandroid le trouvant court en basses dans l'action. PhonAndroid regrette la télécommande non rétroéclairée, le compte Samsung obligatoire, la publicité dans Tizen et la prise de contrôle forcée des appareils HDMI."
  },
  {
   "id": "samsung-qn80f-65",
@@ -164,12 +164,12 @@
  {
   "id": "sonos-beam-ultra",
   "sources": [
-   "TechRadar",
-   "Engadget",
-   "Journal du Geek",
-   "SoundGuys"
+   "Les Numériques",
+   "01net",
+   "SoundGuys",
+   "RTings"
   ],
-  "texte": "La Beam Ultra de Sonos est la barre de son la mieux notée de la sélection : sept médias l'ont testée et six donnent une note, pour 8,7/10 de moyenne. TechRadar lui attribue 10, Engadget et Journal du Geek 9, SoundGuys, 01net et Absolute Geeks 8. Les Numériques l'a aussi testée sans note chiffrée.\\n\\nLes avis louent des effets Dolby Atmos convaincants grâce aux haut-parleurs orientés vers le haut, des dialogues très clairs et un format compact et soigné, aussi bon pour la musique que pour les films. Ils regrettent un prix élevé, l'absence de passage HDMI et l'abandon du DTS:X."
+  "texte": "Avec deux tweeters orientés vers le plafond et quatre woofers, la Beam Ultra passe à une configuration 7.1.2. Les Numériques relève une extension jusqu'à 45 Hz environ, rare pour ce gabarit, mais trouve le grave un peu ronronnant en sortie de boîte. 01net, qui l'a testée dans une pièce d'un peu moins de 30 m², juge qu'elle se passe de caisson dans un salon moyen, et SoundGuys arrive à la même conclusion dans un appartement. RTings nuance : le grave profond reste en deçà des modèles livrés avec caisson.\n\nLa scène latérale déborde largement de la barre, alors que la hauteur Atmos demeure modeste selon trois des tests. Les voix ressortent nettement grâce au canal central et à l'amélioration des dialogues réglable sur quatre niveaux, même si Les Numériques les a parfois trouvées couvertes par les basses dans les scènes chargées, et RTings un peu artificielles en Atmos. En musique, 01net et RTings décrivent un rendu centré sur les médiums, aux aigus légèrement en retrait.\n\nVérifiez que votre téléviseur dispose d'une prise HDMI eARC : la barre n'a ni entrée HDMI pour faire passer une console, ni télécommande, ne décode pas le DTS:X et ne gère pas Alexa. L'adaptateur optique n'est plus fourni."
  },
  {
   "id": "samsung-hw-qs700f",

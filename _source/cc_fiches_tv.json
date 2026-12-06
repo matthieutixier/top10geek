@@ -29,7 +29,8 @@
     "note10": 10.0,
     "origine": "bloc",
     "date": "27/05/2025",
-    "url": "https://www.lbtechreviews.com/test/tv/lg-oled-g5-oled65g5"
+    "url": "https://www.lbtechreviews.com/test/tv/lg-oled-g5-oled65g5",
+    "verifie": "06/12/2026"
    },
    {
     "media": "FlatpanelsHD",
@@ -141,17 +142,23 @@
    },
    {
     "media": "PhonAndroid",
-    "note10": 8.0,
+    "note10": 9.0,
     "origine": "bloc",
     "date": "11/06/2025",
-    "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html"
+    "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 9.0,
     "origine": "bloc",
     "date": "13/06/2025",
-    "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164"
+    "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Trusted Reviews",
@@ -368,10 +375,13 @@
    },
    {
     "media": "ZTGD",
-    "note10": 8.0,
+    "note10": 8.5,
     "origine": "bloc",
     "date": "28/08/2025",
-    "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/"
+    "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
+    "avant": 8.5,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Les Numériques",
@@ -431,7 +441,8 @@
     "note10": 8.0,
     "origine": "bloc",
     "date": "02/04/2026",
-    "url": "https://www.phonandroid.com/test-hisense-u7q-pro.html"
+    "url": "https://www.phonandroid.com/test-hisense-u7q-pro.html",
+    "verifie": "06/12/2026"
    }
   ],
   "pros": [
@@ -560,10 +571,13 @@
    },
    {
     "media": "PhonAndroid",
-    "note10": 6.0,
+    "note10": 7.0,
     "origine": "bloc",
     "date": "11/11/2025",
-    "url": "https://www.phonandroid.com/test-sony-bravia-3.html"
+    "url": "https://www.phonandroid.com/test-sony-bravia-3.html",
+    "avant": 7.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "What Hi-Fi?",
@@ -604,10 +618,13 @@
   "tests": [
    {
     "media": "RTings",
-    "note10": 7.0,
+    "note10": 7.1,
     "origine": "bloc",
     "date": "16/07/2025",
-    "url": "https://www.rtings.com/tv/reviews/samsung/qn80f"
+    "url": "https://www.rtings.com/tv/reviews/samsung/qn80f",
+    "avant": 7.1,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "RTings",
@@ -796,10 +813,13 @@
    },
    {
     "media": "PhonAndroid",
-    "note10": 8.0,
+    "note10": 9.0,
     "origine": "bloc",
     "date": "13/10/2025",
-    "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html"
+    "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
+    "avant": 9.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Labo Fnac",
@@ -836,10 +856,13 @@
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.8,
     "origine": "bloc",
     "date": "02/03/2026",
-    "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html"
+    "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
+    "avant": 8.8,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    }
   ],
   "pros": [
@@ -887,7 +910,8 @@
     "note10": 8.0,
     "origine": "bloc",
     "date": "22/10/2025",
-    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/tcl-p7k-review"
+    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/tcl-p7k-review",
+    "verifie": "06/12/2026"
    },
    {
     "media": "What Hi-Fi?",
@@ -939,7 +963,8 @@
     "note10": 6.0,
     "origine": "bloc",
     "date": "19/11/2025",
-    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review"
+    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review",
+    "verifie": "06/12/2026"
    },
    {
     "media": "What Hi-Fi?",

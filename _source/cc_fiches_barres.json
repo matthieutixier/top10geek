@@ -107,17 +107,23 @@
    },
    {
     "media": "TechAeris",
-    "note10": 9.0,
+    "note10": null,
     "origine": "bloc",
     "date": "18/04/2025",
-    "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-hw-qs700f-review"
+    "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-hw-qs700f-review",
+    "avant": 9.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.8,
     "origine": "bloc",
     "date": "22/04/2025",
-    "url": "https://www.chip.de/test/Kleiner-Subwoofer-grosse-Wirkung-Samsung-HW-QS700F-im-Test_185931165.html"
+    "url": "https://www.chip.de/test/Kleiner-Subwoofer-grosse-Wirkung-Samsung-HW-QS700F-im-Test_185931165.html",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "RTings",
@@ -160,10 +166,13 @@
   "tests": [
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.2,
     "origine": "bloc",
     "date": "15/04/2026",
-    "url": "https://www.chip.de/test/Sony-Theatre-Bar-7-im-Test_186873888.html"
+    "url": "https://www.chip.de/test/Sony-Theatre-Bar-7-im-Test_186873888.html",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Chip.de",
@@ -177,7 +186,8 @@
     "note10": 8.0,
     "origine": "bloc",
     "date": "11/09/2026",
-    "url": "https://www.gadgetbridge.com/sony-bravia-theatre-bar-7-sub-8-and-rear-8-review-small-soundbar-system-big-cinema-audio/"
+    "url": "https://www.gadgetbridge.com/sony-bravia-theatre-bar-7-sub-8-and-rear-8-review-small-soundbar-system-big-cinema-audio/",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Clubic",
@@ -250,10 +260,13 @@
    },
    {
     "media": "Kopfhörer",
-    "note10": 8.0,
+    "note10": 8.2,
     "origine": "bloc",
     "date": "31/01/2026",
-    "url": "https://www.kopfhoerer.de/test/jbl-bar-300mk2/"
+    "url": "https://www.kopfhoerer.de/test/jbl-bar-300mk2/",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    }
   ],
   "pros": [
@@ -282,10 +295,13 @@
   "tests": [
    {
     "media": "Kopfhörer",
-    "note10": 8.0,
+    "note10": 9.0,
     "origine": "bloc",
     "date": "09/02/2026",
-    "url": "https://www.kopfhoerer.de/test/tcl-q65h/"
+    "url": "https://www.kopfhoerer.de/test/tcl-q65h/",
+    "avant": 8.0,
+    "corrige": "06/12/2026",
+    "verifie": "06/12/2026"
    },
    {
     "media": "Clubic",
