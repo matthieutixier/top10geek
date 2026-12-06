@@ -1,0 +1,791 @@
+diff --git a/_source/catalog_imprimantes.py b/_source/catalog_imprimantes.py
+index ea548746..e0208254 100644
+--- a/_source/catalog_imprimantes.py
++++ b/_source/catalog_imprimantes.py
+@@ -367,7 +367,7 @@ IMP["canon-selphy-qx20"] = E("i-photo", "Canon Selphy QX20", "Imprimante photo d
+     ("Sublimation thermique", "Mini tirages"),
+     [("Labo Fnac", 10.0, "https://leclaireur.fnac.com/test/580989-test-canon-selphy-qx20-une-imprimante-photo-portable-efficace-et-polyvalente/"),
+      ("Actualidad Gadget", 6, "https://www.actualidadgadget.com/canon-selphy-qx20-imprime-tus-fotos-donde-y-cuando-quieras-review/"),
+-     (RT, 5, "https://www.rtings.com/printer/reviews/canon/selphy-qx20"),
++     (RT, 5.2, "https://www.rtings.com/printer/reviews/canon/selphy-qx20"),
+      ta("canon-selphy-qx-20", 190498),
+      ("Digital Trends", 9.0, "https://www.digitaltrends.com/computing/canon-selphy-qx20-review/")],
+     "B0DG8LFP8V", "Canon SELPHY QX20 Imprimante Photo Portable Mini Sublimation 100 Ans", 107.50,
+@@ -379,7 +379,7 @@ IMP["fujifilm-instax-link-wide"] = E("i-photo", "Fujifilm Instax Link Wide", "Im
+     ["Coût par photo élevé", "Recharge en micro-USB"],
+     ("Instantané (film)", "Tirages Instax Wide"),
+     [("01net", 8, "https://www.01net.com/tests/test-fujifilm-instax-link-wide-enfin-une-imprimante-nomade-pour-imprimer-vos-photos-en-version-instantanee-large-6689.html"),
+-     (RT, 5, "https://www.rtings.com/printer/reviews/fujifilm/instax-link-wide"),
++     (RT, 5.2, "https://www.rtings.com/printer/reviews/fujifilm/instax-link-wide"),
+      ("Les Numériques", 9.0, "https://www.lesnumeriques.com/imprimante-photo-portable/fujifilm-instax-link-wide-p65671/test.html"),
+      ta("fujifilm-instax-link-wide", 154016)],
+     "B00JOBFVMI", "Instax Wide Link Gray", 125.16,
+@@ -433,7 +433,7 @@ IMP["epson-et-8550"] = E("i-photo", "Epson EcoTank Photo ET-8550", "Multifonctio
+     ["Prix d'achat élevé", "Pas de chargeur de documents"],
+     ("Jet d'encre à réservoirs (6 encres)", "Impression A3+ · copie · scan"),
+     [("PC Magazin", 9.6, "https://www.pc-magazin.de/testbericht/epson-ecotank-et-8550-tintenstrahldrucker-a3-test-review-3204305.html"),
+-     (RT, 8, "https://www.rtings.com/printer/reviews/epson/ecotank-photo-et-8550"),
++     (RT, 9.0, "https://www.rtings.com/printer/reviews/epson/ecotank-photo-et-8550"),
+      ("Gear Diary", None, "https://geardiary.com/2026/08/04/epson-ecotank-photo-et-8550-review/")],
+     "B08Y98MLMG", "Imprimante photo A3+ EcoTank ET-8550 avec réservoir d'encre et Wi-Fi", 583.32,
+     "Vous êtes photographe amateur exigeant et imprimez beaucoup, y compris en grand format.",
+diff --git a/_source/data.json b/_source/data.json
+index 2cdc08a6..c95ffdd9 100644
+--- a/_source/data.json
++++ b/_source/data.json
+@@ -1,5 +1,5 @@
+ {
+- "date": "20/11/2026",
++ "date": "06/12/2026",
+  "items": {
+   "zenbook-a14": {
+    "cat": "bureau",
+@@ -17500,15 +17500,23 @@
+     }
+    ],
+    "press": {
+-    "avg": null,
+-    "n": 0,
+-    "tests": 2,
++    "avg": 8.0,
++    "n": 1,
++    "tests": 4,
+     "scope": "modele",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
++     {
++      "src": "Clubic",
++      "score": 8.0,
++      "url": "https://www.clubic.com/test-produit-573186-test-de-l-imprimante-epson-ecotank-et-2876-un-modele-jet-d-encre-champion-du-cout-par-page.html",
++      "date": "2025-08-04",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
+      {
+       "src": "Que Choisir",
+       "score": null,
+@@ -17520,6 +17528,13 @@
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/epson-ecotank-et-2876/16/105076",
+       "date": "2024-06-11"
++     },
++     {
++      "src": "Which?",
++      "score": null,
++      "url": "https://www.which.co.uk/reviews/printers-and-ink/epson-ecotank-et-2876",
++      "date": "",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "30/10/2026"
+@@ -17552,7 +17567,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 355.73,
++     "price": 349.99,
+      "url": "https://www.amazon.fr/dp/B0FKNG3MZ7?tag=geekconcept-21",
+      "name": "Epson EcoTank ET-3950 Imprimante à Réservoirs D'Encre | Télétravail | Wi-FI | A4",
+      "cfg": "",
+@@ -17593,7 +17608,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 355.73,
++   "prix": 349.99,
+    "img": "epson-et-3950.webp",
+    "rating": null,
+    "nrev": 0
+@@ -17621,7 +17636,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 374.15,
++     "price": 349.98,
+      "url": "https://www.amazon.fr/dp/B0FKSZCLFX?tag=geekconcept-21",
+      "name": "Epson EcoTank ET-3956 Imprimante à Réservoirs D'Encre | Télétravail | Wi-FI | A4",
+      "cfg": "",
+@@ -17631,7 +17646,7 @@
+    "press": {
+     "avg": null,
+     "n": 0,
+-    "tests": 1,
++    "tests": 2,
+     "scope": "modele",
+     "src": [
+      "",
+@@ -17643,11 +17658,18 @@
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/epson-et-3956/16/125183",
+       "date": "2026-04-02"
++     },
++     {
++      "src": "Which?",
++      "score": null,
++      "url": "https://www.which.co.uk/reviews/printers-and-ink/epson-et-3956",
++      "date": "",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 374.15,
++   "prix": 349.98,
+    "img": "epson-et-3956.webp",
+    "rating": null,
+    "nrev": 0
+@@ -17675,7 +17697,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 299.99,
++     "price": 234.38,
+      "url": "https://www.amazon.fr/dp/B0H1JJP668?tag=geekconcept-21",
+      "name": "Epson EcoTank ET-4900 | Wi-FI et Ethernet | A4 | Impression, Copie, numérisation, fax",
+      "cfg": "",
+@@ -17707,7 +17729,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 299.99,
++   "prix": 234.38,
+    "img": "epson-et-4900.webp",
+    "rating": null,
+    "nrev": 0
+@@ -17804,7 +17826,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 633.8,
++     "price": 678.59,
+      "url": "https://www.amazon.fr/dp/B09GFV83QX?tag=geekconcept-21",
+      "name": "Imprimante multifonction A4 Wi-Fi EcoTank ET-4856 équipée de réservoirs d'encre",
+      "cfg": "",
+@@ -17864,7 +17886,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 633.8,
++   "prix": 678.59,
+    "img": "epson-et-4856.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -18035,7 +18057,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 99.56,
++     "price": 109.99,
+      "url": "https://www.amazon.fr/dp/B0FFVQW7RZ?tag=geekconcept-21",
+      "name": "Brother HL-L1240W Imprimante Laser Monochrome A4 compacte et Facile à Utiliser",
+      "cfg": "",
+@@ -18067,7 +18089,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 99.56,
++   "prix": 109.99,
+    "img": "brother-hl-l1240w.webp",
+    "rating": null,
+    "nrev": 0
+@@ -18373,7 +18395,8 @@
+       "src": "Test-Achats",
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/brother-mfc-l2960dw/16/111565",
+-      "date": ""
++      "date": "2024-12-11",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Which?",
+@@ -18472,7 +18495,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 269.95,
++     "price": 221.91,
+      "url": "https://www.amazon.fr/dp/B0FXN9CCVY?tag=geekconcept-21",
+      "name": "Canon i-SENSYS LBP243dw II – Imprimante Laser Noir et Blanc sans Fil",
+      "cfg": "",
+@@ -18510,7 +18533,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 269.95,
++   "prix": 221.91,
+    "img": "canon-lbp243dw-ii.webp",
+    "rating": null,
+    "nrev": 0
+@@ -18538,7 +18561,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 152.22,
++     "price": 156.64,
+      "url": "https://www.amazon.fr/dp/B08XNJ23VY?tag=geekconcept-21",
+      "name": "HP LaserJet M234dw, 6GW99F, Imprimante Multifonction A4, Recto/Verso Automatique Noir et Blanc",
+      "cfg": "",
+@@ -18546,15 +18569,23 @@
+     }
+    ],
+    "press": {
+-    "avg": null,
+-    "n": 0,
+-    "tests": 2,
++    "avg": 8.0,
++    "n": 1,
++    "tests": 4,
+     "scope": "gamme",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
++     {
++      "src": "PC Guide",
++      "score": 8.0,
++      "url": "https://www.pcguide.com/printer/review/hp-laserjet-mfp-m234dw/",
++      "date": "2026-01-19",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
+      {
+       "src": "RTINGS",
+       "score": null,
+@@ -18566,11 +18597,18 @@
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/hp-laserjet-mfp-m234d/16/114855",
+       "date": ""
++     },
++     {
++      "src": "c't",
++      "score": null,
++      "url": "https://www.ct.nl/reviews/hp-laserjet-m234dw-review/",
++      "date": "2025-11-27",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 152.22,
++   "prix": 156.64,
+    "img": "hp-laserjet-m234dw.webp",
+    "rating": null,
+    "nrev": 0
+@@ -18598,7 +18636,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 389.99,
++     "price": 373.99,
+      "url": "https://www.amazon.fr/dp/B0CJ9H2S7X?tag=geekconcept-21",
+      "name": "Brother MFC-L3760CDW - Imprimante Laser Couleur Multifonction (Impression/Scan/Copie/Fax)",
+      "cfg": "",
+@@ -18634,10 +18672,20 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 389.99,
++   "prix": 373.99,
+    "img": "brother-mfc-l3760cdw.webp",
+    "rating": null,
+-   "nrev": 0
++   "nrev": 0,
++   "synthese": {
++    "texte": "Les deux tests lus s'accordent sur l'essentiel : le Brother MFC-L3760CDW est un multifonction laser couleur complet pour un petit bureau, avec chargeur de documents, impression recto-verso automatique et écran tactile simple à utiliser. Chip.de souligne un texte très net et des graphiques soignés, et les deux médias le trouvent discret en fonctionnement.\n\nLes avis divergent sur le coût d'usage. Chip.de juge les frais d'impression acceptables dans ses mesures, alors que Trusted Reviews les estime trop élevés avec les toners achetés à l'unité et conseille de regarder l'abonnement EcoPro de Brother. Trusted Reviews regrette aussi que les toners fournis aient une faible capacité.\n\nLimites relevées : le scanner ne numérise pas automatiquement les deux faces d'un original, les photos et les copies couleur restent moyennes selon Chip.de, le papier épais (au-delà de 163 g/m²) n'est pas accepté et l'appareil pèse une vingtaine de kilos. Il convient à un bureau qui imprime surtout des documents et veut copier, scanner et faxer avec la même machine, moins à qui imprime des photos.",
++    "date": "2026-12-06",
++    "n": 2,
++    "tests": 2,
++    "sources": [
++     "Chip.de",
++     "Trusted Reviews"
++    ]
++   }
+   },
+   "brother-hl-l3220cwe": {
+    "cat": "i-laser-couleur",
+@@ -18919,7 +18967,7 @@
+    "press": {
+     "avg": null,
+     "n": 0,
+-    "tests": 1,
++    "tests": 2,
+     "scope": "modele",
+     "src": [
+      "",
+@@ -18931,6 +18979,13 @@
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/canon-i-sensys-mf664cdw/16/125181",
+       "date": "2026-04-02"
++     },
++     {
++      "src": "Which?",
++      "score": null,
++      "url": "https://www.which.co.uk/reviews/printers-and-ink/canon-i-sensys-mf664cdw",
++      "date": "",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "30/10/2026"
+@@ -18971,15 +19026,31 @@
+     }
+    ],
+    "press": {
+-    "avg": null,
+-    "n": 0,
+-    "tests": 1,
++    "avg": 8.0,
++    "n": 2,
++    "tests": 3,
+     "scope": "modele",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
++     {
++      "src": "PCMag",
++      "score": 8.0,
++      "url": "https://uk.pcmag.com/printers/164281/xerox-c320",
++      "date": "2026-04-07",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
++     {
++      "src": "TechRadar",
++      "score": 8.0,
++      "url": "https://www.techradar.com/pro/xerox-c320-laser-printer-review",
++      "date": "2025-10-20",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
+      {
+       "src": "Test-Achats",
+       "score": null,
+@@ -18992,7 +19063,17 @@
+    "prix": 326.18,
+    "img": "xerox-c320.webp",
+    "rating": null,
+-   "nrev": 0
++   "nrev": 0,
++   "synthese": {
++    "texte": "PCMag et TechRadar décrivent le Xerox C320 comme une imprimante laser couleur sans scanner, pensée pour de gros volumes : port USB en façade pour imprimer depuis une clé, écran tactile de 2,8 pouces, Wi-Fi et Ethernet, et un tiroir papier supplémentaire en option. Les deux médias saluent la qualité d'impression, PCMag pour un texte excellent, TechRadar pour des couleurs vives qui l'ont convaincu.\n\nIls divergent sur la rapidité : TechRadar met en avant un recto-verso rapide, tandis que PCMag le trouve moins vif sur les documents chargés en graphiques que sur le texte. PCMag relève aussi un coût des toners couleur un peu élevé face à ses concurrents, et TechRadar des toners de démarrage peu remplis.\n\nAutres limites : TechRadar trouve la construction peu robuste, avec des trappes et des cartouches qui se libèrent trop facilement, et note que l'appareil n'aime pas le papier épais ; le bac principal de 250 feuilles n'est complété que par une fente feuille à feuille. Il convient à un petit bureau qui imprime beaucoup de documents, moins à qui multiplie les pages en couleur.",
++    "date": "2026-12-06",
++    "n": 2,
++    "tests": 3,
++    "sources": [
++     "PCMag",
++     "TechRadar"
++    ]
++   }
+   },
+   "hp-color-laserjet-pro-3202dw": {
+    "cat": "i-laser-couleur",
+@@ -19132,7 +19213,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 168.58,
++     "price": 179.99,
+      "url": "https://www.amazon.fr/dp/B0DZDXF47Q?tag=geekconcept-21",
+      "name": "Canon SELPHY CP1500 Imprimante Photo Portable WiFi + Ensemble de Papier",
+      "cfg": "",
+@@ -19233,7 +19314,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 128.9,
++     "price": 109.0,
+      "url": "https://www.amazon.fr/dp/B0DG8LFP8V?tag=geekconcept-21",
+      "name": "Canon SELPHY QX20 Imprimante Photo Portable Mini Sublimation 100 Ans",
+      "cfg": "",
+@@ -19241,7 +19322,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.5,
++    "avg": 7.55,
+     "n": 4,
+     "tests": 5,
+     "scope": "modele",
+@@ -19276,9 +19357,12 @@
+      },
+      {
+       "src": "RTINGS",
+-      "score": 5.0,
++      "score": 5.2,
+       "url": "https://www.rtings.com/printer/reviews/canon/selphy-qx20",
+-      "date": "2025-02-28"
++      "date": "2025-02-28",
++      "avant": 5.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Test-Achats",
+@@ -19288,7 +19372,7 @@
+      }
+     ]
+    },
+-   "prix": 128.9,
++   "prix": 109.0,
+    "img": "canon-selphy-qx20.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -19327,7 +19411,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 109.0,
++     "price": 99.99,
+      "url": "https://www.amazon.fr/dp/B00JOBFVMI?tag=geekconcept-21",
+      "name": "Instax Wide Link Gray",
+      "cfg": "",
+@@ -19335,7 +19419,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.333333333333333,
++    "avg": 7.3999999999999995,
+     "n": 3,
+     "tests": 4,
+     "scope": "modele",
+@@ -19361,9 +19445,12 @@
+      },
+      {
+       "src": "RTINGS",
+-      "score": 5.0,
++      "score": 5.2,
+       "url": "https://www.rtings.com/printer/reviews/fujifilm/instax-link-wide",
+-      "date": "2024-09-30"
++      "date": "2024-09-30",
++      "avant": 5.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Test-Achats",
+@@ -19373,7 +19460,7 @@
+      }
+     ]
+    },
+-   "prix": 109.0,
++   "prix": 99.99,
+    "img": "fujifilm-instax-link-wide.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -19412,7 +19499,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 113.25,
++     "price": 99.9,
+      "url": "https://www.amazon.fr/dp/B0DB8SQSRH?tag=geekconcept-21",
+      "name": "instax Mini Link 3 imprimante Photo pour Smartphone Blanc Argile",
+      "cfg": "",
+@@ -19420,15 +19507,23 @@
+     }
+    ],
+    "press": {
+-    "avg": null,
+-    "n": 0,
+-    "tests": 2,
++    "avg": 8.0,
++    "n": 1,
++    "tests": 3,
+     "scope": "modele",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
++     {
++      "src": "PCMag",
++      "score": 8.0,
++      "url": "https://www.pcmag.com/reviews/fujifilm-instax-mini-link-3",
++      "date": "2024-08-14",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
+      {
+       "src": "RTINGS",
+       "score": null,
+@@ -19444,7 +19539,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 113.25,
++   "prix": 99.9,
+    "img": "fujifilm-instax-mini-link-3.webp",
+    "rating": null,
+    "nrev": 0
+@@ -19472,7 +19567,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 99.95,
++     "price": 89.99,
+      "url": "https://www.amazon.fr/dp/B0BGT3G48W?tag=geekconcept-21",
+      "name": "Canon ZOEMINI 2 Imprimante Photo Portable Bluetooth pour Téléphone",
+      "cfg": "",
+@@ -19507,7 +19602,7 @@
+     ],
+     "releve_source": "20/11/2026"
+    },
+-   "prix": 99.95,
++   "prix": 89.99,
+    "img": "canon-zoemini-2.webp",
+    "rating": null,
+    "nrev": 0
+@@ -19624,7 +19719,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 120.38,
++     "price": 99.99,
+      "url": "https://www.amazon.fr/dp/B07GFP7H8C?tag=geekconcept-21",
+      "name": "HP Sprocket 2x3 Imprimante photo instantanée pour smartphone",
+      "cfg": "",
+@@ -19668,7 +19763,7 @@
+     ],
+     "releve_source": "20/11/2026"
+    },
+-   "prix": 120.38,
++   "prix": 99.99,
+    "img": "hp-sprocket.webp",
+    "rating": null,
+    "nrev": 0
+@@ -19704,7 +19799,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.8,
++    "avg": 9.3,
+     "n": 2,
+     "tests": 3,
+     "scope": "modele",
+@@ -19722,9 +19817,12 @@
+      },
+      {
+       "src": "RTINGS",
+-      "score": 8.0,
++      "score": 9.0,
+       "url": "https://www.rtings.com/printer/reviews/epson/ecotank-photo-et-8550",
+-      "date": "2023-10-12"
++      "date": "2023-10-12",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Gear Diary",
+@@ -19774,7 +19872,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 570.19,
++     "price": 589.9,
+      "url": "https://www.amazon.fr/dp/B08Y99KDP6?tag=geekconcept-21",
+      "name": "Imprimante photo A4 EcoTank ET-8500 avec réservoir d'encre et Wi-Fi",
+      "cfg": "",
+@@ -19815,7 +19913,7 @@
+     ],
+     "releve_source": "20/11/2026"
+    },
+-   "prix": 570.19,
++   "prix": 589.9,
+    "img": "epson-et-8500.webp",
+    "rating": null,
+    "nrev": 0
+@@ -19843,7 +19941,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 174.0,
++     "price": 179.0,
+      "url": "https://www.amazon.fr/dp/B00HZDLDK6?tag=geekconcept-21",
+      "name": "Canon PIXMA iX6850 Imprimante WiFi (Noire) 5 Encres",
+      "cfg": "",
+@@ -19884,7 +19982,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 174.0,
++   "prix": 179.0,
+    "img": "canon-pixma-ix6850.webp",
+    "rating": null,
+    "nrev": 0
+@@ -19997,7 +20095,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 48.76,
++     "price": 47.0,
+      "url": "https://www.amazon.fr/dp/B0B8X457PN?tag=geekconcept-21",
+      "name": "Epson Expression Home XP-2200 | Imprimante 3-en-1 - Impression, Numérisation, Copie - WiFi",
+      "cfg": "",
+@@ -20042,7 +20140,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 48.76,
++   "prix": 47.0,
+    "img": "epson-xp-2200.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20070,7 +20168,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 67.53,
++     "price": 54.99,
+      "url": "https://www.amazon.fr/dp/B0FY6RNQXL?tag=geekconcept-21",
+      "name": "Canon PIXMA TS4151i Imprimante Jet d'encre Multifonction WiFi Compacte",
+      "cfg": "",
+@@ -20113,7 +20211,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 67.53,
++   "prix": 54.99,
+    "img": "canon-pixma-ts4151i.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20141,7 +20239,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 64.9,
++     "price": 79.99,
+      "url": "https://www.amazon.fr/dp/B0B8X5H53X?tag=geekconcept-21",
+      "name": "Epson Workforce WF-2930DWF | Imprimante 4-en-1 - Impression, Numérisation, Copie, Fax - WiFi",
+      "cfg": "",
+@@ -20179,7 +20277,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 64.9,
++   "prix": 79.99,
+    "img": "epson-wf-2930dwf.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20284,7 +20382,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 99.99,
++     "price": 89.99,
+      "url": "https://www.amazon.fr/dp/B0GT281VRC?tag=geekconcept-21",
+      "name": "Canon PIXMA TS7550i – Imprimante compacte Jet d'Encre Multifonction Wi-FI 2,4/5 GHz",
+      "cfg": "",
+@@ -20302,15 +20400,31 @@
+     }
+    ],
+    "press": {
+-    "avg": null,
+-    "n": 0,
+-    "tests": 2,
++    "avg": 6.0,
++    "n": 2,
++    "tests": 5,
+     "scope": "modele",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
++     {
++      "src": "PC-Welt",
++      "score": 8.0,
++      "url": "https://www.pcwelt.de/article/2893563/canon-pixma-ts7550i-test.html",
++      "date": "2025-09-08",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
++     {
++      "src": "IT Pro",
++      "score": 4.0,
++      "url": "https://www.itpro.com/hardware/printers/canon-pixma-ts7550i-review-a-compact-home-office-inkjet-that-doesnt-quite-pass-muster",
++      "date": "2025-12-24",
++      "ajout": "06/12/2026",
++      "verifie": "04/12/2026"
++     },
+      {
+       "src": "Que Choisir",
+       "score": null,
+@@ -20322,6 +20436,13 @@
+       "score": null,
+       "url": "https://www.test-achats.be/hightech/imprimantes/comparateur/canon-pixma-ts7550i/16/122165",
+       "date": "2025-11-26"
++     },
++     {
++      "src": "Which?",
++      "score": null,
++      "url": "https://www.which.co.uk/reviews/printers-and-ink/canon-pixma-ts7550i",
++      "date": "",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "30/10/2026"
+@@ -20329,7 +20450,17 @@
+    "prix": 89.98,
+    "img": "canon-pixma-ts7550i.webp",
+    "rating": null,
+-   "nrev": 0
++   "nrev": 0,
++   "synthese": {
++    "texte": "PC-Welt et IT Pro s'accordent sur la qualité des impressions du Canon PIXMA TS7550i : textes nets grâce à l'encre noire pigmentée, couleurs vives, et numérisations jugées bonnes. Ils apprécient aussi le chargeur de documents de 35 feuilles, l'impression recto-verso automatique et les touches dédiées à la copie noir et blanc ou couleur, autour d'un petit écran monochrome bien lisible.\n\nLeur verdict diverge pourtant nettement. PC-Welt le recommande comme multifonction familial équilibré et salue la nouvelle application Canon Print pour ordinateur. IT Pro se montre bien plus sévère : vitesse modeste sur les longs documents, pas de port Ethernet ni de fax, un seul bac de 100 feuilles, et surtout des cartouches de faible capacité qui rendent chaque page coûteuse.\n\nLe coût de l'encre est la limite commune : les deux tests invitent à envisager l'abonnement d'encre de Canon, qui suppose d'imprimer chaque mois le volume prévu. Le chargeur ne numérise pas non plus les deux faces d'un original. Il s'adresse à une famille qui imprime peu mais veut de belles couleurs, pas à un usage bureautique soutenu.",
++    "date": "2026-12-06",
++    "n": 2,
++    "tests": 5,
++    "sources": [
++     "PC-Welt",
++     "IT Pro"
++    ]
++   }
+   },
+   "brother-dcp-j1360dw": {
+    "cat": "i-lowcost",
+@@ -20354,7 +20485,7 @@
+    "offers": [
+     {
+      "m": "Amazon",
+-     "price": 107.37,
++     "price": 95.63,
+      "url": "https://www.amazon.fr/dp/B0FB3YQKVJ?tag=geekconcept-21",
+      "name": "Brother DCP-J1360DW Imprimante à Jet d'encre compacte sans Fil 3-en-1",
+      "cfg": "",
+@@ -20392,7 +20523,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 107.37,
++   "prix": 95.63,
+    "img": "brother-dcp-j1360dw.webp",
+    "rating": null,
+    "nrev": 0
+@@ -44120,9 +44251,9 @@
+   },
+   "imprimante": {
+    "date": "06/12/2026",
+-   "prix_date": "novembre 2026",
+-   "iso": "2026-11-06",
+-   "tente": "2026-11-06"
++   "prix_date": "décembre 2026",
++   "iso": "2026-12-04",
++   "tente": "2026-12-04"
+   },
+   "robot": {
+    "date": "06/12/2026",
+@@ -44151,7 +44282,7 @@
+  },
+  "dates": {
+   "Acer Store": "20/11/2026",
+-  "Amazon": "27/11/2026"
++  "Amazon": "04/12/2026"
+  },
+  "bf_actif": false
+ }
