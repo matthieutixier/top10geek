@@ -1,0 +1,1800 @@
+diff --git a/_source/cc_fiches_barres.json b/_source/cc_fiches_barres.json
+index 8e19895..ed53471 100644
+--- a/_source/cc_fiches_barres.json
++++ b/_source/cc_fiches_barres.json
+@@ -107,17 +107,23 @@
+    },
+    {
+     "media": "TechAeris",
+-    "note10": 9.0,
++    "note10": null,
+     "origine": "bloc",
+     "date": "18/04/2025",
+-    "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-hw-qs700f-review"
++    "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/?utm_source=rss&utm_medium=rss&utm_campaign=samsung-hw-qs700f-review",
++    "avant": 9.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Chip.de",
+-    "note10": 8.0,
++    "note10": 8.8,
+     "origine": "bloc",
+     "date": "22/04/2025",
+-    "url": "https://www.chip.de/test/Kleiner-Subwoofer-grosse-Wirkung-Samsung-HW-QS700F-im-Test_185931165.html"
++    "url": "https://www.chip.de/test/Kleiner-Subwoofer-grosse-Wirkung-Samsung-HW-QS700F-im-Test_185931165.html",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "RTings",
+@@ -160,10 +166,13 @@
+   "tests": [
+    {
+     "media": "Chip.de",
+-    "note10": 8.0,
++    "note10": 8.2,
+     "origine": "bloc",
+     "date": "15/04/2026",
+-    "url": "https://www.chip.de/test/Sony-Theatre-Bar-7-im-Test_186873888.html"
++    "url": "https://www.chip.de/test/Sony-Theatre-Bar-7-im-Test_186873888.html",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Chip.de",
+@@ -177,7 +186,8 @@
+     "note10": 8.0,
+     "origine": "bloc",
+     "date": "11/09/2026",
+-    "url": "https://www.gadgetbridge.com/sony-bravia-theatre-bar-7-sub-8-and-rear-8-review-small-soundbar-system-big-cinema-audio/"
++    "url": "https://www.gadgetbridge.com/sony-bravia-theatre-bar-7-sub-8-and-rear-8-review-small-soundbar-system-big-cinema-audio/",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Clubic",
+@@ -250,10 +260,13 @@
+    },
+    {
+     "media": "Kopfhörer",
+-    "note10": 8.0,
++    "note10": 8.2,
+     "origine": "bloc",
+     "date": "31/01/2026",
+-    "url": "https://www.kopfhoerer.de/test/jbl-bar-300mk2/"
++    "url": "https://www.kopfhoerer.de/test/jbl-bar-300mk2/",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    }
+   ],
+   "pros": [
+@@ -282,10 +295,13 @@
+   "tests": [
+    {
+     "media": "Kopfhörer",
+-    "note10": 8.0,
++    "note10": 9.0,
+     "origine": "bloc",
+     "date": "09/02/2026",
+-    "url": "https://www.kopfhoerer.de/test/tcl-q65h/"
++    "url": "https://www.kopfhoerer.de/test/tcl-q65h/",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Clubic",
+diff --git a/_source/cc_fiches_tv.json b/_source/cc_fiches_tv.json
+index b417012..e4a2ed3 100644
+--- a/_source/cc_fiches_tv.json
++++ b/_source/cc_fiches_tv.json
+@@ -29,7 +29,8 @@
+     "note10": 10.0,
+     "origine": "bloc",
+     "date": "27/05/2025",
+-    "url": "https://www.lbtechreviews.com/test/tv/lg-oled-g5-oled65g5"
++    "url": "https://www.lbtechreviews.com/test/tv/lg-oled-g5-oled65g5",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "FlatpanelsHD",
+@@ -141,17 +142,23 @@
+    },
+    {
+     "media": "PhonAndroid",
+-    "note10": 8.0,
++    "note10": 9.0,
+     "origine": "bloc",
+     "date": "11/06/2025",
+-    "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html"
++    "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Chip.de",
+-    "note10": 8.0,
++    "note10": 9.0,
+     "origine": "bloc",
+     "date": "13/06/2025",
+-    "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164"
++    "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164",
++    "avant": 8.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Trusted Reviews",
+@@ -368,10 +375,13 @@
+    },
+    {
+     "media": "ZTGD",
+-    "note10": 8.0,
++    "note10": 8.5,
+     "origine": "bloc",
+     "date": "28/08/2025",
+-    "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/"
++    "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
++    "avant": 8.5,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Les Numériques",
+@@ -431,7 +441,8 @@
+     "note10": 8.0,
+     "origine": "bloc",
+     "date": "02/04/2026",
+-    "url": "https://www.phonandroid.com/test-hisense-u7q-pro.html"
++    "url": "https://www.phonandroid.com/test-hisense-u7q-pro.html",
++    "verifie": "06/12/2026"
+    }
+   ],
+   "pros": [
+@@ -560,10 +571,13 @@
+    },
+    {
+     "media": "PhonAndroid",
+-    "note10": 6.0,
++    "note10": 7.0,
+     "origine": "bloc",
+     "date": "11/11/2025",
+-    "url": "https://www.phonandroid.com/test-sony-bravia-3.html"
++    "url": "https://www.phonandroid.com/test-sony-bravia-3.html",
++    "avant": 7.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "What Hi-Fi?",
+@@ -604,10 +618,13 @@
+   "tests": [
+    {
+     "media": "RTings",
+-    "note10": 7.0,
++    "note10": 7.1,
+     "origine": "bloc",
+     "date": "16/07/2025",
+-    "url": "https://www.rtings.com/tv/reviews/samsung/qn80f"
++    "url": "https://www.rtings.com/tv/reviews/samsung/qn80f",
++    "avant": 7.1,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "RTings",
+@@ -796,10 +813,13 @@
+    },
+    {
+     "media": "PhonAndroid",
+-    "note10": 8.0,
++    "note10": 9.0,
+     "origine": "bloc",
+     "date": "13/10/2025",
+-    "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html"
++    "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
++    "avant": 9.0,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "Labo Fnac",
+@@ -836,10 +856,13 @@
+    },
+    {
+     "media": "Chip.de",
+-    "note10": 8.0,
++    "note10": 8.8,
+     "origine": "bloc",
+     "date": "02/03/2026",
+-    "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html"
++    "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
++    "avant": 8.8,
++    "corrige": "06/12/2026",
++    "verifie": "06/12/2026"
+    }
+   ],
+   "pros": [
+@@ -887,7 +910,8 @@
+     "note10": 8.0,
+     "origine": "bloc",
+     "date": "22/10/2025",
+-    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/tcl-p7k-review"
++    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/tcl-p7k-review",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "What Hi-Fi?",
+@@ -939,7 +963,8 @@
+     "note10": 6.0,
+     "origine": "bloc",
+     "date": "19/11/2025",
+-    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review"
++    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review",
++    "verifie": "06/12/2026"
+    },
+    {
+     "media": "What Hi-Fi?",
+diff --git a/_source/data.json b/_source/data.json
+index 4ad4a1c..faf128b 100644
+--- a/_source/data.json
++++ b/_source/data.json
+@@ -809,19 +809,19 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 569.98,
++     "price": 649.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fpc-portable-hp-17-omnibook-3-17-dp0046nfx-r5-8-256go.html",
+      "name": "Pc Portable Hp 17,3'' Omnibook 3 17-dp0046nfx-r5/8/256go/argent",
+      "cfg": "8 Go · 256 Go",
+      "ean": "0821844416990",
+      "edid": "10019070",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "img": "omnibook3-17.webp",
+    "rating": null,
+    "nrev": 0,
+-   "prix": 569.98
++   "prix": 649.98
+   },
+   "surface-laptop-13": {
+    "cat": "bureau",
+@@ -7029,13 +7029,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 579.98,
++     "price": 669.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fpc-portable-lenovo.html",
+      "name": "Pc Portable Lenovo 15,6'' Ip Slim 3 15amn8-r5/8/512go/gris",
+      "cfg": "15AMN8 · Ryzen 5 · 8 Go · 512 Go",
+      "ean": "0199275183737",
+      "edid": "10018724",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "img": "ideapad-slim3.webp",
+@@ -7225,13 +7225,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 249.98,
++     "price": 299.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fchromebook-acer-15-cb315-8h-88m3-4-64go.html",
+      "name": "Chromebook Acer 15,6'' Cb315-8h-88m3-4/64go",
+      "cfg": "4 Go · 64 Go",
+      "ean": "4711721178829",
+      "edid": "10018899",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "img": "chromebook-315.webp",
+@@ -7739,7 +7739,8 @@
+      "cfg": "4 Go · 128 Go",
+      "ean": "0199275252853",
+      "edid": "10018811",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06",
++     "dispo": false
+     }
+    ],
+    "img": "ideapad-slim3-cb14.webp",
+@@ -19145,7 +19146,7 @@
+      "cfg": "",
+      "ean": "4549292194692",
+      "edid": "10018462",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -19919,13 +19920,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 79.98,
++     "price": 59.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-multifonction-canon-ts6550i.html",
+      "name": "Imprimante Canon Ts6550i Multifonction",
+      "cfg": "",
+      "ean": "4549292247985",
+      "edid": "10020364",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -19968,7 +19969,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 79.98,
++   "prix": 59.98,
+    "img": "canon-pixma-ts6550i.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20004,13 +20005,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 44.98,
++     "price": 49.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-epson-xp-2205.html",
+      "name": "Imprimante Epson Expression Xp-2205 Multifonction",
+      "cfg": "version XP-2205",
+      "ean": "8715946702797",
+      "edid": "975904",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20041,7 +20042,7 @@
+     ],
+     "releve_source": "06/11/2026"
+    },
+-   "prix": 44.98,
++   "prix": 48.76,
+    "img": "epson-xp-2200.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20083,7 +20084,7 @@
+      "cfg": "version TS4150i",
+      "ean": "4549292248067",
+      "edid": "10016130",
+-     "releve": "2026-11-27",
++     "releve": "2026-12-06",
+      "dispo": false
+     }
+    ],
+@@ -20220,7 +20221,7 @@
+      "cfg": "",
+      "ean": "4549292237368",
+      "edid": "10017501",
+-     "releve": "2026-11-27",
++     "releve": "2026-12-06",
+      "dispo": false
+     }
+    ],
+@@ -20291,13 +20292,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 64.98,
++     "price": 89.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-multifonction-canon-ts7550i.html",
+      "name": "Imprimante Canon Ts7550i Multifonction",
+      "cfg": "",
+      "ean": "4549292247947",
+      "edid": "10020365",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20325,7 +20326,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 64.98,
++   "prix": 89.98,
+    "img": "canon-pixma-ts7550i.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20426,7 +20427,8 @@
+      "cfg": "",
+      "ean": "0198154304485",
+      "edid": "10012839",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06",
++     "dispo": false
+     }
+    ],
+    "press": {
+@@ -20490,13 +20492,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 149.98,
++     "price": 168.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fmoniteur-aoc-27-q27g42ze-qhd-240hz-0-3ms.html",
+      "name": "Ecran Pc Gamer 27'' Aoc Q27g42ze- 0,3ms /240hz/qhd",
+      "cfg": "",
+      "ean": "4038986182980",
+      "edid": "10010548",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20524,7 +20526,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 149.98,
++   "prix": 168.98,
+    "img": "aoc-q27g42ze.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20553,14 +20555,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 228.98,
++     "price": 248.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-epson-et-2951.html",
+      "name": "Imprimante Epson Ecotank Et-2951 Multifonction À Reservoir",
+      "cfg": "",
+      "ean": "8715946737331",
+      "edid": "10013177",
+-     "releve": "2026-11-27",
+-     "dispo": false
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20594,7 +20595,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 228.98,
++   "prix": 248.98,
+    "img": "epson-et-2951.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20623,13 +20624,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 368.98,
++     "price": 419.9,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-laser-hp-jet-pro-3302sdw.html",
+      "name": "Imprimante Hp Laser Jet Pro 3302sdw",
+      "cfg": "",
+      "ean": "0196786388484",
+      "edid": "10003125",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20663,7 +20664,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 368.98,
++   "prix": 419.9,
+    "img": "hp-color-laserjet-pro-3302sdw.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20692,13 +20693,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 98.96,
++     "price": 119.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-multifonction-hp-oj-pro-8124e.html",
+      "name": "Imprimante Multifonction Hp Oj Pro 8124e eligible Instant Ink",
+      "cfg": "",
+      "ean": "0197029469199",
+      "edid": "993267",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -20733,7 +20734,7 @@
+     ],
+     "releve_source": "30/10/2026"
+    },
+-   "prix": 98.96,
++   "prix": 119.98,
+    "img": "hp-officejet-pro-8124e.webp",
+    "rating": null,
+    "nrev": 0
+@@ -20768,7 +20769,7 @@
+      "cfg": "",
+      "ean": "0197498438948",
+      "edid": "10002597",
+-     "releve": "2026-11-27",
++     "releve": "2026-12-06",
+      "dispo": false
+     }
+    ],
+@@ -20838,7 +20839,8 @@
+      "cfg": "",
+      "ean": "0198828789815",
+      "edid": "10013176",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06",
++     "dispo": false
+     }
+    ],
+    "press": {
+@@ -22376,7 +22378,7 @@
+      "cfg": "",
+      "ean": "6977328066381",
+      "edid": "10011577",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -22548,13 +22550,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 309.0,
++     "price": 349.0,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Faspirateur-robot-dreame-l10s-ultra-gen-3.html",
+      "name": "Aspirateur Robot Laveur Dreame L10s Ultra Gen 3",
+      "cfg": "",
+      "ean": "6978515257025",
+      "edid": "10016676",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -22731,7 +22733,7 @@
+      }
+     ]
+    },
+-   "prix": 309.0,
++   "prix": 349.0,
+    "img": "dreame-l10s-ultra.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -22776,7 +22778,8 @@
+      "cfg": "",
+      "ean": "6978794732749",
+      "edid": "10016684",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06",
++     "dispo": false
+     }
+    ],
+    "press": {
+@@ -22920,7 +22923,7 @@
+      "cfg": "",
+      "ean": "6979181924129",
+      "edid": "10020078",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -24306,7 +24309,7 @@
+      "cfg": "",
+      "ean": "6974653813628",
+      "edid": "10020540",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -24409,13 +24412,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 279.0,
++     "price": 289.0,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fnettoyeur-de-sols-dreame-h15-pro.html",
+      "name": "Aspirateur Laveur Dreame H15 Pro",
+      "cfg": "",
+      "ean": "6977328063854",
+      "edid": "10009023",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -24576,7 +24579,7 @@
+      }
+     ]
+    },
+-   "prix": 279.0,
++   "prix": 289.0,
+    "img": "dreame-h15-pro.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -24774,13 +24777,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 225.0,
++     "price": 229.0,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fnettoyeur-de-sols-dreame-h14.html",
+      "name": "Aspirateur Laveur Dreame H14",
+      "cfg": "",
+      "ean": "6976233676067",
+      "edid": "10019413",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -24866,7 +24869,7 @@
+      }
+     ]
+    },
+-   "prix": 225.0,
++   "prix": 229.0,
+    "img": "dreame-h14.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -25925,13 +25928,13 @@
+    "offers": [
+     {
+      "m": "Electro Dépôt",
+-     "price": 319.0,
++     "price": 249.0,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Faspirateur-balai-rowenta-14-60-yy5640fe-x-force-flex-auto.html",
+      "name": "Aspirateur Balai Rowenta 14.60 Yy5640fe X Force Flex Auto",
+      "cfg": "",
+      "ean": "3700342483376",
+      "edid": "10009171",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -25969,7 +25972,7 @@
+     ],
+     "releve_source": "20/11/2026"
+    },
+-   "prix": 319.0,
++   "prix": 249.0,
+    "img": "rowenta-x-force-flex-14-60.webp",
+    "rating": null,
+    "nrev": 0
+@@ -26740,7 +26743,8 @@
+       "url": "https://www.pcgameshardware.de/Saugroboter-Hardware-280626/Tests/Roborock-Qrevo-S-Pro-Review-Wischfunktion-1529692/",
+       "date": "2026-05-09"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 589.99,
+    "img": "roborock-qrevo-s-pro.webp",
+@@ -26803,7 +26807,8 @@
+       "src": "L&B Tech",
+       "score": 10.0,
+       "url": "https://www.lbtechreviews.com/test/tv/lg-oled-g5-oled65g5",
+-      "date": "2025-04-28"
++      "date": "2025-04-28",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "TechRadar",
+@@ -26866,24 +26871,24 @@
+       "src": "FlatpanelsHD",
+       "score": null,
+       "url": "https://www.flatpanelshd.com/review.php?subaction=showfull&id=1748586137",
+-      "date": ""
++      "date": "2025-05-30"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 1299.0,
+    "img": "lg-oled-g5.webp",
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "Les quatre tests lus ont porté sur le 65 pouces. Multiplayer.it précise que le gain de luminosité de la nouvelle dalle concerne les tailles à partir de 55 pouces, seuls les 48 et 97 pouces en étant privés, ce que What Hi-Fi? confirme pour ces deux tailles. La luminosité est le grand progrès : environ 2 300 nits sur une fenêtre de 10 % chez L&B Tech, 2 268 chez Multiplayer.it, 2 200 en mode calibré chez FlatpanelsHD, qui mesure aussi 360 nits en plein écran, soit 50 % de plus que la G4.\n\nPour le jeu, les quatre HDMI 2.1 et la VRR jusqu'à 165 Hz sont salués, avec une latence d'environ 10 ms à 60 Hz (L&B Tech, FlatpanelsHD). Multiplayer.it note une luminosité réduite en mode Jeu et met en garde contre le marquage en usage PC prolongé. FlatpanelsHD juge les reflets bien maîtrisés, Multiplayer.it seulement correctement pour les reflets directs.\n\nRéserves communes : des bandes sur certains dégradés (L&B Tech, FlatpanelsHD), un son en retrait de l'image et l'absence de DTS, d'où le conseil d'ajouter une barre de son (What Hi-Fi?, FlatpanelsHD), et des publicités dans webOS selon FlatpanelsHD. Pour qui veut une image OLED très lumineuse et prévoit un système audio séparé.",
+-    "date": "2026-11-11",
+-    "n": 6,
++    "texte": "Les trois tests lus portent sur la version 65 pouces, pas sur le 55 pouces de cette fiche ; What Hi-Fi? précise que le 55 pouces reçoit bien la nouvelle dalle Primary RGB Tandem, contrairement aux 48 et 97 pouces. La luminosité revient dans chaque test : TechRadar mesure 2 268 nits sur une fenêtre de 10 % en mode Filmmaker et 01net 2 340 cd/m², assez pour regarder dans une pièce éclairée sans perdre les détails sombres. Côté couleurs, TechRadar relève un Delta-E moyen de 1,2 et 01net de 3,46 en réglage d'usine, ce dernier signalant aussi un léger banding sur certains dégradés sombres.\n\nPour le jeu, les quatre ports HDMI 2.1 acceptent la 4K à 165 Hz avec VRR, G-Sync et FreeSync Premium, et TechRadar mesure 9,2 ms de latence en mode Boost. La postérisation en Dolby Vision diffusé en streaming, constatée au lancement, a été corrigée par une mise à jour logicielle selon What Hi-Fi?.\n\nLe son 4.2 de 60 W déçoit davantage : dialogues ternes dans les films pour What Hi-Fi?, manque de basses profondes pour 01net, et les deux conseillent d'ajouter une barre de son. Il faut aussi composer avec l'absence de HDR10+ et de DTS, une bannière publicitaire en haut de l'accueil webOS et une télécommande privée de touche de sélection des entrées.",
++    "date": "2026-12-06",
++    "n": 7,
+     "tests": 9,
+     "sources": [
+-     "L&B Tech",
+-     "Multiplayer.it",
+-     "What Hi-Fi?",
+-     "FlatpanelsHD"
++     "TechRadar",
++     "01net",
++     "What Hi-Fi?"
+     ]
+    }
+   },
+@@ -27000,15 +27005,15 @@
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "Aucun des tests lus ne porte sur le 50 pouces : le Labo Fnac a évalué le 43 pouces, Clubic et L&B Tech le 65, Android Headlines le 75. Clubic précise que le 50 pouces garde une dalle 120 Hz, sans les fréquences plus élevées des 55 pouces et plus, alors que le 43 pouces descend à 60 Hz avec un rétroéclairage moins dense.\n\nLe traitement anti-reflets fait l'unanimité : Clubic le juge utilisable en plein jour près d'une baie vitrée, L&B Tech ne voit plus le reflet de la fenêtre et Android Headlines le trouve décisif dans un salon ensoleillé. La luminosité est forte : 2 672 cd/m² en HDR sur 10 % de l'écran chez Clubic, environ 2 500 nits chez L&B Tech. Clubic et L&B Tech relèvent un léger halo autour des zones claires en conditions extrêmes.\n\nLes angles de vision divisent : Clubic les trouve nettement meilleurs que ceux des dalles VA classiques, le Labo Fnac un peu serrés et L&B Tech limités à 45°. Pas de Dolby Vision (Clubic, Android Headlines). En jeu, Clubic mesure 9,6 ms de latence en mode Jeu. À considérer pour un salon lumineux.",
+-    "date": "2026-11-11",
+-    "n": 5,
++    "texte": "Aucun des tests lus ne porte sur le 50 pouces : Les Numériques, Clubic et TechRadar ont mesuré un 65 pouces, RTings un 75 pouces. RTings précise que le 50\" se passe du traitement Neo Quantum HDR+ des grandes tailles, qu'il sera donc probablement moins lumineux et moins coloré, et qu'il n'a qu'un son 2.2 de 40 W. Clubic ajoute qu'il conserve une dalle 120 Hz, sans les fréquences supérieures réservées aux versions de 55 pouces et plus.\n\nSur ces grands modèles, le filtre antireflet convainc les quatre rédactions : Les Numériques mesure une réflectance de 8 %, et TechRadar n'a constaté aucun reflet sous l'éclairage de sa pièce. Le pic HDR sur fenêtre de 10 % atteint 2 630 cd/m² chez Les Numériques et 2 672 cd/m² chez Clubic, et la latence en jeu tourne autour de 10 ms. En revanche, RTings trouve les couleurs plus ternes en pièce très éclairée, et Clubic note des noirs un peu moins profonds face à un reflet direct.\n\nLes angles de vision divisent : Les Numériques les juge limités, avec des halos très visibles de côté, quand Clubic, TechRadar et RTings les trouvent larges pour un écran LCD. RTings relève aussi davantage de blooming en mode Jeu. Le Dolby Vision manque toujours, et Les Numériques décrit un son plat et pauvre en graves : prévoyez une barre de son si l'audio compte pour vous.",
++    "date": "2026-12-06",
++    "n": 7,
+     "tests": 8,
+     "sources": [
+-     "Labo Fnac",
+-     "Clubic",
+-     "Android Headlines",
+-     "L&B Tech"
++     "TechRadar",
++     "RTings",
++     "Les Numériques",
++     "Clubic"
+     ]
+    }
+   },
+@@ -27044,7 +27049,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 6.15,
++    "avg": 6.4,
+     "n": 4,
+     "tests": 4,
+     "scope": "gamme",
+@@ -27062,9 +27067,12 @@
+      },
+      {
+       "src": "PhonAndroid",
+-      "score": 6.0,
++      "score": 7.0,
+       "url": "https://www.phonandroid.com/test-sony-bravia-3.html",
+-      "date": "2025-11-11"
++      "date": "2025-11-11",
++      "avant": 6.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "What Hi-Fi?",
+@@ -27082,7 +27090,8 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 599.0,
+    "img": "sony-bravia-3-55.webp",
+@@ -27133,7 +27142,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.5,
++    "avg": 7.55,
+     "n": 2,
+     "tests": 4,
+     "scope": "gamme",
+@@ -27151,9 +27160,12 @@
+      },
+      {
+       "src": "RTings",
+-      "score": 7.0,
++      "score": 7.1,
+       "url": "https://www.rtings.com/tv/reviews/samsung/qn80f",
+-      "date": "2025-07-16"
++      "date": "2025-07-16",
++      "avant": 7.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Connect.de",
+@@ -27165,9 +27177,10 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-samsung-neo-qled-qn80f-65-pouces-4k",
+-      "date": ""
++      "date": "2026-06-05"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 579.0,
+    "img": "samsung-qn80f-55.webp",
+@@ -27216,7 +27229,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.8,
++    "avg": 7.9,
+     "n": 5,
+     "tests": 6,
+     "scope": "gamme",
+@@ -27225,6 +27238,15 @@
+      ""
+     ],
+     "notes": [
++     {
++      "src": "ZTGD",
++      "score": 8.5,
++      "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
++      "date": "2025-08-28",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "Les Numériques",
+       "score": 8.0,
+@@ -27247,12 +27269,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "ZTGD",
+-      "score": 8.0,
+-      "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
+-      "date": ""
+-     },
+      {
+       "src": "Clubic",
+       "score": 7.0,
+@@ -27432,7 +27448,7 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-hisense-55e7q-pro-tv-qled-4k-lexperience-immersive-a-144hz",
+-      "date": ""
++      "date": "2026-06-06"
+      },
+      {
+       "src": "Tweakers",
+@@ -27490,7 +27506,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.566666666666666,
++    "avg": 8.788888888888888,
+     "n": 9,
+     "tests": 10,
+     "scope": "gamme",
+@@ -27516,6 +27532,24 @@
+       "date": "2025-08-27",
+       "verifie": "20/11/2026"
+      },
++     {
++      "src": "Chip.de",
++      "score": 9.0,
++      "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164",
++      "date": "2025-06-23",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
++     {
++      "src": "PhonAndroid",
++      "score": 9.0,
++      "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html",
++      "date": "2025-06-11",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "Trusted Reviews",
+       "score": 9.0,
+@@ -27534,12 +27568,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "Chip.de",
+-      "score": 8.0,
+-      "url": "https://www.chip.de/test/lg-oled-42c5-im-test_341164",
+-      "date": "2025-06-23"
+-     },
+      {
+       "src": "Clubic",
+       "score": 8.0,
+@@ -27563,34 +27591,29 @@
+       "date": "2026-01-16",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "PhonAndroid",
+-      "score": 8.0,
+-      "url": "https://www.phonandroid.com/test-lg-oled-evo-c5.html",
+-      "date": "2025-06-11"
+-     },
+      {
+       "src": "FlatpanelsHD",
+       "score": null,
+       "url": "https://www.flatpanelshd.com/review.php?subaction=showfull&id=1760942616",
+-      "date": ""
++      "date": "2025-10-20"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 999.0,
+    "img": "lg-oled-c5-48.webp",
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "Sept médias notent l'OLED C5, pour une moyenne de 8,2/10. ComputerHoy se montre le plus enthousiaste avec 9,4 ; RTings, PhonAndroid, Chip.de, Trusted Reviews, Clubic.com et IGN s'accordent tous sur 8. Aucun avis négatif : l'écart entre les notes extrêmes est de 1,4 point, et la presse converge nettement. Les tests portent sur la série C5 ; le prix suivi est celui du 48 pouces.\n\nLes tests recensés retiennent un rapport de contraste quasi infini, des noirs parfaits sans halo, un angle de vision très large et des couleurs vibrantes, réalistes et précises. Côté réserves : un HDR10 avec un contour inhabituel dans les scènes sombres, une dalle assez réfléchissante, des sources lumineuses directes visibles à l'écran et une classe énergétique F.",
+-    "date": "2026-10-28",
+-    "n": 7,
++    "texte": "Aucun des tests lus ne porte sur le 48 pouces. Chip.de a mesuré le 42 pouces, la taille la plus proche : environ 865 cd/m² en mode cinéma et 1 144 cd/m² en mode dynamique, 98,2 % de l'espace DCI-P3, 13 ms de latence en jeu et seulement de légers doubles contours en mouvement. RTings, Clubic et FlatpanelsHD ont testé le 65 pouces, et RTings précise que les 42 et 48 pouces n'ont pas le Brightness Booster, donc qu'ils montent moins haut en luminosité.\n\nSur ce 65 pouces, Clubic relève une calibration d'usine très juste en mode Filmmaker et 13,1 ms d'input lag ; FlatpanelsHD mesure environ 1 200 nits en HDR sur petite fenêtre mais près de 200 nits en plein écran, avec un écart minime par rapport au C4. Quatre ports HDMI 2.1, VRR et 144 Hz : les trois médias le jugent adapté au jeu sur console comme sur PC.\n\nLes points faibles reviennent d'un test à l'autre : pas de HDR10+, plus de DTS selon FlatpanelsHD et RTings, des reflets nets face à une fenêtre ou une lampe, et des publicités dans webOS, désactivables d'après FlatpanelsHD. Ce dernier note aussi des ombres un peu bouchées en HDR10, Chip.de près de 100 W consommés en HDR sur le 42 pouces, et RTings un risque de marquage avec des éléments fixes.",
++    "date": "2026-12-06",
++    "n": 9,
+     "tests": 10,
+     "sources": [
+-     "ComputerHoy",
++     "Chip.de",
+      "RTings",
+      "Clubic",
+-     "IGN"
++     "FlatpanelsHD"
+     ]
+    }
+   },
+@@ -27626,7 +27649,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.633333333333333,
++    "avg": 8.833333333333334,
+     "n": 9,
+     "tests": 10,
+     "scope": "gamme",
+@@ -27650,6 +27673,15 @@
+       "ajout": "04/11/2026",
+       "verifie": "20/11/2026"
+      },
++     {
++      "src": "PhonAndroid",
++      "score": 9.0,
++      "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
++      "date": "2025-10-13",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "Tom's Guide",
+       "score": 9.0,
+@@ -27669,6 +27701,15 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
++     {
++      "src": "Chip.de",
++      "score": 8.8,
++      "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
++      "date": "2026-03-09",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "RTings",
+       "score": 8.7,
+@@ -27678,12 +27719,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "Chip.de",
+-      "score": 8.0,
+-      "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
+-      "date": "2026-03-09"
+-     },
+      {
+       "src": "Frandroid",
+       "score": 8.0,
+@@ -27698,19 +27733,14 @@
+       "date": "2025-10-27",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "PhonAndroid",
+-      "score": 8.0,
+-      "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
+-      "date": "2025-10-13"
+-     },
+      {
+       "src": "Tweakers",
+       "score": null,
+       "url": "https://tweakers.net/reviews/13576/samsung-s90f-oled-tv-midranger-met-mooie-hdr-prestaties.html",
+       "date": "2025-08-10"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 861.44,
+    "img": "samsung-s90f-42.webp",
+@@ -27760,7 +27790,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 6.15,
++    "avg": 6.4,
+     "n": 4,
+     "tests": 4,
+     "scope": "gamme",
+@@ -27778,9 +27808,12 @@
+      },
+      {
+       "src": "PhonAndroid",
+-      "score": 6.0,
++      "score": 7.0,
+       "url": "https://www.phonandroid.com/test-sony-bravia-3.html",
+-      "date": "2025-11-11"
++      "date": "2025-11-11",
++      "avant": 6.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "What Hi-Fi?",
+@@ -27798,7 +27831,8 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 469.0,
+    "img": "sony-bravia-3-43.webp",
+@@ -27849,7 +27883,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.5,
++    "avg": 7.55,
+     "n": 2,
+     "tests": 4,
+     "scope": "gamme",
+@@ -27867,9 +27901,12 @@
+      },
+      {
+       "src": "RTings",
+-      "score": 7.0,
++      "score": 7.1,
+       "url": "https://www.rtings.com/tv/reviews/samsung/qn80f",
+-      "date": "2025-07-16"
++      "date": "2025-07-16",
++      "avant": 7.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Connect.de",
+@@ -27881,9 +27918,10 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-samsung-neo-qled-qn80f-65-pouces-4k",
+-      "date": ""
++      "date": "2026-06-05"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 720.11,
+    "img": "samsung-qn80f-50.webp",
+@@ -27932,7 +27970,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.633333333333333,
++    "avg": 8.833333333333334,
+     "n": 9,
+     "tests": 10,
+     "scope": "gamme",
+@@ -27956,6 +27994,15 @@
+       "ajout": "04/11/2026",
+       "verifie": "20/11/2026"
+      },
++     {
++      "src": "PhonAndroid",
++      "score": 9.0,
++      "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
++      "date": "2025-10-13",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "Tom's Guide",
+       "score": 9.0,
+@@ -27975,6 +28022,15 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
++     {
++      "src": "Chip.de",
++      "score": 8.8,
++      "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
++      "date": "2026-03-09",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "RTings",
+       "score": 8.7,
+@@ -27984,12 +28040,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "Chip.de",
+-      "score": 8.0,
+-      "url": "https://www.chip.de/test/Samsung-GQ55S90F-im-Test_186694051.html",
+-      "date": "2026-03-09"
+-     },
+      {
+       "src": "Frandroid",
+       "score": 8.0,
+@@ -28004,33 +28054,29 @@
+       "date": "2025-10-27",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "PhonAndroid",
+-      "score": 8.0,
+-      "url": "https://www.phonandroid.com/test-tv-samsung-s90f.html",
+-      "date": "2025-10-13"
+-     },
+      {
+       "src": "Tweakers",
+       "score": null,
+       "url": "https://tweakers.net/reviews/13576/samsung-s90f-oled-tv-midranger-met-mooie-hdr-prestaties.html",
+       "date": "2025-08-10"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 1649.0,
+    "img": "samsung-s90f-65.webp",
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "Sur la version 65 pouces, Clubic.com, Tom's Guide et PhonAndroid dressent un portrait voisin. Clubic.com décrit une image équilibrée, avec des noirs profonds, du détail dans les ombres et un mode Filmmaker très bien étalonné d'usine ; le pic mesuré avoisine 1 424 cd/m² sur une fenêtre de 10 %. Tom's Guide juge le contraste et le volume colorimétrique très bons, avec une luminosité SDR supérieure à celle du LG C5 et un HDR à peu près au même niveau.\n\nLes réserves se recoupent aussi. Le Dolby Vision manque, ce que les trois tests soulignent. La dalle brillante renvoie la lumière directe : Tom's Guide évoque des difficultés en plein jour, Clubic.com un léger reflet violacé en pièce claire. Le son est jugé moyen, avec peu de graves. Pour le jeu, la fluidité est saluée (144 Hz, VRR, latence d'environ 9 ms). PhonAndroid regrette enfin une télécommande sans rétroéclairage et un pied central peu compatible avec une barre de son.",
+-    "date": "2026-11-04",
+-    "n": 7,
++    "texte": "Les quatre tests lus portent sur le 65 pouces, et ce détail compte : selon Frandroid et PhonAndroid, c'est la seule diagonale de la série dotée d'une dalle QD-OLED, les autres tailles recevant une dalle W-OLED. Leurs constats ne valent donc pas pour les autres formats. En mode Filmmaker, Frandroid a mesuré un Delta E moyen de 1,39 en SDR et 1,33 en HDR, un pic de 1 493 cd/m² sur 10 % de l'écran et 291 cd/m² en plein écran. Le Labo Fnac relève une dalle uniforme, des angles de vision larges et des couleurs justes, mais une échelle de gris un peu hésitante.\n\nPhonAndroid prévient que le mode d'optimisation IA actif par défaut modifie les couleurs : passez en Filmmaker. Ni Dolby Vision ni DTS, rappelle RTings. La dalle brillante, sans le filtre antireflet du S95F, divise : Frandroid la juge nettement sensible aux reflets et la conseille pour une pièce sombre, quand PhonAndroid et RTings trouvent les reflets bien contenus ; RTings note que les noirs tirent vers le gris en pièce éclairée.\n\nPour le jeu, les quatre HDMI 2.1 gèrent la 4K à 144 Hz, le VRR et l'ALLM, avec 9,3 ms de retard mesurés par Frandroid. Le son 2.1 de 40 W suffit pour la télévision selon PhonAndroid, Frandroid le trouvant court en basses dans l'action. PhonAndroid regrette la télécommande non rétroéclairée, le compte Samsung obligatoire, la publicité dans Tizen et la prise de contrôle forcée des appareils HDMI.",
++    "date": "2026-12-06",
++    "n": 9,
+     "tests": 10,
+     "sources": [
+-     "Clubic",
+-     "Tom's Guide",
+-     "PhonAndroid"
++     "Labo Fnac",
++     "Frandroid",
++     "PhonAndroid",
++     "RTings"
+     ]
+    }
+   },
+@@ -28066,7 +28112,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.5,
++    "avg": 7.55,
+     "n": 2,
+     "tests": 4,
+     "scope": "gamme",
+@@ -28084,9 +28130,12 @@
+      },
+      {
+       "src": "RTings",
+-      "score": 7.0,
++      "score": 7.1,
+       "url": "https://www.rtings.com/tv/reviews/samsung/qn80f",
+-      "date": "2025-07-16"
++      "date": "2025-07-16",
++      "avant": 7.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Connect.de",
+@@ -28098,9 +28147,10 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-samsung-neo-qled-qn80f-65-pouces-4k",
+-      "date": ""
++      "date": "2026-06-05"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 1077.18,
+    "img": "samsung-qn80f-65.webp",
+@@ -28176,7 +28226,7 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-hisense-55e7q-pro-tv-qled-4k-lexperience-immersive-a-144hz",
+-      "date": ""
++      "date": "2026-06-06"
+      },
+      {
+       "src": "Tweakers",
+@@ -28322,7 +28372,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 6.15,
++    "avg": 6.4,
+     "n": 4,
+     "tests": 4,
+     "scope": "gamme",
+@@ -28340,9 +28390,12 @@
+      },
+      {
+       "src": "PhonAndroid",
+-      "score": 6.0,
++      "score": 7.0,
+       "url": "https://www.phonandroid.com/test-sony-bravia-3.html",
+-      "date": "2025-11-11"
++      "date": "2025-11-11",
++      "avant": 6.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "What Hi-Fi?",
+@@ -28360,7 +28413,8 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 729.0,
+    "img": "sony-bravia-3-65.webp",
+@@ -28424,7 +28478,8 @@
+       "src": "Expert Reviews",
+       "score": 8.0,
+       "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/tcl-p7k-review",
+-      "date": "2025-10-21"
++      "date": "2025-10-21",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "T3",
+@@ -28447,7 +28502,8 @@
+       "date": "2025-10-24",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 559.0,
+    "img": "tcl-p7k-65.webp",
+@@ -28520,7 +28576,8 @@
+       "src": "Expert Reviews",
+       "score": 6.0,
+       "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-u8000f-review",
+-      "date": "2025-11-18"
++      "date": "2025-11-18",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "RTings",
+@@ -28531,7 +28588,8 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 399.0,
+    "img": "samsung-u8000f-55.webp",
+@@ -28582,7 +28640,7 @@
+    "press": {
+     "avg": 8.828571428571427,
+     "n": 7,
+-    "tests": 7,
++    "tests": 8,
+     "scope": "modele",
+     "src": [
+      "",
+@@ -28643,6 +28701,13 @@
+       "url": "https://www.soundguys.com/sonos-beam-ultra-review-163171/",
+       "date": "2026-09-22",
+       "verifie": "20/11/2026"
++     },
++     {
++      "src": "RTings",
++      "score": null,
++      "url": "https://www.rtings.com/soundbar/reviews/sonos/beam-ultra",
++      "date": "2026-11-03",
++      "ajout": "06/12/2026"
+      }
+     ],
+     "releve_source": "20/11/2026"
+@@ -28652,15 +28717,15 @@
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "La Beam Ultra de Sonos est la barre de son la mieux notée de la sélection : sept médias l'ont testée et six donnent une note, pour 8,7/10 de moyenne. TechRadar lui attribue 10, Engadget et Journal du Geek 9, SoundGuys, 01net et Absolute Geeks 8. Les Numériques l'a aussi testée sans note chiffrée.\\n\\nLes avis louent des effets Dolby Atmos convaincants grâce aux haut-parleurs orientés vers le haut, des dialogues très clairs et un format compact et soigné, aussi bon pour la musique que pour les films. Ils regrettent un prix élevé, l'absence de passage HDMI et l'abandon du DTS:X.",
+-    "date": "2026-10-28",
+-    "n": 6,
+-    "tests": 7,
++    "texte": "Avec deux tweeters orientés vers le plafond et quatre woofers, la Beam Ultra passe à une configuration 7.1.2. Les Numériques relève une extension jusqu'à 45 Hz environ, rare pour ce gabarit, mais trouve le grave un peu ronronnant en sortie de boîte. 01net, qui l'a testée dans une pièce d'un peu moins de 30 m², juge qu'elle se passe de caisson dans un salon moyen, et SoundGuys arrive à la même conclusion dans un appartement. RTings nuance : le grave profond reste en deçà des modèles livrés avec caisson.\n\nLa scène latérale déborde largement de la barre, alors que la hauteur Atmos demeure modeste selon trois des tests. Les voix ressortent nettement grâce au canal central et à l'amélioration des dialogues réglable sur quatre niveaux, même si Les Numériques les a parfois trouvées couvertes par les basses dans les scènes chargées, et RTings un peu artificielles en Atmos. En musique, 01net et RTings décrivent un rendu centré sur les médiums, aux aigus légèrement en retrait.\n\nVérifiez que votre téléviseur dispose d'une prise HDMI eARC : la barre n'a ni entrée HDMI pour faire passer une console, ni télécommande, ne décode pas le DTS:X et ne gère pas Alexa. L'adaptateur optique n'est plus fourni.",
++    "date": "2026-12-06",
++    "n": 7,
++    "tests": 8,
+     "sources": [
+-     "TechRadar",
+-     "Engadget",
+-     "Journal du Geek",
+-     "SoundGuys"
++     "Les Numériques",
++     "01net",
++     "SoundGuys",
++     "RTings"
+     ]
+    }
+   },
+@@ -28696,8 +28761,8 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.675,
+-    "n": 4,
++    "avg": 8.833333333333334,
++    "n": 3,
+     "tests": 5,
+     "scope": "modele",
+     "src": [
+@@ -28712,17 +28777,14 @@
+       "date": "",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "TechAeris",
+-      "score": 9.0,
+-      "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/",
+-      "date": "2025-04-18"
+-     },
+      {
+       "src": "Chip.de",
+-      "score": 8.0,
++      "score": 8.8,
+       "url": "https://www.chip.de/test/Kleiner-Subwoofer-grosse-Wirkung-Samsung-HW-QS700F-im-Test_185931165.html",
+-      "date": "2025-04-23"
++      "date": "2025-04-23",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "RTings",
+@@ -28739,8 +28801,18 @@
+       "url": "https://www.quechoisir.org/comparatif-barres-de-son-n819/samsung-hw-qs700f-p287986/",
+       "date": "2026-02-02",
+       "ajout": "04/11/2026"
++     },
++     {
++      "src": "TechAeris",
++      "score": null,
++      "url": "https://techaeris.com/2025/04/18/samsung-hw-qs700f-review/",
++      "date": "2025-04-18",
++      "avant": 9.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 319.0,
+    "img": "samsung-hw-qs700f.webp",
+@@ -28790,7 +28862,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.58,
++    "avg": 7.62,
+     "n": 5,
+     "tests": 5,
+     "scope": "modele",
+@@ -28801,15 +28873,19 @@
+     "notes": [
+      {
+       "src": "Chip.de",
+-      "score": 8.0,
++      "score": 8.2,
+       "url": "https://www.chip.de/test/Sony-Theatre-Bar-7-im-Test_186873888.html",
+-      "date": "2026-04-15"
++      "date": "2026-04-15",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Gadget Bridge",
+       "score": 8.0,
+       "url": "https://www.gadgetbridge.com/sony-bravia-theatre-bar-7-sub-8-and-rear-8-review-small-soundbar-system-big-cinema-audio/",
+-      "date": ""
++      "date": "2026-09-11",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "RTings",
+@@ -28836,7 +28912,8 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 599.0,
+    "img": "sony-bravia-theatre-bar-7.webp",
+@@ -28887,7 +28964,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 9.0,
++    "avg": 9.1,
+     "n": 2,
+     "tests": 2,
+     "scope": "modele",
+@@ -28905,11 +28982,15 @@
+      },
+      {
+       "src": "Kopfhörer",
+-      "score": 8.0,
++      "score": 8.2,
+       "url": "https://www.kopfhoerer.de/test/jbl-bar-300mk2/",
+-      "date": "2026-01-31"
++      "date": "2026-01-31",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 249.99,
+    "img": "jbl-bar-300-mk2.webp",
+@@ -28958,7 +29039,7 @@
+     }
+    ],
+    "press": {
+-    "avg": 7.333333333333333,
++    "avg": 7.666666666666667,
+     "n": 3,
+     "tests": 3,
+     "scope": "modele",
+@@ -28969,9 +29050,12 @@
+     "notes": [
+      {
+       "src": "Kopfhörer",
+-      "score": 8.0,
++      "score": 9.0,
+       "url": "https://www.kopfhoerer.de/test/tcl-q65h/",
+-      "date": "2026-02-09"
++      "date": "2026-02-09",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "Clubic",
+@@ -28987,7 +29071,8 @@
+       "date": "2025-10-11",
+       "verifie": "20/11/2026"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 227.64,
+    "img": "tcl-q65h.webp",
+@@ -29074,7 +29159,7 @@
+       "src": "MDS CineSon",
+       "score": null,
+       "url": "https://www.mds-cineson.fr/test-barre-de-son-hisense-hs2100-240w-avec-caisson-de-basses-2025",
+-      "date": ""
++      "date": "2025-12-24"
+      }
+     ]
+    },
+@@ -29132,11 +29217,11 @@
+      "cfg": "",
+      "ean": "6942351417325",
+      "edid": "10011457",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+-    "avg": 7.8,
++    "avg": 7.9,
+     "n": 5,
+     "tests": 8,
+     "scope": "gamme",
+@@ -29145,6 +29230,15 @@
+      ""
+     ],
+     "notes": [
++     {
++      "src": "ZTGD",
++      "score": 8.5,
++      "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
++      "date": "2025-08-28",
++      "avant": 8.0,
++      "corrige": "06/12/2026",
++      "verifie": "06/12/2026"
++     },
+      {
+       "src": "Les Numériques",
+       "score": 8.0,
+@@ -29156,7 +29250,8 @@
+       "src": "PhonAndroid",
+       "score": 8.0,
+       "url": "https://www.phonandroid.com/test-hisense-u7q-pro.html",
+-      "date": "2026-04-02"
++      "date": "2026-04-02",
++      "verifie": "06/12/2026"
+      },
+      {
+       "src": "What Hi-Fi?",
+@@ -29167,12 +29262,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "ZTGD",
+-      "score": 8.0,
+-      "url": "https://ztgd.com/reviews/hisense-u7qg-hardware/",
+-      "date": ""
+-     },
+      {
+       "src": "Clubic",
+       "score": 7.0,
+@@ -29200,7 +29289,8 @@
+       "url": "https://tweakers.net/reviews/14114/hisense-u7q-pro-en-u8q-miniled-tvs-heldere-hdr-maar-random-reclame-in-os.html",
+       "date": "2025-12-17"
+      }
+-    ]
++    ],
++    "releve_source": "06/12/2026"
+    },
+    "prix": 799.0,
+    "img": "hisense-u7q-pro-65.webp",
+@@ -29249,13 +29339,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 399.98,
++     "price": 397.98,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fbarre-de-son-lg-s90tr.html",
+      "name": "Barre De Son Lg S90tr",
+      "cfg": "",
+      "ean": "8806096058640",
+      "edid": "10015474",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -29280,7 +29370,7 @@
+     ],
+     "releve_source": "20/11/2026"
+    },
+-   "prix": 399.98,
++   "prix": 397.98,
+    "img": "lg-s90tr.webp",
+    "rating": null,
+    "nrev": 0
+@@ -29965,13 +30055,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 49.99,
++     "price": 37.5,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fenceinte-jbl-go-5-noir.html",
+      "name": "Enceinte Jbl Go 5 Noir",
+      "cfg": "",
+      "ean": "1200130034282",
+      "edid": "10018105",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -30064,7 +30154,7 @@
+      }
+     ]
+    },
+-   "prix": 44.99,
++   "prix": 37.5,
+    "img": "jbl-go-5.webp",
+    "rating": null,
+    "nrev": 0,
+@@ -30494,7 +30584,7 @@
+      "cfg": "",
+      "ean": "1200130024849",
+      "edid": "10013118",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -30643,7 +30733,7 @@
+      "cfg": "",
+      "ean": "1200130018589",
+      "edid": "10005191",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -31590,13 +31680,13 @@
+     },
+     {
+      "m": "Electro Dépôt",
+-     "price": 39.0,
++     "price": 42.99,
+      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fcamera-tapo-c520ws-ex-mo-fil-2k.html",
+      "name": "Camera De Surveillance Tapo C520ws 4mp 2k",
+      "cfg": "",
+      "ean": "4895252501599",
+      "edid": "10009498",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -33067,7 +33157,7 @@
+      "cfg": "",
+      "ean": "0195949689673",
+      "edid": "10008780",
+-     "releve": "2026-11-27"
++     "releve": "2026-12-06"
+     }
+    ],
+    "press": {
+@@ -44026,7 +44116,7 @@
+    "date": "04/11/2026",
+    "prix_date": "novembre 2026",
+    "iso": "2026-11-04",
+-   "tente": "2026-11-04"
++   "tente": "2026-12-06"
+   },
+   "audio": {
+    "date": "11/11/2026",
+diff --git a/_source/syntheses_tv.json b/_source/syntheses_tv.json
+index 5648e7f..239802f 100644
+--- a/_source/syntheses_tv.json
++++ b/_source/syntheses_tv.json
+@@ -1,23 +1,22 @@
+ [
+  {
+   "id": "lg-oled-g5",
+-  "texte": "Les quatre tests lus ont porté sur le 65 pouces. Multiplayer.it précise que le gain de luminosité de la nouvelle dalle concerne les tailles à partir de 55 pouces, seuls les 48 et 97 pouces en étant privés, ce que What Hi-Fi? confirme pour ces deux tailles. La luminosité est le grand progrès : environ 2 300 nits sur une fenêtre de 10 % chez L&B Tech, 2 268 chez Multiplayer.it, 2 200 en mode calibré chez FlatpanelsHD, qui mesure aussi 360 nits en plein écran, soit 50 % de plus que la G4.\n\nPour le jeu, les quatre HDMI 2.1 et la VRR jusqu'à 165 Hz sont salués, avec une latence d'environ 10 ms à 60 Hz (L&B Tech, FlatpanelsHD). Multiplayer.it note une luminosité réduite en mode Jeu et met en garde contre le marquage en usage PC prolongé. FlatpanelsHD juge les reflets bien maîtrisés, Multiplayer.it seulement correctement pour les reflets directs.\n\nRéserves communes : des bandes sur certains dégradés (L&B Tech, FlatpanelsHD), un son en retrait de l'image et l'absence de DTS, d'où le conseil d'ajouter une barre de son (What Hi-Fi?, FlatpanelsHD), et des publicités dans webOS selon FlatpanelsHD. Pour qui veut une image OLED très lumineuse et prévoit un système audio séparé.",
+   "sources": [
+-   "L&B Tech",
+-   "Multiplayer.it",
+-   "What Hi-Fi?",
+-   "FlatpanelsHD"
+-  ]
++   "TechRadar",
++   "01net",
++   "What Hi-Fi?"
++  ],
++  "texte": "Les trois tests lus portent sur la version 65 pouces, pas sur le 55 pouces de cette fiche ; What Hi-Fi? précise que le 55 pouces reçoit bien la nouvelle dalle Primary RGB Tandem, contrairement aux 48 et 97 pouces. La luminosité revient dans chaque test : TechRadar mesure 2 268 nits sur une fenêtre de 10 % en mode Filmmaker et 01net 2 340 cd/m², assez pour regarder dans une pièce éclairée sans perdre les détails sombres. Côté couleurs, TechRadar relève un Delta-E moyen de 1,2 et 01net de 3,46 en réglage d'usine, ce dernier signalant aussi un léger banding sur certains dégradés sombres.\n\nPour le jeu, les quatre ports HDMI 2.1 acceptent la 4K à 165 Hz avec VRR, G-Sync et FreeSync Premium, et TechRadar mesure 9,2 ms de latence en mode Boost. La postérisation en Dolby Vision diffusé en streaming, constatée au lancement, a été corrigée par une mise à jour logicielle selon What Hi-Fi?.\n\nLe son 4.2 de 60 W déçoit davantage : dialogues ternes dans les films pour What Hi-Fi?, manque de basses profondes pour 01net, et les deux conseillent d'ajouter une barre de son. Il faut aussi composer avec l'absence de HDR10+ et de DTS, une bannière publicitaire en haut de l'accueil webOS et une télécommande privée de touche de sélection des entrées."
+  },
+  {
+   "id": "samsung-qn90f-50",
+-  "texte": "Aucun des tests lus ne porte sur le 50 pouces : le Labo Fnac a évalué le 43 pouces, Clubic et L&B Tech le 65, Android Headlines le 75. Clubic précise que le 50 pouces garde une dalle 120 Hz, sans les fréquences plus élevées des 55 pouces et plus, alors que le 43 pouces descend à 60 Hz avec un rétroéclairage moins dense.\n\nLe traitement anti-reflets fait l'unanimité : Clubic le juge utilisable en plein jour près d'une baie vitrée, L&B Tech ne voit plus le reflet de la fenêtre et Android Headlines le trouve décisif dans un salon ensoleillé. La luminosité est forte : 2 672 cd/m² en HDR sur 10 % de l'écran chez Clubic, environ 2 500 nits chez L&B Tech. Clubic et L&B Tech relèvent un léger halo autour des zones claires en conditions extrêmes.\n\nLes angles de vision divisent : Clubic les trouve nettement meilleurs que ceux des dalles VA classiques, le Labo Fnac un peu serrés et L&B Tech limités à 45°. Pas de Dolby Vision (Clubic, Android Headlines). En jeu, Clubic mesure 9,6 ms de latence en mode Jeu. À considérer pour un salon lumineux.",
+   "sources": [
+-   "Labo Fnac",
+-   "Clubic",
+-   "Android Headlines",
+-   "L&B Tech"
+-  ]
++   "TechRadar",
++   "RTings",
++   "Les Numériques",
++   "Clubic"
++  ],
++  "texte": "Aucun des tests lus ne porte sur le 50 pouces : Les Numériques, Clubic et TechRadar ont mesuré un 65 pouces, RTings un 75 pouces. RTings précise que le 50\" se passe du traitement Neo Quantum HDR+ des grandes tailles, qu'il sera donc probablement moins lumineux et moins coloré, et qu'il n'a qu'un son 2.2 de 40 W. Clubic ajoute qu'il conserve une dalle 120 Hz, sans les fréquences supérieures réservées aux versions de 55 pouces et plus.\n\nSur ces grands modèles, le filtre antireflet convainc les quatre rédactions : Les Numériques mesure une réflectance de 8 %, et TechRadar n'a constaté aucun reflet sous l'éclairage de sa pièce. Le pic HDR sur fenêtre de 10 % atteint 2 630 cd/m² chez Les Numériques et 2 672 cd/m² chez Clubic, et la latence en jeu tourne autour de 10 ms. En revanche, RTings trouve les couleurs plus ternes en pièce très éclairée, et Clubic note des noirs un peu moins profonds face à un reflet direct.\n\nLes angles de vision divisent : Les Numériques les juge limités, avec des halos très visibles de côté, quand Clubic, TechRadar et RTings les trouvent larges pour un écran LCD. RTings relève aussi davantage de blooming en mode Jeu. Le Dolby Vision manque toujours, et Les Numériques décrit un son plat et pauvre en graves : prévoyez une barre de son si l'audio compte pour vous."
+  },
+  {
+   "id": "sony-bravia-3-55",
+@@ -65,13 +64,13 @@
+  },
+  {
+   "id": "lg-oled-c5-48",
+-  "texte": "Sept médias notent l'OLED C5, pour une moyenne de 8,2/10. ComputerHoy se montre le plus enthousiaste avec 9,4 ; RTings, PhonAndroid, Chip.de, Trusted Reviews, Clubic.com et IGN s'accordent tous sur 8. Aucun avis négatif : l'écart entre les notes extrêmes est de 1,4 point, et la presse converge nettement. Les tests portent sur la série C5 ; le prix suivi est celui du 48 pouces.\n\nLes tests recensés retiennent un rapport de contraste quasi infini, des noirs parfaits sans halo, un angle de vision très large et des couleurs vibrantes, réalistes et précises. Côté réserves : un HDR10 avec un contour inhabituel dans les scènes sombres, une dalle assez réfléchissante, des sources lumineuses directes visibles à l'écran et une classe énergétique F.",
+   "sources": [
+-   "ComputerHoy",
++   "Chip.de",
+    "RTings",
+    "Clubic",
+-   "IGN"
+-  ]
++   "FlatpanelsHD"
++  ],
++  "texte": "Aucun des tests lus ne porte sur le 48 pouces. Chip.de a mesuré le 42 pouces, la taille la plus proche : environ 865 cd/m² en mode cinéma et 1 144 cd/m² en mode dynamique, 98,2 % de l'espace DCI-P3, 13 ms de latence en jeu et seulement de légers doubles contours en mouvement. RTings, Clubic et FlatpanelsHD ont testé le 65 pouces, et RTings précise que les 42 et 48 pouces n'ont pas le Brightness Booster, donc qu'ils montent moins haut en luminosité.\n\nSur ce 65 pouces, Clubic relève une calibration d'usine très juste en mode Filmmaker et 13,1 ms d'input lag ; FlatpanelsHD mesure environ 1 200 nits en HDR sur petite fenêtre mais près de 200 nits en plein écran, avec un écart minime par rapport au C4. Quatre ports HDMI 2.1, VRR et 144 Hz : les trois médias le jugent adapté au jeu sur console comme sur PC.\n\nLes points faibles reviennent d'un test à l'autre : pas de HDR10+, plus de DTS selon FlatpanelsHD et RTings, des reflets nets face à une fenêtre ou une lampe, et des publicités dans webOS, désactivables d'après FlatpanelsHD. Ce dernier note aussi des ombres un peu bouchées en HDR10, Chip.de près de 100 W consommés en HDR sur le 42 pouces, et RTings un risque de marquage avec des éléments fixes."
+  },
+  {
+   "id": "samsung-s90f-42",
+@@ -103,11 +102,12 @@
+  {
+   "id": "samsung-s90f-65",
+   "sources": [
+-   "Clubic",
+-   "Tom's Guide",
+-   "PhonAndroid"
++   "Labo Fnac",
++   "Frandroid",
++   "PhonAndroid",
++   "RTings"
+   ],
+-  "texte": "Sur la version 65 pouces, Clubic.com, Tom's Guide et PhonAndroid dressent un portrait voisin. Clubic.com décrit une image équilibrée, avec des noirs profonds, du détail dans les ombres et un mode Filmmaker très bien étalonné d'usine ; le pic mesuré avoisine 1 424 cd/m² sur une fenêtre de 10 %. Tom's Guide juge le contraste et le volume colorimétrique très bons, avec une luminosité SDR supérieure à celle du LG C5 et un HDR à peu près au même niveau.\n\nLes réserves se recoupent aussi. Le Dolby Vision manque, ce que les trois tests soulignent. La dalle brillante renvoie la lumière directe : Tom's Guide évoque des difficultés en plein jour, Clubic.com un léger reflet violacé en pièce claire. Le son est jugé moyen, avec peu de graves. Pour le jeu, la fluidité est saluée (144 Hz, VRR, latence d'environ 9 ms). PhonAndroid regrette enfin une télécommande sans rétroéclairage et un pied central peu compatible avec une barre de son."
++  "texte": "Les quatre tests lus portent sur le 65 pouces, et ce détail compte : selon Frandroid et PhonAndroid, c'est la seule diagonale de la série dotée d'une dalle QD-OLED, les autres tailles recevant une dalle W-OLED. Leurs constats ne valent donc pas pour les autres formats. En mode Filmmaker, Frandroid a mesuré un Delta E moyen de 1,39 en SDR et 1,33 en HDR, un pic de 1 493 cd/m² sur 10 % de l'écran et 291 cd/m² en plein écran. Le Labo Fnac relève une dalle uniforme, des angles de vision larges et des couleurs justes, mais une échelle de gris un peu hésitante.\n\nPhonAndroid prévient que le mode d'optimisation IA actif par défaut modifie les couleurs : passez en Filmmaker. Ni Dolby Vision ni DTS, rappelle RTings. La dalle brillante, sans le filtre antireflet du S95F, divise : Frandroid la juge nettement sensible aux reflets et la conseille pour une pièce sombre, quand PhonAndroid et RTings trouvent les reflets bien contenus ; RTings note que les noirs tirent vers le gris en pièce éclairée.\n\nPour le jeu, les quatre HDMI 2.1 gèrent la 4K à 144 Hz, le VRR et l'ALLM, avec 9,3 ms de retard mesurés par Frandroid. Le son 2.1 de 40 W suffit pour la télévision selon PhonAndroid, Frandroid le trouvant court en basses dans l'action. PhonAndroid regrette la télécommande non rétroéclairée, le compte Samsung obligatoire, la publicité dans Tizen et la prise de contrôle forcée des appareils HDMI."
+  },
+  {
+   "id": "samsung-qn80f-65",
+@@ -164,12 +164,12 @@
+  {
+   "id": "sonos-beam-ultra",
+   "sources": [
+-   "TechRadar",
+-   "Engadget",
+-   "Journal du Geek",
+-   "SoundGuys"
++   "Les Numériques",
++   "01net",
++   "SoundGuys",
++   "RTings"
+   ],
+-  "texte": "La Beam Ultra de Sonos est la barre de son la mieux notée de la sélection : sept médias l'ont testée et six donnent une note, pour 8,7/10 de moyenne. TechRadar lui attribue 10, Engadget et Journal du Geek 9, SoundGuys, 01net et Absolute Geeks 8. Les Numériques l'a aussi testée sans note chiffrée.\\n\\nLes avis louent des effets Dolby Atmos convaincants grâce aux haut-parleurs orientés vers le haut, des dialogues très clairs et un format compact et soigné, aussi bon pour la musique que pour les films. Ils regrettent un prix élevé, l'absence de passage HDMI et l'abandon du DTS:X."
++  "texte": "Avec deux tweeters orientés vers le plafond et quatre woofers, la Beam Ultra passe à une configuration 7.1.2. Les Numériques relève une extension jusqu'à 45 Hz environ, rare pour ce gabarit, mais trouve le grave un peu ronronnant en sortie de boîte. 01net, qui l'a testée dans une pièce d'un peu moins de 30 m², juge qu'elle se passe de caisson dans un salon moyen, et SoundGuys arrive à la même conclusion dans un appartement. RTings nuance : le grave profond reste en deçà des modèles livrés avec caisson.\n\nLa scène latérale déborde largement de la barre, alors que la hauteur Atmos demeure modeste selon trois des tests. Les voix ressortent nettement grâce au canal central et à l'amélioration des dialogues réglable sur quatre niveaux, même si Les Numériques les a parfois trouvées couvertes par les basses dans les scènes chargées, et RTings un peu artificielles en Atmos. En musique, 01net et RTings décrivent un rendu centré sur les médiums, aux aigus légèrement en retrait.\n\nVérifiez que votre téléviseur dispose d'une prise HDMI eARC : la barre n'a ni entrée HDMI pour faire passer une console, ni télécommande, ne décode pas le DTS:X et ne gère pas Alexa. L'adaptateur optique n'est plus fourni."
+  },
+  {
+   "id": "samsung-hw-qs700f",
