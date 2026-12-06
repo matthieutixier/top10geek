@@ -40,3 +40,14 @@ Pour YouTube, où le lien de la description est cliquable (il ne l'est pas sous 
 - Les photos produits sont celles du site : certaines gardent du texte marketing constructeur (ex. AOC Agon Q27G4ZD). À remplacer à la source (voir CLAUDE.md, section Photos), la vidéo suivra.
 - Nouvelle famille ou nouvel usage : `export_data.py` lit `ECATS`/`ICATS` (`familles_new.py`) ; ajouter la famille dans la liste `FAMILLES` du script, plus un titre dans `H1` pour les PC.
 - `_video/out/` et `src/data.generated.json` ne sont pas versionnés.
+
+## Vidéo « Duel » (Maison, 1080×1920, 17,5 s) — `src/TopDuel.tsx` (06/12/2026)
+Pour les usages Maison (robots et aspirateurs, TV, audio, photo-vidéo), qui ne sont pas tous dans `data.json` : `export_maison.py` lit les pages générées (classement = ItemList du JSON-LD, chiffres = fiche produit) et ajoute 20 usages à `data.generated.json` (clés `r-…`, `t-…`, `a-…`, `v-…`).
+```
+python3 export_data.py && python3 export_maison.py
+node scripts/render-duel.mjs                              # liste les usages
+node scripts/render-duel.mjs a-casques-bluetooth apercu   # 4 images de contrôle -> out/duel/apercu/
+node scripts/render-duel.mjs a-casques-bluetooth          # -> out/duel/audio-casques-bluetooth.mp4
+```
+Déroulé : accroche dès la 1re seconde (« 3,1 fois plus cher… pour une meilleure note ? », le produit le plus cher face à un moins cher du même top 10) → révélation des notes presse et verdict → podium → fin « Retrouvez-nous sur top10geek.fr pour en savoir plus ». Le duel est calculé par `choisirDuel()` : plus grand écart de prix entre deux produits à 3 notes ou plus dont le moins cher a une note au moins égale ; sans duel possible, la vidéo commence au podium. Fond sombre teinté de la couleur de l'univers (jamais de vert), mascotte de l'usage : mamie trash (robots), papa geek (TV, audio, photo-vidéo).
+Historique R2 : entrées `"format": "duel"` (comptent comme des Shorts).

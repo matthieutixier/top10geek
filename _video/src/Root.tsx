@@ -3,6 +3,7 @@ import {Composition, Still} from 'remotion';
 import data from './data.generated.json';
 import {DUREE_TOP3, FPS, TopUsage} from './TopUsage';
 import {OgImage} from './OgImage';
+import {DUREE_DUEL, FPS_DUEL, TopDuel} from './TopDuel';
 import {DUREE_LONG, FPS_LONG, Top10Long} from './Top10Long';
 import type {Usage} from './theme';
 
@@ -18,6 +19,15 @@ export const Root: React.FC = () => (
       width={1080}
       height={1920}
       defaultProps={{usage: usages.find((u) => u.cle === 'e-gaming') ?? usages[0]}}
+    />
+    <Composition
+      id="TopDuel"
+      component={TopDuel}
+      durationInFrames={DUREE_DUEL}
+      fps={FPS_DUEL}
+      width={1080}
+      height={1920}
+      defaultProps={{usage: usages.find((u) => u.cle === 'a-casques-bluetooth') ?? usages[0]}}
     />
     <Composition
       id="Top10Long"
