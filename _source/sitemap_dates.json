@@ -1,7 +1,7 @@
 {
 "": {
 "d": "2026-12-06",
-"h": "a3fe08597843"
+"h": "4575c2863966"
 },
 "a-propos": {
 "d": "2026-10-30",
@@ -377,7 +377,7 @@
 },
 "black-friday/": {
 "d": "2026-12-06",
-"h": "5f4700a15d2c"
+"h": "8333ac8db23e"
 },
 "ecran-pc/": {
 "d": "2026-11-27",
@@ -501,59 +501,67 @@
 },
 "etude-notes-presse/": {
 "d": "2026-12-06",
-"h": "724092bddbce"
+"h": "40a04b761e0b"
 },
 "imprimante/": {
 "d": "2026-12-06",
-"h": "00ded64150a6"
+"h": "ae8c6609edde"
+},
+"imprimante/canon-pixma-ts7550i/": {
+"d": "2026-12-06",
+"h": "a6fe1152b63b"
 },
 "imprimante/canon-selphy-cp1500/": {
 "d": "2026-12-06",
-"h": "618f5cb5a389"
+"h": "76d4ba76beaf"
 },
 "imprimante/canon-selphy-qx20/": {
 "d": "2026-12-06",
-"h": "e35177e876b8"
+"h": "0778b30e9cb5"
 },
 "imprimante/epson-ecotank-et-2856/": {
 "d": "2026-12-06",
-"h": "e701d46f78d7"
+"h": "a75e873c18f0"
 },
 "imprimante/epson-ecotank-et-4856/": {
 "d": "2026-12-06",
-"h": "1d7063bfa7d2"
+"h": "aaf81edeebdd"
 },
 "imprimante/epson-ecotank-photo-et-8550/": {
 "d": "2026-12-06",
-"h": "bf8e463d2caa"
+"h": "5b7b642c921d"
 },
 "imprimante/fujifilm-instax-link-wide/": {
 "d": "2026-12-06",
-"h": "0b944b3fff80"
+"h": "d87659477075"
 },
 "imprimante/kodak-step/": {
 "d": "2026-12-06",
-"h": "279477e9a065"
+"h": "50f99cad4936"
 },
 "imprimante/laser-couleur/": {
 "d": "2026-12-06",
-"h": "d3dc8d78b404"
+"h": "2b34aba83943"
 },
 "imprimante/laser-noir-et-blanc/": {
 "d": "2026-12-06",
-"h": "71491bc73aca"
+"h": "bc3a1d6bf345"
 },
 "imprimante/petit-prix/": {
 "d": "2026-12-06",
-"h": "fce768953f7a"
+"h": "704252ee2916"
 },
 "imprimante/photo/": {
 "d": "2026-12-06",
-"h": "073c7b0b9139"
+"h": "18b1565475af"
 },
 "imprimante/reservoir/": {
 "d": "2026-12-06",
-"h": "4c1a3d164327"
+"h": "ab235e3bfafd"
+},
+"imprimante/xerox-c320/": {
+"d": "2026-12-06",
+"h": "077af1acc0dd"
 },
 "mentions-legales": {
 "d": "2026-10-30",
@@ -561,7 +569,7 @@
 },
 "methode": {
 "d": "2026-12-06",
-"h": "ada72ca9328f"
+"h": "bab55320058f"
 },
 "ordinateur-de-bureau/": {
 "d": "2026-12-06",
