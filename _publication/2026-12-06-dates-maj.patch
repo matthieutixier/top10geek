@@ -1,0 +1,51 @@
+diff --git a/_source/data.json b/_source/data.json
+index d590d03a..2cdc08a6 100644
+--- a/_source/data.json
++++ b/_source/data.json
+@@ -44107,7 +44107,7 @@
+    "tente": "2026-11-20"
+   },
+   "bureau": {
+-   "date": "05/10/2026",
++   "date": "20/11/2026",
+    "prix_date": "octobre 2026",
+    "iso": "2026-10-05",
+    "tente": "2026-11-13"
+@@ -44119,31 +44119,31 @@
+    "tente": "2026-11-27"
+   },
+   "imprimante": {
+-   "date": "06/11/2026",
++   "date": "06/12/2026",
+    "prix_date": "novembre 2026",
+    "iso": "2026-11-06",
+    "tente": "2026-11-06"
+   },
+   "robot": {
+-   "date": "25/11/2026",
++   "date": "06/12/2026",
+    "prix_date": "novembre 2026",
+    "iso": "2026-11-25",
+    "tente": "2026-11-25"
+   },
+   "tv": {
+-   "date": "04/11/2026",
++   "date": "06/12/2026",
+    "prix_date": "novembre 2026",
+-   "iso": "2026-11-04",
++   "iso": "2026-12-06",
+    "tente": "2026-12-06"
+   },
+   "audio": {
+-   "date": "11/11/2026",
++   "date": "06/12/2026",
+    "prix_date": "novembre 2026",
+    "iso": "2026-11-11",
+    "tente": "2026-11-11"
+   },
+   "video": {
+-   "date": "18/11/2026",
++   "date": "06/12/2026",
+    "prix_date": "novembre 2026",
+    "iso": "2026-11-18",
+    "tente": "2026-11-18"
