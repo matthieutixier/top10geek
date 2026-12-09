@@ -1,7 +1,7 @@
 {
 "": {
 "d": "2026-12-09",
-"h": "a867fd2261df"
+"h": "1d52d5461227"
 },
 "a-propos": {
 "d": "2026-10-30",
@@ -169,27 +169,27 @@
 },
 "audio/": {
 "d": "2026-12-09",
-"h": "dafd97bb7c03"
+"h": "e829b973ba71"
 },
 "audio/apple-airpods-4-anc/": {
 "d": "2026-12-09",
-"h": "a429cdd66b2a"
+"h": "eed870ae0ff8"
 },
 "audio/apple-airpods-max-2/": {
 "d": "2026-12-09",
-"h": "cd780311ae09"
+"h": "02735966abe5"
 },
 "audio/apple-airpods-pro-3/": {
 "d": "2026-12-09",
-"h": "5cf7e65a6d67"
+"h": "ab4688b9b862"
 },
 "audio/audeze-maxwell-2/": {
 "d": "2026-12-09",
-"h": "1f3d6f6d1af8"
+"h": "9973f93f74a6"
 },
 "audio/bose-quietcomfort-ultra-earbuds-2e-gen/": {
 "d": "2026-12-09",
-"h": "24f07be283f3"
+"h": "9db9c7878684"
 },
 "audio/bose-soundlink-flex-2e-gen/": {
 "d": "2026-12-09",
@@ -197,27 +197,27 @@
 },
 "audio/casques-bluetooth/": {
 "d": "2026-12-09",
-"h": "8b4997d33305"
+"h": "1a56e4bde5fb"
 },
 "audio/casques-gaming/": {
 "d": "2026-12-09",
-"h": "b625e84de38b"
+"h": "e6acc8525613"
 },
 "audio/cmf-buds-pro-2/": {
 "d": "2026-12-09",
-"h": "5ecb23194f1f"
+"h": "e6f037348530"
 },
 "audio/cmf-headphone-pro/": {
 "d": "2026-12-09",
-"h": "0841d25dbc47"
+"h": "f4066daac2b0"
 },
 "audio/ecouteurs-open-ear/": {
 "d": "2026-12-09",
-"h": "5fabfea2c5e4"
+"h": "be58cd3edb6f"
 },
 "audio/ecouteurs-reduction-de-bruit/": {
 "d": "2026-12-09",
-"h": "1dfdc1413be2"
+"h": "285c5ea7e4bf"
 },
 "audio/enceintes-bluetooth/": {
 "d": "2026-12-09",
@@ -225,15 +225,15 @@
 },
 "audio/google-pixel-buds-pro-2/": {
 "d": "2026-12-09",
-"h": "3da11e2324c1"
+"h": "0c19646204d0"
 },
 "audio/huawei-freeclip/": {
 "d": "2026-12-09",
-"h": "8bc1ab219130"
+"h": "a482f10412b9"
 },
 "audio/hyperx-cloud-alpha-2/": {
 "d": "2026-12-09",
-"h": "50a8614dcaa5"
+"h": "0cd3221741a3"
 },
 "audio/jbl-charge-6/": {
 "d": "2026-12-09",
@@ -253,11 +253,11 @@
 },
 "audio/jbl-live-780nc/": {
 "d": "2026-12-09",
-"h": "16ade9f93f12"
+"h": "18a5a52be0cc"
 },
 "audio/jbl-tour-one-m3/": {
 "d": "2026-12-09",
-"h": "2f07e3b63a17"
+"h": "bf01116a99f7"
 },
 "audio/marshall-emberton-iii/": {
 "d": "2026-12-09",
@@ -265,55 +265,55 @@
 },
 "audio/nothing-ear-3a/": {
 "d": "2026-12-09",
-"h": "29e20312cae0"
+"h": "16c9d11ae3fa"
 },
 "audio/nothing-ear-open/": {
 "d": "2026-12-09",
-"h": "f176d14aecb8"
+"h": "7d324d2bff74"
 },
 "audio/nothing-headphone-1/": {
 "d": "2026-12-09",
-"h": "fd170665b9e0"
+"h": "c8abeef3b55d"
 },
 "audio/razer-barracuda-v2-pro/": {
 "d": "2026-12-09",
-"h": "f14b253ca5f3"
+"h": "f2b04553b7fe"
 },
 "audio/razer-blackshark-v3-pro/": {
 "d": "2026-12-09",
-"h": "59be3885db1a"
+"h": "44f373b2a912"
 },
 "audio/razer-kraken-kitty-v3-pro/": {
 "d": "2026-12-09",
-"h": "6be97ccbdb34"
+"h": "85f3c83ab5df"
 },
 "audio/samsung-galaxy-buds4-pro/": {
 "d": "2026-12-09",
-"h": "f250bb63e9ae"
+"h": "6bcf66e86d7c"
 },
 "audio/sennheiser-accentum-plus/": {
 "d": "2026-12-09",
-"h": "4f9fea7b753d"
+"h": "43d90c44c265"
 },
 "audio/sennheiser-momentum-5/": {
 "d": "2026-12-09",
-"h": "330cb1b40fe7"
+"h": "d608c4dcfb73"
 },
 "audio/sennheiser-momentum-true-wireless-5/": {
 "d": "2026-12-09",
-"h": "043a743ce05d"
+"h": "b057752c9163"
 },
 "audio/shokz-opendots-one/": {
 "d": "2026-12-09",
-"h": "04ff30d1117a"
+"h": "cf78d0533a46"
 },
 "audio/shokz-openfit-2/": {
 "d": "2026-12-09",
-"h": "e3482af9f2f5"
+"h": "2fc5b54e3f79"
 },
 "audio/shokz-openrun-pro-2/": {
 "d": "2026-12-09",
-"h": "cc15a81e0b67"
+"h": "54454b1e8b28"
 },
 "audio/sonos-roam-2/": {
 "d": "2026-12-09",
@@ -321,15 +321,15 @@
 },
 "audio/sony-inzone-e9/": {
 "d": "2026-12-09",
-"h": "19dd12c0e32f"
+"h": "c1630c6798e6"
 },
 "audio/sony-linkbuds-clip/": {
 "d": "2026-12-09",
-"h": "4d5d8422b579"
+"h": "975fb31bf830"
 },
 "audio/sony-linkbuds-open/": {
 "d": "2026-12-09",
-"h": "054053d22d60"
+"h": "4bc53b1025af"
 },
 "audio/sony-ult-field-1/": {
 "d": "2026-12-09",
@@ -337,39 +337,39 @@
 },
 "audio/sony-ult-wear/": {
 "d": "2026-12-09",
-"h": "7dbaff90f137"
+"h": "c2d77729d836"
 },
 "audio/sony-wf-1000xm6/": {
 "d": "2026-12-09",
-"h": "67b2d6eb47a2"
+"h": "59b9f50f930e"
 },
 "audio/sony-wf-c710n/": {
 "d": "2026-12-09",
-"h": "125340425e5a"
+"h": "c388aa7496be"
 },
 "audio/sony-wh-1000xm5/": {
 "d": "2026-12-09",
-"h": "de7eac2c3375"
+"h": "5b44f4407f8e"
 },
 "audio/sony-wh-1000xm6/": {
 "d": "2026-12-09",
-"h": "23ccc7525a0d"
+"h": "c8a14c2caa8f"
 },
 "audio/soundcore-aerofit-2-pro/": {
 "d": "2026-12-09",
-"h": "9ea9b8a03695"
+"h": "9ac92c7c5586"
 },
 "audio/soundcore-aerofit-2/": {
 "d": "2026-12-09",
-"h": "d32200abd12c"
+"h": "c9967c569936"
 },
 "audio/steelseries-arctis-nova-pro-omni/": {
 "d": "2026-12-09",
-"h": "58b85f20343b"
+"h": "59c72ce2dcf3"
 },
 "audio/turtle-beach-stealth-pro-ii/": {
 "d": "2026-12-09",
-"h": "44e3bf15e2cf"
+"h": "4b480c8548e5"
 },
 "audio/ue-wonderboom-4/": {
 "d": "2026-12-09",
@@ -377,7 +377,7 @@
 },
 "black-friday/": {
 "d": "2026-12-09",
-"h": "c35b5a3a5b28"
+"h": "faa0f404ba8d"
 },
 "ecran-pc/": {
 "d": "2026-11-27",
@@ -501,7 +501,7 @@
 },
 "etude-notes-presse/": {
 "d": "2026-12-09",
-"h": "754b2f50fedd"
+"h": "a6f9087c4a13"
 },
 "imprimante/": {
 "d": "2026-12-09",
@@ -569,7 +569,7 @@
 },
 "methode": {
 "d": "2026-12-09",
-"h": "d6cfa13cf5b2"
+"h": "0b9898d134c8"
 },
 "ordinateur-de-bureau/": {
 "d": "2026-12-06",

@@ -33058,9 +33058,9 @@
     }
    ],
    "press": {
-    "avg": 8.221052631578948,
-    "n": 19,
-    "tests": 28,
+    "avg": 8.177777777777777,
+    "n": 18,
+    "tests": 27,
     "scope": "modele",
     "src": [
      "",
@@ -33084,12 +33084,6 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/google-pixel-buds-pro-2-test-complet",
-      "date": ""
      },
      {
       "src": "The Verge",
@@ -33324,9 +33318,9 @@
     }
    ],
    "press": {
-    "avg": 8.027272727272727,
-    "n": 22,
-    "tests": 31,
+    "avg": 7.980952380952381,
+    "n": 21,
+    "tests": 30,
     "scope": "modele",
     "src": [
      "",
@@ -33338,12 +33332,6 @@
       "score": 10.0,
       "url": "https://www.expertreviews.co.uk/technology/audio/headphones/apple-airpods-4-review",
       "date": "2024-12-03"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/apple-airpods-4-test-complet",
-      "date": ""
      },
      {
       "src": "Frandroid",
@@ -33605,9 +33593,9 @@
     }
    ],
    "press": {
-    "avg": 8.036363636363637,
-    "n": 11,
-    "tests": 14,
+    "avg": 8.14,
+    "n": 10,
+    "tests": 13,
     "scope": "modele",
     "src": [
      "",
@@ -33685,12 +33673,6 @@
       "avant": 7.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 7.0,
-      "url": "https://www.nextpit.fr/sony-wf-c710n-test-complet",
-      "date": ""
      },
      {
       "src": "Kopfhörer",
@@ -33923,21 +33905,15 @@
     }
    ],
    "press": {
-    "avg": 8.0375,
-    "n": 16,
-    "tests": 19,
+    "avg": 7.973333333333333,
+    "n": 15,
+    "tests": 18,
     "scope": "modele",
     "src": [
      "",
      ""
     ],
     "notes": [
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/nothing-cmf-buds-pro-2-test-complet",
-      "date": ""
-     },
      {
       "src": "Chip.de",
       "score": 9.0,
@@ -35369,9 +35345,9 @@
     }
    ],
    "press": {
-    "avg": 8.0125,
-    "n": 8,
-    "tests": 9,
+    "avg": 8.091666666666667,
+    "n": 12,
+    "tests": 14,
     "scope": "modele",
     "src": [
      "",
@@ -35386,6 +35362,14 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
+     },
+     {
+      "src": "TechRadar",
+      "score": 9.0,
+      "url": "https://www.techradar.com/audio/wireless-headphones/jbl-live-780nc-review",
+      "date": "2026-04-01",
+      "ajout": "09/12/2026",
+      "verifie": "09/12/2026"
      },
      {
       "src": "Presse-citron",
@@ -35413,6 +35397,14 @@
       "verifie": "11/11/2026"
      },
      {
+      "src": "Expert Reviews",
+      "score": 8.0,
+      "url": "https://www.expertreviews.co.uk/technology/headphones-audio/jbl-live-780nc-review",
+      "date": "2026-08-11",
+      "ajout": "09/12/2026",
+      "verifie": "09/12/2026"
+     },
+     {
       "src": "GeekCulture",
       "score": 8.0,
       "url": "https://geekculture.co/jbl-live-780nc-headphones-review/",
@@ -35429,11 +35421,27 @@
       "verifie": "11/11/2026"
      },
      {
+      "src": "Tom's Guide (US)",
+      "score": 8.0,
+      "url": "https://www.tomsguide.com/audio/headphones/jbl-live-780nc-review",
+      "date": "2026-06-03",
+      "ajout": "09/12/2026",
+      "verifie": "09/12/2026"
+     },
+     {
       "src": "Trusted Reviews",
       "score": 8.0,
       "url": "https://www.trustedreviews.com/reviews/jbl-live-780nc",
       "date": "2026-08-20",
       "verifie": "11/11/2026"
+     },
+     {
+      "src": "What Hi-Fi?",
+      "score": 8.0,
+      "url": "https://www.whathifi.com/headphones/jbl-live-780nc",
+      "date": "2026-06-16",
+      "ajout": "09/12/2026",
+      "verifie": "09/12/2026"
      },
      {
       "src": "Labo Fnac",
@@ -35449,6 +35457,13 @@
       "score": null,
       "url": "https://www.engadget.com/audio/headphones/jbl-live-780nc-and-680nc-review-great-leaps-greater-missteps-120000508.html?src=rss",
       "date": "2026-04-09"
+     },
+     {
+      "src": "Which?",
+      "score": null,
+      "url": "https://www.which.co.uk/reviews/headphones/jbl-live-780nc",
+      "date": "",
+      "ajout": "09/12/2026"
      }
     ],
     "releve_source": "11/11/2026"
@@ -35458,14 +35473,14 @@
    "rating": null,
    "nrev": 0,
    "synthese": {
-    "texte": "Le Labo Fnac retient une isolation de très haut niveau pour ce casque de milieu de gamme, peu de distorsion et une signature qui met en avant les voix. Presse-citron trouve la réduction de bruit efficace sur les grondements continus, moins sur les voix proches et les bruits soudains, et GeekCulture la juge correcte sans bloquer tous les aigus. L'autonomie est saluée par Presse-citron comme par GeekCulture, avec une charge rapide utile.\n\nLe son partage les avis. Presse-citron et GeekCulture décrivent un rendu chaleureux et énergique, mais avec un grave qui déborde parfois sur le bas médium ; le Labo Fnac, à l'inverse, aimerait un peu plus de basses et apprécie ce calibrage sobre. Même désaccord sur le confort : Presse-citron souligne la légèreté et ne relève qu'une pression au sommet du crâne en longue session, GeekCulture critique une force de serrage qui devient vite inconfortable, surtout pour les grandes têtes.\n\nPresse-citron relève aussi un mode transparence peu naturel, des appels moins intelligibles dans le bruit et l'impossibilité d'écouter directement par USB-C, malgré le Bluetooth 6.0 avec LDAC et Auracast. Ce casque s'adresse aux amateurs d'un son généreux qui veulent une bonne réduction de bruit sans viser le très haut de gamme ; GeekCulture conseille de l'essayer avant achat.",
-    "date": "2026-11-13",
-    "n": 8,
-    "tests": 9,
+    "texte": "What Hi-Fi et TechRadar saluent la finition de ce casque de milieu de gamme : What Hi-Fi trouve les matériaux agréables au toucher et le serrage bien dosé, sans fatigue en longue écoute, même s'il aurait aimé un peu plus de rembourrage sur l'arceau. Les deux médias relèvent une autonomie hors norme, 50 heures avec la réduction de bruit et 80 heures sans selon What Hi-Fi, qui ne l'a rechargé qu'au bout d'une semaine environ.\n\nLe son divise sur les basses. What Hi-Fi décrit un rendu doux et riche, des médiums précis et un grave généreux, avec des aigus adoucis qui évitent la fatigue mais atténuent un peu le piano et les attaques les plus vives. TechRadar trouve le grave parfois envahissant au point de le réduire à l'égaliseur, alors que le Labo Fnac aurait aimé un peu plus de basses et apprécie un calibrage qui ne cherche pas à en faire trop.\n\nLa réduction de bruit adaptative atténue bien les grondements, mais laisse passer annonces et conversations pour What Hi-Fi ; TechRadar l'a trouvée capable d'effacer le bruit ambiant avec de la musique à mi-volume. L'application est très complète (égaliseur personnalisé, réglage fin de la réduction de bruit et du mode ambiant), et le casque gère le Bluetooth 6.0 avec LDAC, LE Audio, Auracast et le multipoint. TechRadar regrette l'absence de câble de charge et des coussinets non amovibles, et juge le Dolby Atmos peu convaincant en musique.",
+    "date": "2026-12-09",
+    "n": 12,
+    "tests": 14,
     "sources": [
-     "Presse-citron",
-     "Labo Fnac",
-     "GeekCulture"
+     "What Hi-Fi?",
+     "TechRadar",
+     "Labo Fnac"
     ]
    }
   },
@@ -35501,9 +35516,9 @@
     }
    ],
    "press": {
-    "avg": 8.959999999999999,
-    "n": 20,
-    "tests": 26,
+    "avg": 8.957894736842105,
+    "n": 19,
+    "tests": 25,
     "scope": "modele",
     "src": [
      "",
@@ -35568,12 +35583,6 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/tests/sony-wh-1000xm6-test-complet",
-      "date": ""
      },
      {
       "src": "Digital Trends",
@@ -35760,9 +35769,9 @@
     }
    ],
    "press": {
-    "avg": 8.763636363636364,
-    "n": 44,
-    "tests": 50,
+    "avg": 8.782926829268293,
+    "n": 41,
+    "tests": 47,
     "scope": "modele",
     "src": [
      "",
@@ -35863,12 +35872,6 @@
       "avant": null,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "CNET France",
-      "score": 9.0,
-      "url": "https://www.cnetfrance.fr/produits/test-sony-wh-1000xm5-39943060.htm#xtor=RSS-2",
-      "date": ""
      },
      {
       "src": "Gadgets360",
@@ -35996,13 +35999,6 @@
       "verifie": "11/11/2026"
      },
      {
-      "src": "Mighty Gadget",
-      "score": 8.5,
-      "url": "https://mightygadget.com/edifier-wh950nb-anc-headphones-review/",
-      "date": "",
-      "verifie": "11/11/2026"
-     },
-     {
       "src": "Digit",
       "score": 8.4,
       "url": "https://www.digit.in/reviews/audio-video/sony-wh-1000xm5-review-318314.html",
@@ -36031,12 +36027,6 @@
       "score": 8.0,
       "url": "https://www.4wearegamers.com/2022/07/10/sony-wh-1000xm5-test-avis/",
       "date": "2022-07-10"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 8.0,
-      "url": "https://www.nextpit.fr/sony-wh-1000-xm5-test-complet",
-      "date": ""
      },
      {
       "src": "Frandroid",
@@ -37004,9 +36994,9 @@
     }
    ],
    "press": {
-    "avg": 8.121739130434783,
-    "n": 23,
-    "tests": 26,
+    "avg": 8.127272727272727,
+    "n": 22,
+    "tests": 25,
     "scope": "modele",
     "src": [
      "",
@@ -37083,12 +37073,6 @@
       "url": "https://www.androidcentral.com/accessories/audio/sennheiser-accentum-plus-review",
       "date": "2024-03-29",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 8.0,
-      "url": "https://www.nextpit.fr/sennheiser-accentum-plus-wireless-test-complet",
-      "date": ""
      },
      {
       "src": "Day-Technology",
@@ -37251,9 +37235,9 @@
     }
    ],
    "press": {
-    "avg": 7.847619047619048,
-    "n": 21,
-    "tests": 25,
+    "avg": 7.840000000000001,
+    "n": 20,
+    "tests": 24,
     "scope": "modele",
     "src": [
      "",
@@ -37315,12 +37299,6 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 8.0,
-      "url": "https://www.nextpit.fr/sony-ult-wear-test-complet",
-      "date": ""
      },
      {
       "src": "Digital Citizen",
@@ -41278,9 +41256,9 @@
     }
    ],
    "press": {
-    "avg": 8.813333333333333,
-    "n": 15,
-    "tests": 19,
+    "avg": 8.8,
+    "n": 14,
+    "tests": 18,
     "scope": "gamme",
     "src": [
      "",
@@ -41325,12 +41303,6 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/shokz-openfit-2-test-complet",
-      "date": ""
      },
      {
       "src": "Frandroid",
@@ -41436,8 +41408,8 @@
    "synthese": {
     "texte": "Frandroid a testé la version 2+ suivie ici, Clubic et SoundGuys la version 2 ; d'après Clubic, la 2+ ajoute seulement la charge par induction et la compatibilité avec le son spatial. Les trois tests saluent le confort du crochet en silicone souple : Frandroid oublie les écouteurs au bout de quelques minutes, même en sport intense, et SoundGuys les a gardés en course, à vélo et en salle sans gêne. Clubic relève seulement un léger ballottement de la partie acoustique quand on secoue la tête.\n\nLe bouton physique, qui remplace les tapotements des premiers OpenFit, plaît partout, tout comme l'architecture à deux transducteurs. Frandroid entend des graves étonnants pour des écouteurs ouverts et des voix nettes ; SoundGuys est plus réservé et décrit un son plutôt sombre, aux basses modestes, qui ne vaut pas de bons intras. Sur la 2+, le mode Dolby Audio élargit la scène sur les films mais affaiblit les basses en musique, selon Frandroid.\n\nLes limites tiennent au format : pas de réduction de bruit, une fuite sonore audible à volume élevé et une écoute difficile dans une rue bruyante pour SoundGuys, qui regrette aussi l'absence de détection de port. Clubic trouve le boîtier de charge assez quelconque, et SoundGuys note qu'il n'est pas protégé contre l'eau. SoundGuys mesure environ 11 heures d'écoute par charge. Ils conviennent aux sportifs qui veulent rester attentifs à leur environnement.",
     "date": "2026-12-09",
-    "n": 15,
-    "tests": 19,
+    "n": 14,
+    "tests": 18,
     "sources": [
      "Frandroid",
      "Clubic",
@@ -42050,9 +42022,9 @@
     }
    ],
    "press": {
-    "avg": 7.590000000000001,
-    "n": 10,
-    "tests": 14,
+    "avg": 7.544444444444445,
+    "n": 9,
+    "tests": 13,
     "scope": "modele",
     "src": [
      "",
@@ -42067,12 +42039,6 @@
       "avant": 6.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 8.0,
-      "url": "https://www.nextpit.fr/sony-linkbuds-open-test-complet",
-      "date": ""
      },
      {
       "src": "Day-Technology",
@@ -42378,9 +42344,9 @@
     }
    ],
    "press": {
-    "avg": 7.55,
-    "n": 14,
-    "tests": 20,
+    "avg": 7.515384615384615,
+    "n": 13,
+    "tests": 19,
     "scope": "modele",
     "src": [
      "",
@@ -42411,12 +42377,6 @@
       "avant": 8.0,
       "corrige": "11/11/2026",
       "verifie": "11/11/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 8.0,
-      "url": "https://www.nextpit.fr/nothing-ear-open-test-complet",
-      "date": ""
      },
      {
       "src": "CowCotLand",
@@ -42710,21 +42670,15 @@
     }
    ],
    "press": {
-    "avg": 8.3,
-    "n": 8,
-    "tests": 8,
+    "avg": 8.057142857142857,
+    "n": 7,
+    "tests": 7,
     "scope": "modele",
     "src": [
      "",
      ""
     ],
     "notes": [
-     {
-      "src": "AndroidPit",
-      "score": 10.0,
-      "url": "https://www.nextpit.fr/soundcore-aerofit-2-test-complet",
-      "date": ""
-     },
      {
       "src": "Chip.de",
       "score": 9.6,
@@ -43673,22 +43627,15 @@
     }
    ],
    "press": {
-    "avg": 8.516666666666667,
-    "n": 12,
-    "tests": 16,
+    "avg": 8.381818181818183,
+    "n": 11,
+    "tests": 15,
     "scope": "gamme",
     "src": [
      "",
      ""
     ],
     "notes": [
-     {
-      "src": "Les Numériques",
-      "score": 10.0,
-      "url": "https://www.lesnumeriques.com/casque-gaming-micro/audeze-maxwell-2-anc-p78668/test.html",
-      "date": "2026-10-09",
-      "verifie": "11/11/2026"
-     },
      {
       "src": "Mac Sources",
       "score": 9.7,
@@ -43805,8 +43752,8 @@
    "synthese": {
     "texte": "PC Gamer, GamesRadar et SoundGuys s'accordent sur la qualité des transducteurs planaires de ce casque gaming : un son net sur tout le spectre, qui permet à PC Gamer de repérer de loin les déplacements ennemis et à GamesRadar de distinguer chaque couche dans les scènes chargées. GamesRadar trouve en contrepartie moins d'impact dans les basses que sur des modèles au son plus chaud, et SoundGuys entend un léger souffle dans les passages calmes.\n\nLe confort divise. Avec environ 560 g, PC Gamer ressent des douleurs à la mâchoire et à la tête au bout de quelques heures et juge les coussinets moins fermes que sur le premier Maxwell ; SoundGuys tient environ quatre heures avant une gêne, le similicuir des coussinets chauffant en intérieur. GamesRadar estime au contraire que le nouvel arceau, plus large, corrige les défauts de la première génération.\n\nL'autonomie annoncée de 80 heures convainc : SoundGuys a tenu plus d'une semaine à raison de huit heures par jour. La connectivité est riche (2,4 GHz, Bluetooth avec LE Audio et LDAC, USB-C, jack), mais PC Gamer regrette de ne pas pouvoir choisir la source à la main et des commandes moins faciles à trouver. Sans réduction de bruit active, il isole très bien de façon passive selon PC Gamer. Il s'adresse aux joueurs qui privilégient la fidélité du son à la légèreté.",
     "date": "2026-12-09",
-    "n": 12,
-    "tests": 16,
+    "n": 11,
+    "tests": 15,
     "sources": [
      "PC Gamer",
      "GamesRadar",
