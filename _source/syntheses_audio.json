@@ -275,17 +275,10 @@
  },
  {
   "id": "shokz-openfit-2",
-  "texte": "Treize médias ont noté l'OpenFit 2, pour une moyenne de 8,7/10. Absolute Geeks, Android Central et ExpertReviews donnent 10/10, AndroidPit, FrAndroid, Journal du Geek et Presse Citron 9/10, Clubic et Trusted Reviews 8/10. SoundGuys est le plus sévère avec 5,5/10.\n\nLes testeurs apprécient la liberté laissée aux oreilles, le son nettement plus puissant que sur la première génération et le bouton physique qui remplace le tactile. Ils regrettent l'absence de réduction de bruit, une légère fuite sonore, l'absence de détection de port et un prix proche de 200 €. Précision : l'offre suivie est la version 2+, les tests portent sur l'OpenFit 2.",
+  "texte": "Frandroid a testé la version 2+ suivie ici, Clubic et SoundGuys la version 2 ; d'après Clubic, la 2+ ajoute seulement la charge par induction et la compatibilité avec le son spatial. Les trois tests saluent le confort du crochet en silicone souple : Frandroid oublie les écouteurs au bout de quelques minutes, même en sport intense, et SoundGuys les a gardés en course, à vélo et en salle sans gêne. Clubic relève seulement un léger ballottement de la partie acoustique quand on secoue la tête.\n\nLe bouton physique, qui remplace les tapotements des premiers OpenFit, plaît partout, tout comme l'architecture à deux transducteurs. Frandroid entend des graves étonnants pour des écouteurs ouverts et des voix nettes ; SoundGuys est plus réservé et décrit un son plutôt sombre, aux basses modestes, qui ne vaut pas de bons intras. Sur la 2+, le mode Dolby Audio élargit la scène sur les films mais affaiblit les basses en musique, selon Frandroid.\n\nLes limites tiennent au format : pas de réduction de bruit, une fuite sonore audible à volume élevé et une écoute difficile dans une rue bruyante pour SoundGuys, qui regrette aussi l'absence de détection de port. Clubic trouve le boîtier de charge assez quelconque, et SoundGuys note qu'il n'est pas protégé contre l'eau. SoundGuys mesure environ 11 heures d'écoute par charge. Ils conviennent aux sportifs qui veulent rester attentifs à leur environnement.",
   "sources": [
-   "Absolute Geeks",
-   "Android Central",
-   "Expert Reviews",
-   "AndroidPit",
    "Frandroid",
-   "Journal du Geek",
-   "Presse-citron",
    "Clubic",
-   "Trusted Reviews",
    "SoundGuys"
   ]
  },
@@ -300,11 +293,11 @@
  },
  {
   "id": "shokz-opendots-one",
-  "texte": "Premiers écouteurs à clip de Shokz, les OpenDots One séduisent par leur légèreté et leur tenue : L&B Tech les garde sans bouger pendant des séances de sport, Digital Trends à la salle, et Presse-citron oublie qu'il les porte au quotidien. Le grave surprend pour un modèle ouvert ; Digital Trends le compte parmi les meilleurs qu'il ait entendus dans cette catégorie, tout en trouvant le médium un peu discret. L&B Tech est plus mesurée : son riche et détaillé, mais basses peu profondes et fuite sonore audible.\n\nLes avis se séparent sur le confort prolongé. Presse-citron ressent des douleurs autour de l'oreille au-delà de trois heures, Digital Trends une pression qui impose une pause, alors que L&B Tech n'a aucune gêne, y compris avec des lunettes. Les appels sont clairs en intérieur, mais L&B Tech trouve la voix transmise un peu fine et Digital Trends note des difficultés dehors.\n\nLes trois tests regrettent des commandes réduites à deux gestes et l'absence de réduction de bruit, ce qui les rend peu adaptés aux transports. L'autonomie et la charge sans fil du boîtier sont saluées. Ils s'adressent à qui veut écouter musique ou podcasts en restant conscient de son entourage, sans arceau derrière l'oreille.",
+  "texte": "Ces écouteurs se fixent sur le pavillon comme un clip. GameWave les a portés en running et en CrossFit sans qu'ils bougent et apprécie leur compatibilité avec des lunettes ; Les Numériques confirme un port stable sans pression sur le cartilage, mais constate que de forts mouvements de tête décalent l'écouteur et font perdre des basses. Le magazine les place un peu derrière les Huawei FreeClip 2, plus légers.\n\nLe son surprend Frandroid, qui ne s'attendait pas à un grave aussi généreux sur un modèle ouvert. Les Numériques est plus nuancé : une assise correcte dans le grave à volume modéré, qui décroche vite au-delà, et des haut-médiums appuyés à fort volume. GameWave préfère le rendu avec Dolby Audio activé, plus enveloppant.\n\nLes commandes par pincement et tapotement manquent de réactivité en course pour Les Numériques, alors que GameWave trouve le réglage du volume naturel. Frandroid et GameWave apprécient la détection de port, GameWave notant qu'elle coupe les deux écouteurs si l'on en prête un. Les Numériques mesure une latence qui oblige à compenser en vidéo, quand Frandroid n'a constaté aucun décalage. Sans réduction de bruit, l'isolation est quasi nulle et la fuite sonore s'entend dans un lieu calme. Les appels sont clairs en intérieur, moins face au vent selon GameWave.",
   "sources": [
-   "Presse-citron",
-   "Digital Trends",
-   "L&B Tech"
+   "Les Numériques",
+   "Frandroid",
+   "GameWave"
   ]
  },
  {
@@ -363,20 +356,20 @@
  },
  {
   "id": "razer-blackshark-v3-pro",
-  "texte": "Ce casque gaming sans fil de 367 g est jugé confortable sur de longues sessions par XBoxEra, ActuGaming et Kopfhörer, grâce à des coussinets en mousse à mémoire. Le micro amovible de 12 mm est un point fort pour ActuGaming, et la double connexion 2,4 GHz et Bluetooth simultanée plaît à XBoxEra.\n\nLe son divise un peu plus. ActuGaming trouve la séparation meilleure que sur le V2 Pro, avec des graves profonds pensés pour les FPS ; Kopfhörer décrit au contraire des médiums propres et des aigus détaillés, mais des graves qui manquent de punch. Le rendu THX Spatial améliore la localisation sur PC selon les deux premiers, au prix d'une légère perte de qualité pour ActuGaming.\n\nLa réduction de bruit est le vrai sujet de désaccord : XBoxEra la juge très efficace, alors qu'ActuGaming et Kopfhörer la trouvent moyenne, voix et clavier restant audibles. L'autonomie mesurée par ActuGaming varie de 70 heures environ sur PC à 30 ou 35 heures en double connexion. Kopfhörer n'a pas réussi à le faire fonctionner sur Xbox via l'adaptateur. Il s'adresse aux joueurs compétitifs ; ActuGaming y voit peu d'intérêt pour qui possède déjà un V2 Pro.",
+  "texte": "Frandroid, Clubic et Les Numériques s'accordent sur le confort de ce casque gaming malgré ses 367 g : Clubic l'a porté plus de quatre heures d'affilée sans gêne, Les Numériques apprécie ses coussinets en tissu maillé, plus respirants que du similicuir, et Frandroid salue l'articulation ajoutée entre l'arceau et les fourches. Frandroid trouve toutefois le serrage un peu fort et les oreillettes chaudes, et Les Numériques signale une fatigue des cervicales après de longues sessions.\n\nCôté son, Clubic décrit des graves, médiums et aigus équilibrés qui ne saturent pas, quand Frandroid relève un bas du spectre très mis en avant, utile dans les FPS mais parfois envahissant en musique, que l'égaliseur de Synapse permet de corriger. Le mode THX Spatial divise : réussi pour Clubic, métallique dans les films pour Frandroid. Les deux louent la clarté du micro amovible, mais pas son filtrage, qui laisse passer les bruits ambiants.\n\nLa réduction de bruit active est jugée efficace par Clubic et complète bien l'isolation passive pour Les Numériques, alors que Frandroid la trouve anecdotique. Les quatre modes de connexion (émetteur 2,4 GHz, Bluetooth, USB-C, mini-jack) et la lecture simultanée de deux sources séduisent Les Numériques, qui regrette une application Synapse instable. Clubic mesure environ 40 heures d'autonomie en 2,4 GHz avec la réduction de bruit et 50 heures sans. Il vise les joueurs compétitifs qui veulent un seul casque pour PC et consoles.",
   "sources": [
-   "XBoxEra",
-   "ActuGaming",
-   "Kopfhörer"
+   "Frandroid",
+   "Clubic",
+   "Les Numériques"
   ]
  },
  {
   "id": "turtle-beach-stealth-pro-ii",
-  "texte": "PC Gamer, FactorNews.com et Wccftech saluent d'abord le micro détachable de ce casque gaming : voix pleine et claire pour PC Gamer, réponse étendue qui ne s'écrase pas même avec la réduction de bruit au maximum pour FactorNews.com. Le son est jugé puissant sans masquer les bruits de pas, et la réduction de bruit active efficace pour un casque de jeu, même si FactorNews.com la trouve moins à l'aise sur les aigus.\n\nLe système de deux batteries échangeables plaît partout. L'autonomie annoncée est d'environ 40 heures par batterie ; FactorNews.com constate plutôt 30 à 35 heures selon les options activées, et PC Gamer n'a jamais réussi à vider le casque. Les connexions sans fil sont stables, et un second émetteur permet de passer d'une console au PC en un geste.\n\nLe poids d'environ 400 g reste confortable pour PC Gamer, mais le réglage de l'arceau est jugé difficile, et FactorNews.com compare son filet à celui des AirPods Max. Wccftech regrette que les émetteurs supplémentaires soient vendus à part. FactorNews.com relaie des signalements de volume faible sur PS5 et Switch 2. Il vise le joueur exigeant qui alterne entre plusieurs machines.",
+  "texte": "GameWave, PC Gamer et SoundGuys saluent la fabrication de ce casque gaming qui mêle métal, plastique et tissu. Son poids proche de 400 g divise : GameWave et PC Gamer le trouvent confortable grâce à ses coussinets épais, alors que SoundGuys ressent une pression gênante dès deux heures et doit faire une pause vers cinq heures. GameWave remarque qu'après de très longues sessions la tête finit par toucher l'arceau rigide, et PC Gamer comme SoundGuys jugent le réglage du bandeau dur à manipuler.\n\nLe son est son principal atout pour GameWave, qui décrit des graves présents sans écraser les voix et une scène ample en Dolby Atmos ; SoundGuys le recommande pour les jeux de tir tactiques. La réduction de bruit, réglable dans l'application, isole très bien selon GameWave. Le micro détachable restitue une voix claire et naturelle pour GameWave et PC Gamer, ce dernier préférant désactiver son filtrage par IA, qui aplatit la voix.\n\nLes deux batteries échangeables, rechargées dans la station qui sert aussi d'émetteur, plaisent aux trois médias : SoundGuys mesure un peu plus de 41 heures par batterie avec la réduction de bruit. La connexion simultanée en 2,4 GHz et Bluetooth et le passage d'une console au PC d'une pression sont appréciés. SoundGuys signale en revanche des plantages de l'application Swarm II. Il vise les joueurs qui alternent entre plusieurs machines.",
   "sources": [
+   "GameWave",
    "PC Gamer",
-   "FactorNews.com",
-   "Wccftech"
+   "SoundGuys"
   ]
  },
  {
@@ -390,15 +383,11 @@
  },
  {
   "id": "audeze-maxwell-2",
-  "texte": "Onze médias ont testé le Maxwell 2, moyenne 8,3/10. Les Numériques lui octroient 10/10, Basic Tutorials, IGN, Mac Sources et GameRevolution 9/10 ; SoundGuys descend à 7/10 et Tom's Hardware à 6/10.\n\nLe casque séduit par son son puissant mais nuancé et par sa longue autonomie, grâce à ses transducteurs planar. Il est jugé lourd et encombrant, ne lit pas plusieurs flux à la fois et son réglage par défaut est tranchant. L'offre suivie est la version PlayStation/PC. Il s'adresse donc à des joueurs sensibles à la qualité sonore, plus qu'à ceux qui veulent un équipement léger.",
+  "texte": "PC Gamer, GamesRadar et SoundGuys s'accordent sur la qualité des transducteurs planaires de ce casque gaming : un son net sur tout le spectre, qui permet à PC Gamer de repérer de loin les déplacements ennemis et à GamesRadar de distinguer chaque couche dans les scènes chargées. GamesRadar trouve en contrepartie moins d'impact dans les basses que sur des modèles au son plus chaud, et SoundGuys entend un léger souffle dans les passages calmes.\n\nLe confort divise. Avec environ 560 g, PC Gamer ressent des douleurs à la mâchoire et à la tête au bout de quelques heures et juge les coussinets moins fermes que sur le premier Maxwell ; SoundGuys tient environ quatre heures avant une gêne, le similicuir des coussinets chauffant en intérieur. GamesRadar estime au contraire que le nouvel arceau, plus large, corrige les défauts de la première génération.\n\nL'autonomie annoncée de 80 heures convainc : SoundGuys a tenu plus d'une semaine à raison de huit heures par jour. La connectivité est riche (2,4 GHz, Bluetooth avec LE Audio et LDAC, USB-C, jack), mais PC Gamer regrette de ne pas pouvoir choisir la source à la main et des commandes moins faciles à trouver. Sans réduction de bruit active, il isole très bien de façon passive selon PC Gamer. Il s'adresse aux joueurs qui privilégient la fidélité du son à la légèreté.",
   "sources": [
-   "Les Numériques",
-   "Basic Tutorials",
-   "IGN",
-   "Mac Sources",
-   "GameRevolution",
-   "SoundGuys",
-   "Tom's Hardware"
+   "PC Gamer",
+   "GamesRadar",
+   "SoundGuys"
   ]
  },
  {

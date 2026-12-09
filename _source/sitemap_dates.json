@@ -1,383 +1,383 @@
 {
 "": {
-"d": "2026-12-06",
-"h": "4575c2863966"
+"d": "2026-12-09",
+"h": "a867fd2261df"
 },
 "a-propos": {
 "d": "2026-10-30",
 "h": "d21f16c1c7e5"
 },
 "aspirateur-robot/": {
-"d": "2026-12-06",
-"h": "c8d9258417b2"
+"d": "2026-12-09",
+"h": "d2fc58728f44"
 },
 "aspirateur-robot/aspirateurs-balais-laveurs/": {
-"d": "2026-12-06",
-"h": "21bb80dee1d7"
+"d": "2026-12-09",
+"h": "05410a094cf5"
 },
 "aspirateur-robot/aspirateurs-balais/": {
-"d": "2026-12-06",
-"h": "63cd5f8b9740"
+"d": "2026-12-09",
+"h": "485b8fda3dfd"
 },
 "aspirateur-robot/dji-romo-p2/": {
-"d": "2026-12-06",
-"h": "c38911dada57"
+"d": "2026-12-09",
+"h": "bc87f15a71c7"
 },
 "aspirateur-robot/dreame-aqua10-ultra/": {
-"d": "2026-12-06",
-"h": "c97eab408e95"
+"d": "2026-12-09",
+"h": "9b479244d6b9"
 },
 "aspirateur-robot/dreame-d10-plus-gen-2/": {
-"d": "2026-12-06",
-"h": "fb67849465a5"
+"d": "2026-12-09",
+"h": "6d531bc3fe50"
 },
 "aspirateur-robot/dreame-h12-pro/": {
-"d": "2026-12-06",
-"h": "64e382408437"
+"d": "2026-12-09",
+"h": "9f6082a62b0e"
 },
 "aspirateur-robot/dreame-h14/": {
-"d": "2026-12-06",
-"h": "d3447bc34f0c"
+"d": "2026-12-09",
+"h": "1c1870a9fbb5"
 },
 "aspirateur-robot/dreame-h15-pro/": {
-"d": "2026-12-06",
-"h": "2a1a80d27a65"
+"d": "2026-12-09",
+"h": "2908b35081f8"
 },
 "aspirateur-robot/dreame-l10s-pro-gen-3/": {
-"d": "2026-12-06",
-"h": "0bf230fac083"
+"d": "2026-12-09",
+"h": "78314bcc7433"
 },
 "aspirateur-robot/dreame-l10s-ultra/": {
-"d": "2026-12-06",
-"h": "c433992d3ce2"
+"d": "2026-12-09",
+"h": "0d70ffcf0b58"
 },
 "aspirateur-robot/dreame-l40-ultra/": {
-"d": "2026-12-06",
-"h": "3bba6f904798"
+"d": "2026-12-09",
+"h": "5092992d8250"
 },
 "aspirateur-robot/dreame-r20/": {
-"d": "2026-12-06",
-"h": "0b12d9c231e7"
+"d": "2026-12-09",
+"h": "df13bbf613b8"
 },
 "aspirateur-robot/dreame-x50-ultra-complete/": {
-"d": "2026-12-06",
-"h": "4a12654de7f4"
+"d": "2026-12-09",
+"h": "586513592d76"
 },
 "aspirateur-robot/dreame-z30/": {
-"d": "2026-12-06",
-"h": "471dab47890b"
+"d": "2026-12-09",
+"h": "47173a9abded"
 },
 "aspirateur-robot/dyson-v11-absolute/": {
-"d": "2026-12-06",
-"h": "61127a1dfd3a"
+"d": "2026-12-09",
+"h": "4b9b91f7d928"
 },
 "aspirateur-robot/dyson-v12-detect-slim/": {
-"d": "2026-12-06",
-"h": "f8141c5a910b"
+"d": "2026-12-09",
+"h": "825a0334cf39"
 },
 "aspirateur-robot/dyson-v15-detect-absolute/": {
-"d": "2026-12-06",
-"h": "9ed0c9256a60"
+"d": "2026-12-09",
+"h": "20bfb9c067ad"
 },
 "aspirateur-robot/dyson-v16-piston-animal/": {
-"d": "2026-12-06",
-"h": "6a099838df37"
+"d": "2026-12-09",
+"h": "ce8c7c742b96"
 },
 "aspirateur-robot/ecovacs-deebot-t90-pro-omni/": {
-"d": "2026-12-06",
-"h": "9f6e70edb4c1"
+"d": "2026-12-09",
+"h": "6f9976ae5d81"
 },
 "aspirateur-robot/ecovacs-deebot-x11/": {
-"d": "2026-12-06",
-"h": "a275897928a1"
+"d": "2026-12-09",
+"h": "a7d6cee65763"
 },
 "aspirateur-robot/mova-e40-ultra/": {
-"d": "2026-12-06",
-"h": "2f9f26ff9541"
+"d": "2026-12-09",
+"h": "fe2f5e06f9ae"
 },
 "aspirateur-robot/mova-m50-ultra/": {
-"d": "2026-12-06",
-"h": "2206daf2e43c"
+"d": "2026-12-09",
+"h": "d4e24560e9a2"
 },
 "aspirateur-robot/mova-v70-ultra/": {
-"d": "2026-12-06",
-"h": "74655b8c9149"
+"d": "2026-12-09",
+"h": "1782ba225911"
 },
 "aspirateur-robot/mova-z60-ultra/": {
-"d": "2026-12-06",
-"h": "4c83a982382d"
+"d": "2026-12-09",
+"h": "2983bd3566b1"
 },
 "aspirateur-robot/narwal-flow-2/": {
-"d": "2026-12-06",
-"h": "b125da00c7a0"
+"d": "2026-12-09",
+"h": "114e884a2b06"
 },
 "aspirateur-robot/narwal-freo-z10-ultra/": {
-"d": "2026-12-06",
-"h": "2fafe19714eb"
+"d": "2026-12-09",
+"h": "0adf0e10bdef"
 },
 "aspirateur-robot/petit-prix/": {
-"d": "2026-12-06",
-"h": "43e750be6f05"
+"d": "2026-12-09",
+"h": "5dbf87ed9fbf"
 },
 "aspirateur-robot/roborock-h60-hub/": {
-"d": "2026-12-06",
-"h": "930381069492"
+"d": "2026-12-09",
+"h": "99173faa0b6d"
 },
 "aspirateur-robot/roborock-qrevo-curv-2/": {
-"d": "2026-12-06",
-"h": "ee8392a04686"
+"d": "2026-12-09",
+"h": "d72df206efb3"
 },
 "aspirateur-robot/roborock-qrevo-maxv/": {
-"d": "2026-12-06",
-"h": "9ca65c3c691e"
+"d": "2026-12-09",
+"h": "95e0e80e6e4a"
 },
 "aspirateur-robot/roborock-qrevo-s-pro/": {
-"d": "2026-12-06",
-"h": "32e7c3675990"
+"d": "2026-12-09",
+"h": "326a9a75f1d3"
 },
 "aspirateur-robot/roborock-saros-10r/": {
-"d": "2026-12-06",
-"h": "31b38f5d8747"
+"d": "2026-12-09",
+"h": "e548e5fd161e"
 },
 "aspirateur-robot/roborock-saros-20/": {
-"d": "2026-12-06",
-"h": "47e4a97d7c4b"
+"d": "2026-12-09",
+"h": "e4d99104fcbf"
 },
 "aspirateur-robot/robots-aspirateurs-animaux/": {
-"d": "2026-12-06",
-"h": "7ca0d2ec7857"
+"d": "2026-12-09",
+"h": "bda6793bace5"
 },
 "aspirateur-robot/robots-aspirateurs-laveurs/": {
-"d": "2026-12-06",
-"h": "c8196bf47d6b"
+"d": "2026-12-09",
+"h": "81187ff6f377"
 },
 "aspirateur-robot/samsung-bespoke-jet/": {
-"d": "2026-12-06",
-"h": "e683954fc786"
+"d": "2026-12-09",
+"h": "1d3cda5c37e1"
 },
 "aspirateur-robot/samsung-jet-90/": {
-"d": "2026-12-06",
-"h": "1aeb6be670d2"
+"d": "2026-12-09",
+"h": "b95a5bbffc3c"
 },
 "aspirateur-robot/tineco-floor-one-s7-pro/": {
-"d": "2026-12-06",
-"h": "4766aaa8fab9"
+"d": "2026-12-09",
+"h": "5268dea7417e"
 },
 "aspirateur-robot/tineco-floor-one-s9-artist/": {
-"d": "2026-12-06",
-"h": "2bcdabed5eb7"
+"d": "2026-12-09",
+"h": "eea92f02069f"
 },
 "audio/": {
-"d": "2026-12-06",
-"h": "21c8e0d4d2c4"
+"d": "2026-12-09",
+"h": "dafd97bb7c03"
 },
 "audio/apple-airpods-4-anc/": {
-"d": "2026-12-06",
-"h": "aabd11c797b2"
+"d": "2026-12-09",
+"h": "a429cdd66b2a"
 },
 "audio/apple-airpods-max-2/": {
-"d": "2026-12-06",
-"h": "b90a621dcfae"
+"d": "2026-12-09",
+"h": "cd780311ae09"
 },
 "audio/apple-airpods-pro-3/": {
-"d": "2026-12-06",
-"h": "475c41434b75"
+"d": "2026-12-09",
+"h": "5cf7e65a6d67"
 },
 "audio/audeze-maxwell-2/": {
-"d": "2026-12-06",
-"h": "ef49876302f7"
+"d": "2026-12-09",
+"h": "1f3d6f6d1af8"
 },
 "audio/bose-quietcomfort-ultra-earbuds-2e-gen/": {
-"d": "2026-12-06",
-"h": "e97e750f95e1"
+"d": "2026-12-09",
+"h": "24f07be283f3"
 },
 "audio/bose-soundlink-flex-2e-gen/": {
-"d": "2026-12-06",
-"h": "e8bd49b3fbdc"
+"d": "2026-12-09",
+"h": "ef50b2a3c286"
 },
 "audio/casques-bluetooth/": {
-"d": "2026-12-06",
-"h": "794c28a0fccd"
+"d": "2026-12-09",
+"h": "8b4997d33305"
 },
 "audio/casques-gaming/": {
-"d": "2026-12-06",
-"h": "734fe205be44"
+"d": "2026-12-09",
+"h": "b625e84de38b"
 },
 "audio/cmf-buds-pro-2/": {
-"d": "2026-12-06",
-"h": "2e98e667f3a5"
+"d": "2026-12-09",
+"h": "5ecb23194f1f"
 },
 "audio/cmf-headphone-pro/": {
-"d": "2026-12-06",
-"h": "978bdf8fe8e6"
+"d": "2026-12-09",
+"h": "0841d25dbc47"
 },
 "audio/ecouteurs-open-ear/": {
-"d": "2026-12-06",
-"h": "e92334efa2f9"
+"d": "2026-12-09",
+"h": "5fabfea2c5e4"
 },
 "audio/ecouteurs-reduction-de-bruit/": {
-"d": "2026-12-06",
-"h": "bb611051d1d9"
+"d": "2026-12-09",
+"h": "1dfdc1413be2"
 },
 "audio/enceintes-bluetooth/": {
-"d": "2026-12-06",
-"h": "5f2625292f6e"
+"d": "2026-12-09",
+"h": "8d9666a40101"
 },
 "audio/google-pixel-buds-pro-2/": {
-"d": "2026-12-06",
-"h": "3cadecc90775"
+"d": "2026-12-09",
+"h": "3da11e2324c1"
 },
 "audio/huawei-freeclip/": {
-"d": "2026-12-06",
-"h": "26e851cf5fa0"
+"d": "2026-12-09",
+"h": "8bc1ab219130"
 },
 "audio/hyperx-cloud-alpha-2/": {
-"d": "2026-12-06",
-"h": "ec7c4fe9dcfc"
+"d": "2026-12-09",
+"h": "50a8614dcaa5"
 },
 "audio/jbl-charge-6/": {
-"d": "2026-12-06",
-"h": "0a53172e6380"
+"d": "2026-12-09",
+"h": "8dc854215642"
 },
 "audio/jbl-flip-7/": {
-"d": "2026-12-06",
-"h": "129247364e2f"
+"d": "2026-12-09",
+"h": "7c43fae475ef"
 },
 "audio/jbl-go-5/": {
-"d": "2026-12-06",
-"h": "d54a42f0ed5d"
+"d": "2026-12-09",
+"h": "c06e3c0743e5"
 },
 "audio/jbl-grip/": {
-"d": "2026-12-06",
-"h": "dd6d0ba1593b"
+"d": "2026-12-09",
+"h": "84ff586f5ef3"
 },
 "audio/jbl-live-780nc/": {
-"d": "2026-12-06",
-"h": "69edcc8d95e5"
+"d": "2026-12-09",
+"h": "16ade9f93f12"
 },
 "audio/jbl-tour-one-m3/": {
-"d": "2026-12-06",
-"h": "4d06ff03f9dd"
+"d": "2026-12-09",
+"h": "2f07e3b63a17"
 },
 "audio/marshall-emberton-iii/": {
-"d": "2026-12-06",
-"h": "0d5838f80e37"
+"d": "2026-12-09",
+"h": "658e5158eb3e"
 },
 "audio/nothing-ear-3a/": {
-"d": "2026-12-06",
-"h": "6e924caece9a"
+"d": "2026-12-09",
+"h": "29e20312cae0"
 },
 "audio/nothing-ear-open/": {
-"d": "2026-12-06",
-"h": "5915db7a8019"
+"d": "2026-12-09",
+"h": "f176d14aecb8"
 },
 "audio/nothing-headphone-1/": {
-"d": "2026-12-06",
-"h": "13a108336568"
+"d": "2026-12-09",
+"h": "fd170665b9e0"
 },
 "audio/razer-barracuda-v2-pro/": {
-"d": "2026-12-06",
-"h": "23b5e40aa6d2"
+"d": "2026-12-09",
+"h": "f14b253ca5f3"
 },
 "audio/razer-blackshark-v3-pro/": {
-"d": "2026-12-06",
-"h": "8aead0f7cac4"
+"d": "2026-12-09",
+"h": "59be3885db1a"
 },
 "audio/razer-kraken-kitty-v3-pro/": {
-"d": "2026-12-06",
-"h": "9ec0b52b9c6f"
+"d": "2026-12-09",
+"h": "6be97ccbdb34"
 },
 "audio/samsung-galaxy-buds4-pro/": {
-"d": "2026-12-06",
-"h": "8203b565df6c"
+"d": "2026-12-09",
+"h": "f250bb63e9ae"
 },
 "audio/sennheiser-accentum-plus/": {
-"d": "2026-12-06",
-"h": "5262a0a010df"
+"d": "2026-12-09",
+"h": "4f9fea7b753d"
 },
 "audio/sennheiser-momentum-5/": {
-"d": "2026-12-06",
-"h": "9f81903b7a70"
+"d": "2026-12-09",
+"h": "330cb1b40fe7"
 },
 "audio/sennheiser-momentum-true-wireless-5/": {
-"d": "2026-12-06",
-"h": "a99799969003"
+"d": "2026-12-09",
+"h": "043a743ce05d"
 },
 "audio/shokz-opendots-one/": {
-"d": "2026-12-06",
-"h": "b6377315c2ea"
+"d": "2026-12-09",
+"h": "04ff30d1117a"
 },
 "audio/shokz-openfit-2/": {
-"d": "2026-12-06",
-"h": "c7e10ec04de9"
+"d": "2026-12-09",
+"h": "e3482af9f2f5"
 },
 "audio/shokz-openrun-pro-2/": {
-"d": "2026-12-06",
-"h": "6970b01ff24a"
+"d": "2026-12-09",
+"h": "cc15a81e0b67"
 },
 "audio/sonos-roam-2/": {
-"d": "2026-12-06",
-"h": "e257130e4274"
+"d": "2026-12-09",
+"h": "3fe1ff0c0d18"
 },
 "audio/sony-inzone-e9/": {
-"d": "2026-12-06",
-"h": "d30d2c0bdd4e"
+"d": "2026-12-09",
+"h": "19dd12c0e32f"
 },
 "audio/sony-linkbuds-clip/": {
-"d": "2026-12-06",
-"h": "3a5cafbb70ef"
+"d": "2026-12-09",
+"h": "4d5d8422b579"
 },
 "audio/sony-linkbuds-open/": {
-"d": "2026-12-06",
-"h": "efc01a6227f0"
+"d": "2026-12-09",
+"h": "054053d22d60"
 },
 "audio/sony-ult-field-1/": {
-"d": "2026-12-06",
-"h": "d6e1eeeed9cb"
+"d": "2026-12-09",
+"h": "e6306ec9f937"
 },
 "audio/sony-ult-wear/": {
-"d": "2026-12-06",
-"h": "a7afb816833f"
+"d": "2026-12-09",
+"h": "7dbaff90f137"
 },
 "audio/sony-wf-1000xm6/": {
-"d": "2026-12-06",
-"h": "b047b3ce765a"
+"d": "2026-12-09",
+"h": "67b2d6eb47a2"
 },
 "audio/sony-wf-c710n/": {
-"d": "2026-12-06",
-"h": "faf11c948960"
+"d": "2026-12-09",
+"h": "125340425e5a"
 },
 "audio/sony-wh-1000xm5/": {
-"d": "2026-12-06",
-"h": "4bbf8a297ee5"
+"d": "2026-12-09",
+"h": "de7eac2c3375"
 },
 "audio/sony-wh-1000xm6/": {
-"d": "2026-12-06",
-"h": "625a419aa830"
+"d": "2026-12-09",
+"h": "23ccc7525a0d"
 },
 "audio/soundcore-aerofit-2-pro/": {
-"d": "2026-12-06",
-"h": "c06cc635fa77"
+"d": "2026-12-09",
+"h": "9ea9b8a03695"
 },
 "audio/soundcore-aerofit-2/": {
-"d": "2026-12-06",
-"h": "fe3acf2dd6d9"
+"d": "2026-12-09",
+"h": "d32200abd12c"
 },
 "audio/steelseries-arctis-nova-pro-omni/": {
-"d": "2026-12-06",
-"h": "d7479ccde7e4"
+"d": "2026-12-09",
+"h": "58b85f20343b"
 },
 "audio/turtle-beach-stealth-pro-ii/": {
-"d": "2026-12-06",
-"h": "8366a1669b56"
+"d": "2026-12-09",
+"h": "44e3bf15e2cf"
 },
 "audio/ue-wonderboom-4/": {
-"d": "2026-12-06",
-"h": "13dcc60baf3a"
+"d": "2026-12-09",
+"h": "7ebe0b4465e9"
 },
 "black-friday/": {
-"d": "2026-12-06",
-"h": "8333ac8db23e"
+"d": "2026-12-09",
+"h": "c35b5a3a5b28"
 },
 "ecran-pc/": {
 "d": "2026-11-27",
@@ -500,76 +500,76 @@
 "h": "c96d664d5513"
 },
 "etude-notes-presse/": {
-"d": "2026-12-06",
-"h": "40a04b761e0b"
+"d": "2026-12-09",
+"h": "754b2f50fedd"
 },
 "imprimante/": {
-"d": "2026-12-06",
-"h": "ae8c6609edde"
+"d": "2026-12-09",
+"h": "a23e0e23ee69"
 },
 "imprimante/canon-pixma-ts7550i/": {
-"d": "2026-12-06",
-"h": "a6fe1152b63b"
+"d": "2026-12-09",
+"h": "bcf1130e86dc"
 },
 "imprimante/canon-selphy-cp1500/": {
-"d": "2026-12-06",
-"h": "76d4ba76beaf"
+"d": "2026-12-09",
+"h": "22f1163c6cbf"
 },
 "imprimante/canon-selphy-qx20/": {
-"d": "2026-12-06",
-"h": "0778b30e9cb5"
+"d": "2026-12-09",
+"h": "ad6171ab012e"
 },
 "imprimante/epson-ecotank-et-2856/": {
-"d": "2026-12-06",
-"h": "a75e873c18f0"
+"d": "2026-12-09",
+"h": "478db066e07b"
 },
 "imprimante/epson-ecotank-et-4856/": {
-"d": "2026-12-06",
-"h": "aaf81edeebdd"
+"d": "2026-12-09",
+"h": "620d2b99293a"
 },
 "imprimante/epson-ecotank-photo-et-8550/": {
-"d": "2026-12-06",
-"h": "5b7b642c921d"
+"d": "2026-12-09",
+"h": "372ac7e03087"
 },
 "imprimante/fujifilm-instax-link-wide/": {
-"d": "2026-12-06",
-"h": "d87659477075"
+"d": "2026-12-09",
+"h": "c9269d7e729f"
 },
 "imprimante/kodak-step/": {
-"d": "2026-12-06",
-"h": "50f99cad4936"
+"d": "2026-12-09",
+"h": "30f85b0fed9f"
 },
 "imprimante/laser-couleur/": {
-"d": "2026-12-06",
-"h": "2b34aba83943"
+"d": "2026-12-09",
+"h": "3b5054df3bb7"
 },
 "imprimante/laser-noir-et-blanc/": {
-"d": "2026-12-06",
-"h": "bc3a1d6bf345"
+"d": "2026-12-09",
+"h": "faa3d9185887"
 },
 "imprimante/petit-prix/": {
-"d": "2026-12-06",
-"h": "704252ee2916"
+"d": "2026-12-09",
+"h": "58837711a6d6"
 },
 "imprimante/photo/": {
-"d": "2026-12-06",
-"h": "18b1565475af"
+"d": "2026-12-09",
+"h": "dd57ca0a1a69"
 },
 "imprimante/reservoir/": {
-"d": "2026-12-06",
-"h": "ab235e3bfafd"
+"d": "2026-12-09",
+"h": "0d8f70668706"
 },
 "imprimante/xerox-c320/": {
-"d": "2026-12-06",
-"h": "077af1acc0dd"
+"d": "2026-12-09",
+"h": "72c40309d512"
 },
 "mentions-legales": {
 "d": "2026-10-30",
 "h": "3bb8f8bf5af3"
 },
 "methode": {
-"d": "2026-12-06",
-"h": "bab55320058f"
+"d": "2026-12-09",
+"h": "d6cfa13cf5b2"
 },
 "ordinateur-de-bureau/": {
 "d": "2026-12-06",
@@ -816,8 +816,8 @@
 "h": "0e58ef1c3902"
 },
 "pc-portable/lenovo-ideapad-slim-3/": {
-"d": "2026-12-06",
-"h": "0cb1767b18a3"
+"d": "2026-12-09",
+"h": "002f91566862"
 },
 "pc-portable/lenovo-ideapad-slim-3x-15/": {
 "d": "2026-12-06",
@@ -1092,123 +1092,123 @@
 "h": "e64d6cdd0222"
 },
 "tv/": {
-"d": "2026-12-06",
-"h": "e85935600e3e"
+"d": "2026-12-09",
+"h": "48a145e50f23"
 },
 "tv/50-55-pouces/": {
-"d": "2026-12-06",
-"h": "1fbf873c9e8b"
+"d": "2026-12-09",
+"h": "e9d6b7da798c"
 },
 "tv/65-pouces-et-plus/": {
-"d": "2026-12-06",
-"h": "8e677cd893bf"
+"d": "2026-12-09",
+"h": "186a7757fde6"
 },
 "tv/barres-de-son/": {
-"d": "2026-12-06",
-"h": "2827aac296e5"
+"d": "2026-12-09",
+"h": "d167b84ea5c7"
 },
 "tv/hisense-e7q-pro-55/": {
-"d": "2026-12-06",
-"h": "952a45327b07"
+"d": "2026-12-09",
+"h": "113b8d2256af"
 },
 "tv/hisense-e7q-pro-65/": {
-"d": "2026-12-06",
-"h": "24cd10d039fc"
+"d": "2026-12-09",
+"h": "f2f4ba9376f5"
 },
 "tv/hisense-hs2100/": {
-"d": "2026-12-06",
-"h": "a27b52d475cb"
+"d": "2026-12-09",
+"h": "8a242e646562"
 },
 "tv/hisense-u7q-55/": {
-"d": "2026-12-06",
-"h": "882f453d409f"
+"d": "2026-12-09",
+"h": "342f40d68934"
 },
 "tv/hisense-u7q-pro-65/": {
-"d": "2026-12-06",
-"h": "7372af9c6515"
+"d": "2026-12-09",
+"h": "f1fb9b576dd3"
 },
 "tv/lg-oled-c5-48/": {
-"d": "2026-12-06",
-"h": "6655ac6d7d98"
+"d": "2026-12-09",
+"h": "c3eb98ca1302"
 },
 "tv/lg-oled-g5-55/": {
-"d": "2026-12-06",
-"h": "d6d7fb3cfd0b"
+"d": "2026-12-09",
+"h": "fd20d0c8f98c"
 },
 "tv/lg-qned85-55/": {
-"d": "2026-12-06",
-"h": "920356372a0e"
+"d": "2026-12-09",
+"h": "92d3c6b393bc"
 },
 "tv/lg-qned85-65/": {
-"d": "2026-12-06",
-"h": "496f693b9f77"
+"d": "2026-12-09",
+"h": "debf311d679a"
 },
 "tv/petit-prix/": {
-"d": "2026-12-06",
-"h": "a35948b53c82"
+"d": "2026-12-09",
+"h": "53547466153b"
 },
 "tv/petits-formats/": {
-"d": "2026-12-06",
-"h": "32ecba6313a2"
+"d": "2026-12-09",
+"h": "aaf22c3bbb62"
 },
 "tv/samsung-crystal-uhd-u8000f-55/": {
-"d": "2026-12-06",
-"h": "3777339e367f"
+"d": "2026-12-09",
+"h": "9b5cf72dc32a"
 },
 "tv/samsung-hw-qs700f/": {
-"d": "2026-12-06",
-"h": "b1b750e2f6ef"
+"d": "2026-12-09",
+"h": "e3c4c273e054"
 },
 "tv/samsung-neo-qled-qn80f-50/": {
-"d": "2026-12-06",
-"h": "6665d845b0fc"
+"d": "2026-12-09",
+"h": "7d32347d7ffe"
 },
 "tv/samsung-neo-qled-qn80f-55/": {
-"d": "2026-12-06",
-"h": "af3914f9408c"
+"d": "2026-12-09",
+"h": "78533398b639"
 },
 "tv/samsung-neo-qled-qn80f-65/": {
-"d": "2026-12-06",
-"h": "97158ec6fc5d"
+"d": "2026-12-09",
+"h": "0a2f74c21907"
 },
 "tv/samsung-neo-qled-qn90f-50/": {
-"d": "2026-12-06",
-"h": "8530ab9ccf92"
+"d": "2026-12-09",
+"h": "27e91e6d5560"
 },
 "tv/samsung-oled-s90f-42/": {
-"d": "2026-12-06",
-"h": "ce1993de6f6b"
+"d": "2026-12-09",
+"h": "e390c076ae82"
 },
 "tv/samsung-oled-s90f-65/": {
-"d": "2026-12-06",
-"h": "a3c1aa6d166d"
+"d": "2026-12-09",
+"h": "83b9391fccb9"
 },
 "tv/sonos-beam-ultra/": {
-"d": "2026-12-06",
-"h": "fc8ac98aab6c"
+"d": "2026-12-09",
+"h": "38d69328fcc4"
 },
 "tv/sony-bravia-3-43/": {
-"d": "2026-12-06",
-"h": "8463e7aa4b25"
+"d": "2026-12-09",
+"h": "267a6b24218f"
 },
 "tv/sony-bravia-3-55/": {
-"d": "2026-12-06",
-"h": "77b79855349c"
+"d": "2026-12-09",
+"h": "a862cbf5c4b1"
 },
 "tv/sony-bravia-3-65/": {
-"d": "2026-12-06",
-"h": "bbccb51e1cf6"
+"d": "2026-12-09",
+"h": "87c27d398560"
 },
 "tv/sony-bravia-theatre-bar-7/": {
-"d": "2026-12-06",
-"h": "6ea71d9ec654"
+"d": "2026-12-09",
+"h": "d13ee6ff2a4a"
 },
 "tv/tcl-p7k-65/": {
-"d": "2026-12-06",
-"h": "733fb9ce1e2b"
+"d": "2026-12-09",
+"h": "76d3cdb53dbb"
 },
 "tv/tcl-q65h/": {
-"d": "2026-12-06",
-"h": "0785e610205c"
+"d": "2026-12-09",
+"h": "7b9c53c76120"
 }
 }
