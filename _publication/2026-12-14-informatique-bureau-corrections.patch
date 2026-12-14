@@ -1,0 +1,259 @@
+diff --git a/_source/data.json b/_source/data.json
+index 09752a0..bbc4ebc 100644
+--- a/_source/data.json
++++ b/_source/data.json
+@@ -8020,21 +8020,15 @@
+    ],
+    "id": "ideacentre-mini",
+    "press": {
+-    "avg": 7.2,
+-    "n": 3,
+-    "tests": 3,
++    "avg": 7.6,
++    "n": 1,
++    "tests": 1,
+     "scope": "gamme",
+     "src": [
+      "Synthèse CommentChoisir",
+      "https://www.commentchoisir.fr/test-Lenovo_IdeaCentre+Mini+01IRH.htm"
+     ],
+     "notes": [
+-     {
+-      "src": "Labo Fnac",
+-      "score": 8.0,
+-      "url": "https://leclaireur.fnac.com/test/573267-test-labo-du-lenovo-ideacentre-mini-01irh8-73fc-un-pc-discret-pour-la-bureautique/",
+-      "date": "2025-02-12"
+-     },
+      {
+       "src": "Chip.de",
+       "score": 7.6,
+@@ -8043,12 +8037,6 @@
+       "avant": 6.0,
+       "corrige": "10/10/2026",
+       "verifie": "16/10/2026"
+-     },
+-     {
+-      "src": "Labo Fnac",
+-      "score": 6.0,
+-      "url": "https://leclaireur.fnac.com/test/573466-test-labo-du-lenovo-ideacentre-mini-01irh8-74fc-un-mini-pc-aux-performances-limitees/",
+-      "date": "2025-02-13"
+      }
+     ]
+    },
+@@ -8292,23 +8280,15 @@
+    ],
+    "id": "asus-v500",
+    "press": {
+-    "avg": 8.2,
+-    "n": 3,
+-    "tests": 4,
++    "avg": 7.75,
++    "n": 2,
++    "tests": 3,
+     "scope": "gamme",
+     "src": [
+      "",
+      ""
+     ],
+     "notes": [
+-     {
+-      "src": "DigitalReg",
+-      "score": 9.1,
+-      "url": "https://digitalreg.net/news/technology/pc/asus-v501mv-review/",
+-      "date": "2026-09-02",
+-      "ajout": "20/11/2026",
+-      "verifie": "20/11/2026"
+-     },
+      {
+       "src": "Fossbytes",
+       "score": 8.2,
+@@ -8947,9 +8927,9 @@
+    ],
+    "id": "mac-studio-m5max",
+    "press": {
+-    "avg": 9.183333333333334,
+-    "n": 6,
+-    "tests": 7,
++    "avg": 9.22,
++    "n": 5,
++    "tests": 6,
+     "scope": "modele",
+     "src": [
+      "",
+@@ -9000,15 +8980,6 @@
+       "ajout": "14/12/2026",
+       "verifie": "14/12/2026"
+      },
+-     {
+-      "src": "Wired",
+-      "score": 9.0,
+-      "url": "https://www.wired.com/review/apple-mac-studio-m5-ultra-2026/",
+-      "date": "2026-10-01",
+-      "avant": null,
+-      "corrige": "10/10/2026",
+-      "verifie": "16/10/2026"
+-     },
+      {
+       "src": "Les Numériques",
+       "score": null,
+@@ -9080,7 +9051,7 @@
+    "press": {
+     "avg": 8.310526315789474,
+     "n": 19,
+-    "tests": 26,
++    "tests": 25,
+     "scope": "modele",
+     "src": [
+      "Synthèse CommentChoisir",
+@@ -9262,12 +9233,6 @@
+       "url": "https://www.connect.de/testbericht/geekom-a9-max-mini-ai-pc-2026-edition-test-3212586.html",
+       "date": "2026-05-27"
+      },
+-     {
+-      "src": "Neowin",
+-      "score": null,
+-      "url": "https://www.neowin.net/reviews/geekom-a9-max-2026-edition-review-a-tiny-but-powerful-ai-mini-pc-with-86-tops/",
+-      "date": "2026-05-10"
+-     },
+      {
+       "src": "Neowin",
+       "score": null,
+@@ -10283,7 +10248,7 @@
+    "press": {
+     "avg": 8.333333333333334,
+     "n": 3,
+-    "tests": 4,
++    "tests": 3,
+     "scope": "gamme",
+     "src": [
+      "",
+@@ -10312,12 +10277,6 @@
+       "url": "https://www.windowscentral.com/hardware/lenovo/lenovo-loq-tower-gen-9-review",
+       "date": "2025-05-18",
+       "verifie": "16/10/2026"
+-     },
+-     {
+-      "src": "Digital Trends",
+-      "score": null,
+-      "url": "https://www.digitaltrends.com/computing/lenovo-low-tower-17irr9-review/",
+-      "date": "2025-01-01"
+      }
+     ],
+     "src_initiale": [
+@@ -11419,9 +11378,9 @@
+    ],
+    "id": "geekom-a7",
+    "press": {
+-    "avg": 8.246666666666666,
+-    "n": 15,
+-    "tests": 21,
++    "avg": 8.264285714285714,
++    "n": 14,
++    "tests": 19,
+     "scope": "modele",
+     "src": [
+      "Synthèse CommentChoisir",
+@@ -11514,12 +11473,6 @@
+       "url": "https://nerdtechy.com/geekom-a7-review",
+       "date": "2024-03-25"
+      },
+-     {
+-      "src": "TechPowerUp",
+-      "score": 8.0,
+-      "url": "https://www.techpowerup.com/review/geekom-a7-max/",
+-      "date": "2026-05-12"
+-     },
+      {
+       "src": "Notebookcheck",
+       "score": 7.8,
+@@ -11563,12 +11516,6 @@
+       "url": "https://www.clubic.com/actualite-600148-test-du-geekom-a7-max-r9-7940hs-un-mini-pc-polyvalent-qui-tente-de-lutter-contre-l-inflation.html",
+       "date": "2026-02-15"
+      },
+-     {
+-      "src": "Neowin",
+-      "score": null,
+-      "url": "https://www.neowin.net/reviews/geekom-a7-max-review-an-oxymoron-of-untapped-gaming-potential/",
+-      "date": "2026-01-16"
+-     },
+      {
+       "src": "Press Start",
+       "score": null,
+@@ -12945,7 +12892,7 @@
+    "press": {
+     "avg": 8.0,
+     "n": 1,
+-    "tests": 6,
++    "tests": 3,
+     "scope": "gamme",
+     "src": [
+      "",
+@@ -12968,33 +12915,12 @@
+       "url": "https://www.alloftheaboveph.com/2025/10/review-asus-v400-aio-all-in-one-you-need.html",
+       "date": "2025-10-20"
+      },
+-     {
+-      "src": "Digit",
+-      "score": null,
+-      "url": "https://www.digit.in/feature/general/asus-v470va-all-in-one-review-a-27-inch-display-that-looks-and-works-like-a-premium-desktop.html",
+-      "date": "2025-07-30",
+-      "ajout": "20/11/2026"
+-     },
+-     {
+-      "src": "Gadgets360",
+-      "score": null,
+-      "url": "https://www.gadgets360.com/laptops/reviews/asus-v470va-all-in-one-pc-review-8730244",
+-      "date": "2025-06-22",
+-      "ajout": "20/11/2026"
+-     },
+      {
+       "src": "Outlook Business",
+       "score": null,
+       "url": "https://www.outlookbusiness.com/deeptech/tech/asus-v440-all-in-one-pc-review-a-sleek-modern-aio-for-those-behind-the-desk-at-an-office",
+       "date": "2025-06-23",
+       "ajout": "20/11/2026"
+-     },
+-     {
+-      "src": "XpertPick",
+-      "score": null,
+-      "url": "https://www.xpertpick.com/laptops/reviews/asus-aio-v470-review-clean-design-smart-features-but-performance-feels-limited/",
+-      "date": "2026-04-01",
+-      "ajout": "20/11/2026"
+      }
+     ],
+     "src_initiale": [
+@@ -13048,32 +12974,14 @@
+    "id": "aspire-c27",
+    "press": {
+     "avg": 6.0,
+-    "n": 4,
+-    "tests": 7,
++    "n": 1,
++    "tests": 4,
+     "scope": "gamme",
+     "src": [
+      "Synthèse CommentChoisir",
+      "https://www.commentchoisir.fr/test-Acer_Aspire+C27.htm"
+     ],
+     "notes": [
+-     {
+-      "src": "Digital Weekly",
+-      "score": 6.0,
+-      "url": "https://www.pcverge.com/acer-aspire-c27-1655-ua93/",
+-      "date": "2022-03-07"
+-     },
+-     {
+-      "src": "Digital Weekly",
+-      "score": 6.0,
+-      "url": "https://www.digitweek.com/acer-aspire-c27-1655-ua91-review/",
+-      "date": "2022-07-12"
+-     },
+-     {
+-      "src": "Digital Weekly",
+-      "score": 6.0,
+-      "url": "https://www.digitweek.com/acer-aspire-c27-1700-ua91-review/",
+-      "date": "2022-10-06"
+-     },
+      {
+       "src": "PCMag",
+       "score": 6.0,
