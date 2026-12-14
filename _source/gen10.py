@@ -176,6 +176,16 @@ def cta_txt(o):
     return f'{euro2(o["price"])} chez {E(o["m"])} →' if prix_exact(o) else f'Voir chez {E(o["m"])} →'
 
 
+HORS_STOCK = "Plus en vente chez les marchands que nous suivons à ce jour."
+
+
+def cta_html(o, cls="cta"):
+    """Bouton d'achat ; une simple mention quand le produit n'est plus en vente chez aucun marchand suivi (14/12/2026)."""
+    if o is None:
+        return f'<span class="p-buy-n{" p-mob" if "p-mob" in cls else ""}">{HORS_STOCK}</span>'
+    return f'<a class="{cls}" href="{E(o["url"])}" target="_blank" rel="{rel_m(o["m"])}">{cta_txt(o)}</a>'
+
+
 # Carte « Avant d'acheter : le n° 1 de ce top » en haut de fiche (point 5 de l'analyse du 20/10/2026) : prête, non retenue pour l'instant.
 CARTE_N1 = False  # remplacée le 20/10/2026 (v13) par le radar de la fiche (radar_fiche) ;   # affichée sur ordinateur seulement (extra16.css), choix de Matthieu du 20/10/2026 sur la maquette
 
@@ -241,15 +251,18 @@ for pid, n in DATA["items"].items():
     rated = tests if tests["avg"] is not None else None
     # Liens marchands : uniquement là où le produit est en vente (sauf s'il ne reste aucune offre),
     # le marchand affilié en premier, puis l'ordre du dernier prix connu.
-    offers = [o for o in n["offers"] if o.get("dispo", True)] or n["offers"]
+    # Décision de Matthieu du 14/12/2026 : un produit qui n'est plus en vente chez aucun marchand suivi reste en ligne,
+    # sans lien marchand (plus de repli sur les offres indisponibles) ; son dernier prix indicatif reste affiché.
+    offers = [o for o in n["offers"] if o.get("dispo", True)]
     offers = sorted(offers, key=lambda o: (AFFILIATED.index(o["m"]) if o["m"] in AFFILIATED else len(AFFILIATED), o["price"]))
     d = dict(id=pid, cat=n["cat"], short=n["short"], ref=n["ref"], badge=n["badge"], idx=None,
-             p=float(n.get("prix") or min(o["price"] for o in offers)),
+             p=float(n.get("prix") or min(o["price"] for o in (offers or n["offers"]))),
              r=(n["rating"] if n.get("rating") and n.get("nrev", 0) >= 3 else -1), nrev=n.get("nrev", 0),
              verdict=n["verdict"], strengths=n["strengths"], weak=n["weak"], m=tuple(n["m"]),
-             press=rated, tests=tests, offers=offers, img=n.get("img"), configs=None, url=offers[0]["url"], synthese=n.get("synthese"))
+             press=rated, tests=tests, offers=offers, img=n.get("img"), configs=None, url=(offers[0]["url"] if offers else None), synthese=n.get("synthese"))
     d["slug"] = c["slug"]; d["family"] = c["family"]; d["fslug"] = c["fslug"]
     d["from"] = len(offers) > 1
+    d["noffres"] = len(offers or n["offers"])   # JSON-LD : offerCount inchangé pour un produit hors stock
     d["price_txt"] = "env. " + euro_ind(d["p"])
     d["bucket"] = bucket(d["p"])
     d["href"] = f'{c["fslug"]}/{c["slug"]}/#{pid}'
@@ -961,7 +974,7 @@ def alternatives(fam, items):
 
 def pick_block(fam, c, items, root):
     d = items[0]
-    best = d["offers"][0]
+    best = d["offers"][0] if d["offers"] else None
     why = "".join(f"<li>{E(x)}</li>" for x in d["strengths"][:3])
     warn = f'<li class="warn">{E(d["weak"][0])}</li>' if d["weak"] else ""
     photo = (f'<a class="pick-photo" href="{root}{d["purl"]}"><img src="{root}assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="560" height="420"></a>' if d["img"] else "")
@@ -985,7 +998,7 @@ def pick_block(fam, c, items, root):
       <div class="pick-buy">
         <div class="press-big">{press_big(d)}</div>
         <div class="pick-price"><b>{d['price_txt']}</b><span>{ind_txt(fam)}</span></div>
-        <a class="cta big buy" href="{E(best['url'])}" target="_blank" rel="{rel_m(best['m'])}">{cta_txt(best)}</a>
+        {cta_html(best, "cta big buy")}
         <a class="see-all" href="{root}{d['purl']}">Avis et tests détaillés →</a>
       </div>
     </div>
@@ -1203,12 +1216,15 @@ def usage_page(fam, c):
         offs = "".join(
             f'<a class="offer m-{MERCHANT_CLS.get(o["m"], "x")}{" has-p" if prix_exact(o) else ""}" href="{E(o["url"])}" target="_blank" rel="{rel_m(o["m"])}" title="{E(o["name"])}">'
             f'<span class="o-m">{E(o["m"])}</span><span class="o-c">{E(o.get("cfg") or "")}</span>{o_prix(o)}<span class="o-go">Voir →</span></a>' for o in d["offers"])
+        if not d["offers"]:
+            offs = f'<p class="o-note">{HORS_STOCK}</p>'
         onote = RECO_NOTE if d["cat"] == "reconditionne" else "La configuration peut différer d'un marchand à l'autre : vérifiez la fiche avant d'acheter."
         offers_html = f'<div class="offers"><span class="k">Où l\'acheter</span>{offs}<p class="o-note">{onote}</p></div>'
         rating = f'{fr(d["r"])} ★ <small>({d["nrev"]})</small>' if d["r"] > 0 else ""
         rank_lbl = "NOTRE CHOIX" if i == 1 else f"SUR {n}"
-        photo = (f'<a class="f-photo" href="{E(d["url"])}" target="_blank" rel="{rel_m(d["offers"][0]["m"])}"><img src="../../assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="560" height="420" loading="lazy"></a>' if d["img"] else "")
-        best = d["offers"][0]
+        photo = (f'<a class="f-photo" href="{E(d["url"])}" target="_blank" rel="{rel_m(d["offers"][0]["m"])}"><img src="../../assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="560" height="420" loading="lazy"></a>' if d["img"] and d["offers"]
+                 else f'<div class="f-photo"><img src="../../assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="560" height="420" loading="lazy"></div>' if d["img"] else "")
+        best = d["offers"][0] if d["offers"] else None
         fiches.append(f"""<article class="fiche tcard{' top' if i == 1 else ''}" id="{d['id']}" data-z="top10" data-pid="{d['id']}" data-budget="{d['bucket']}" data-rank="{i}" data-price="{d['p']}" data-press="{pr['avg'] if pr else -1}" data-tests="{ts['tests']}" style="--c:{c['color']}">
   <div class="tc-top"><span class="tc-rank">#{i}<small>{'notre choix' if i == 1 else f'sur {n}'}</small></span><span class="fbadge{' alt' if i != 1 else ''}">{E(d['badge'])}</span></div>
   {f'<a class="tc-photo" href="{root}{d["purl"]}"><img src="{root}assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="560" height="420" loading="lazy"></a>' if d['img'] else '<div class="tc-photo tc-nophoto">Photo à venir</div>'}
@@ -1216,7 +1232,7 @@ def usage_page(fam, c):
   <div class="tc-ref">{E(d['ref'])}</div>
   <p class="tc-verdict">{E(d['verdict'])}</p>
   <div class="tc-bottom"><div class="ch-score{'' if pr else ' none'}">{(f'<b>{fr(pr["avg"])}</b><small>/10</small> <em>{pr["n"]} note{"s" if pr["n"] > 1 else ""} presse{gam}</em>') if pr else f'<b>Testé</b><em>{ts["tests"]} test{"s" if ts["tests"] > 1 else ""}, sans note chiffrée</em>'}</div>{few(d, "few tc-few")}<span class="tc-price">{d['price_txt']}<small>prix indicatif</small></span></div>
-  <div class="tc-actions"><a class="cta" href="{E(best['url'])}" target="_blank" rel="{rel_m(best['m'])}">{cta_txt(best)}</a><a class="see-all" href="{root}{d['purl']}">Avis et tests →</a></div>
+  <div class="tc-actions">{cta_html(best)}<a class="see-all" href="{root}{d['purl']}">Avis et tests →</a></div>
 </article>""")
     mascot = ('<img class="hero-badge tall" src="../../assets/img/pose-lowcost.webp" alt="La mascotte avec un PC en promo" width="170" height="260">' if c["key"] == "lowcost"
               else hero_scene("pose-" + c["scene"], c["scene_alt"], "../../") if c.get("scene")
@@ -1427,7 +1443,7 @@ def product_page(fam, c, rank, d, items):
     root = "../../"
     pr, ts = d["press"], d["tests"]
     name = E(d["short"])
-    best = d["offers"][0]
+    best = d["offers"][0] if d["offers"] else None
     n_items = len(items)
     scored = [nt for nt in ts["notes"] if nt["score"] is not None]
     medias = len({nt["src"] for nt in ts["notes"]})
@@ -1495,7 +1511,7 @@ def product_page(fam, c, rank, d, items):
 
     # --- FAQ (réponses tirées des données affichées plus haut)
     marchands = [o["m"] for o in d["offers"]]
-    ou = (" et ".join([", ".join(marchands[:-1]), marchands[-1]]) if len(marchands) > 1 else marchands[0])
+    ou = (" et ".join([", ".join(marchands[:-1]), marchands[-1]]) if len(marchands) > 1 else marchands[0] if marchands else "")
     if pr:
         a1 = (f'La note presse moyenne est de {fr(pr["avg"])}/10, calculée sur {pr["n"]} note{"s" if pr["n"] > 1 else ""}'
               + (f' (de {fr(lo["score"])} à {fr(hi["score"])}/10)' if len(scored) > 1 and hi["score"] != lo["score"] else "") + f'. {E(d["verdict"])}')
@@ -1505,7 +1521,7 @@ def product_page(fam, c, rank, d, items):
         (f"Que pense la presse de {fam['noun_det']} {name} ?" if fam["key"] not in ("laptop", "desktop") else f"Que pense la presse de l'ordinateur {name} ?", a1),
         (f"Quels sont les points faibles relevés par les tests ?", (" ; ".join(E(x) for x in d["weak"]) + ".") if d["weak"] else "La presse ne relève aucun défaut majeur."),
         (f"À qui s'adresse le modèle {name} ?", f'{E(d["pour"])} À éviter si : {low_first(E(d["eviter"]))}'),
-        (f"Où l'acheter, et à quel prix ?", f'Comptez environ {euro_ind(d["p"])} (prix indicatif constaté en {pdate(fam)}). Nous l&#39;avons trouvé en vente chez {E(ou)}. Les prix changent vite et la configuration peut différer d&#39;un marchand à l&#39;autre : seul le prix affiché par le marchand fait foi.'),
+        (f"Où l'acheter, et à quel prix ?", f'Comptez environ {euro_ind(d["p"])} (prix indicatif constaté en {pdate(fam)}). {f"Nous l&#39;avons trouvé en vente chez {E(ou)}." if ou else "Il n&#39;est plus en vente chez les marchands que nous suivons à ce jour."} Les prix changent vite et la configuration peut différer d&#39;un marchand à l&#39;autre : seul le prix affiché par le marchand fait foi.'),
     ]
     faq_html = "".join(f'<details class="faq-item"{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(faq))
 
@@ -1516,6 +1532,9 @@ def product_page(fam, c, rank, d, items):
     autres = " · ".join(f'<a href="{E(o["url"])}" target="_blank" rel="{rel_m(o["m"])}">{E(o["m"])}</a>' for o in d["offers"][1:])
     buy_btns = "".join(buy_btn(o, i) for i, o in enumerate(d["offers"]))
     aff = any(o["m"] in AFFILIATED for o in d["offers"])
+    if not d["offers"]:
+        buy_btns = f'<p class="p-buy-n">{HORS_STOCK}</p>'
+        offs = f'<p class="o-note">{HORS_STOCK}</p>'
     medias_l = list(dict.fromkeys(nt["src"] for nt in ts["notes"]))
     med_txt = ", ".join(medias_l[:3]) + ("…" if len(medias_l) > 3 else "")
     if pr:
@@ -1562,8 +1581,8 @@ def product_page(fam, c, rank, d, items):
         <div class="p-buy" id="buyBox" data-z="haut" data-pid="{d['id']}">
           <div class="p-buy-h"><span class="p-buy-k">Prix indicatif</span><span class="p-buy-p"><b>{d['price_txt']}</b><small>{"le plus bas relevé" if len(d["offers"]) > 1 else "prix indicatif"} · {pdate(fam)}</small></span></div>
           <div class="p-btns">{buy_btns}</div>
-          <a class="cta big buy p-mob" href="{E(best['url'])}" target="_blank" rel="{rel_m(best['m'])}">{cta_txt(best)}</a>
-          <p class="p-buy-n p-mob">{f'Aussi chez {autres} · ' if autres else ''}<a href="#prix">toutes les offres</a></p>
+          {cta_html(best, "cta big buy p-mob")}
+          {f'<p class="p-buy-n p-mob">{f"Aussi chez {autres} · " if autres else ""}<a href="#prix">toutes les offres</a></p>' if d["offers"] else ''}
           {'<p class="p-buy-n p-desk">Liens affiliés : sans surcoût pour vous et sans effet sur le classement. Seul le prix affiché par le marchand fait foi.</p>' if aff else ''}
         </div>
       </div>
@@ -1616,7 +1635,7 @@ def product_page(fam, c, rank, d, items):
   <section class="section p-sec" id="faq" style="border-bottom:none;">
     <div class="section-head"><h2>Questions fréquentes</h2><div class="tag">FAQ</div></div>
     <div class="faq-list">{faq_html}</div>
-    <p class="p-final" data-z="bas" data-pid="{d['id']}"><a class="cta big buy" href="{E(best['url'])}" target="_blank" rel="{rel_m(best['m'])}">{cta_txt(best)}</a> <a class="see-all" href="{usage_url}">Revenir au classement</a></p>
+    <p class="p-final" data-z="bas" data-pid="{d['id']}">{cta_html(best, "cta big buy")} <a class="see-all" href="{usage_url}">Revenir au classement</a></p>
   </section>
 """
     # Titre affiché dans Google (v11, 20/10/2026) : la note, le nombre de tests et le prix indicatif, ce que cherche
@@ -1635,7 +1654,7 @@ def product_page(fam, c, rank, d, items):
                    f'{s} : avis et tests presse, {P}']
     title = next((x for x in cands_t if len(x) <= 65), f'{s} : avis, tests et prix')
     bar_alt = next((o for o in d["offers"][1:]), None)
-    bar = (f'<div class="buy-bar" id="buyBar" data-z="barre" data-pid="{d["id"]}" aria-hidden="true">'
+    bar = "" if best is None else (f'<div class="buy-bar" id="buyBar" data-z="barre" data-pid="{d["id"]}" aria-hidden="true">'
            + (f'<img src="{root}assets/img/p/{d["img"]}" alt="{E(d["short"])}" width="56" height="42">' if d["img"] else "")
            + f'<span class="bb-t"><b>{name}</b>'
            + (f'<a href="{E(bar_alt["url"])}" target="_blank" rel="{rel_m(bar_alt["m"])}" tabindex="-1">ou chez {E(bar_alt["m"])}</a>' if bar_alt else f'<span>{P}</span>')
@@ -1657,7 +1676,7 @@ def product_page(fam, c, rank, d, items):
                # Prix indicatif affiché sur la page (arrondi), sans offre ni prix par marchand.
                # Toujours une fourchette de prix (AggregateOffer), jamais une « Offer » seule avec stock et URL de la fiche :
                # ce format est celui des fiches de marchand (pages où l'on achète). Top10Geek ne vend rien (correction du 02/11/2026).
-               "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": f"{ind:.2f}", "offerCount": len(d["offers"])}}
+               "offers": {"@type": "AggregateOffer", "priceCurrency": "EUR", "lowPrice": f"{ind:.2f}", "offerCount": d["noffres"]}}
     if d["img"]:
         product["image"] = f"{DOMAIN}/assets/img/p/{d['img']}"
     write(d["purl"] + "index.html", page(root, title, desc, d["purl"], body, fam["slug"], extra=bar,
