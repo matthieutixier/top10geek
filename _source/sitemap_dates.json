@@ -8,16 +8,16 @@
 "h": "d21f16c1c7e5"
 },
 "aspirateur-robot/": {
-"d": "2026-12-09",
-"h": "d2fc58728f44"
+"d": "2026-12-14",
+"h": "510e095244af"
 },
 "aspirateur-robot/aspirateurs-balais-laveurs/": {
 "d": "2026-12-09",
 "h": "05410a094cf5"
 },
 "aspirateur-robot/aspirateurs-balais/": {
-"d": "2026-12-09",
-"h": "485b8fda3dfd"
+"d": "2026-12-14",
+"h": "50c5f09067fb"
 },
 "aspirateur-robot/dji-romo-p2/": {
 "d": "2026-12-09",
@@ -92,8 +92,8 @@
 "h": "a7d6cee65763"
 },
 "aspirateur-robot/mova-e40-ultra/": {
-"d": "2026-12-09",
-"h": "fe2f5e06f9ae"
+"d": "2026-12-14",
+"h": "969885cffe88"
 },
 "aspirateur-robot/mova-m50-ultra/": {
 "d": "2026-12-09",
@@ -116,8 +116,8 @@
 "h": "0adf0e10bdef"
 },
 "aspirateur-robot/petit-prix/": {
-"d": "2026-12-09",
-"h": "5dbf87ed9fbf"
+"d": "2026-12-14",
+"h": "371a7bc8fa3d"
 },
 "aspirateur-robot/roborock-h60-hub/": {
 "d": "2026-12-14",
@@ -148,16 +148,16 @@
 "h": "bda6793bace5"
 },
 "aspirateur-robot/robots-aspirateurs-laveurs/": {
-"d": "2026-12-09",
-"h": "81187ff6f377"
+"d": "2026-12-14",
+"h": "b3c692899d60"
 },
 "aspirateur-robot/samsung-bespoke-jet/": {
 "d": "2026-12-09",
 "h": "1d3cda5c37e1"
 },
 "aspirateur-robot/samsung-jet-90/": {
-"d": "2026-12-09",
-"h": "b95a5bbffc3c"
+"d": "2026-12-14",
+"h": "f25c639073dd"
 },
 "aspirateur-robot/tineco-floor-one-s7-pro/": {
 "d": "2026-12-09",
@@ -168,8 +168,8 @@
 "h": "eea92f02069f"
 },
 "audio/": {
-"d": "2026-12-09",
-"h": "38af729d65df"
+"d": "2026-12-14",
+"h": "5d9b53c4e8b4"
 },
 "audio/apple-airpods-4-anc/": {
 "d": "2026-12-14",
@@ -196,12 +196,12 @@
 "h": "b7d1fe7d589c"
 },
 "audio/casques-bluetooth/": {
-"d": "2026-12-09",
-"h": "cb89a1953be7"
+"d": "2026-12-14",
+"h": "c4ab62fe6639"
 },
 "audio/casques-gaming/": {
-"d": "2026-12-09",
-"h": "a7db040171b0"
+"d": "2026-12-14",
+"h": "1945864b2a70"
 },
 "audio/cmf-buds-pro-2/": {
 "d": "2026-12-09",
@@ -252,8 +252,8 @@
 "h": "5e9993a64b87"
 },
 "audio/jbl-live-780nc/": {
-"d": "2026-12-09",
-"h": "c401a5374b61"
+"d": "2026-12-14",
+"h": "0156b280b196"
 },
 "audio/jbl-tour-one-m3/": {
 "d": "2026-12-09",
@@ -284,8 +284,8 @@
 "h": "bc53b74091fc"
 },
 "audio/razer-kraken-kitty-v3-pro/": {
-"d": "2026-12-09",
-"h": "5769cbb84cea"
+"d": "2026-12-14",
+"h": "4ef3f81b564f"
 },
 "audio/samsung-galaxy-buds4-pro/": {
 "d": "2026-12-09",
@@ -380,8 +380,8 @@
 "h": "2e0c624d1c25"
 },
 "ecran-pc/": {
-"d": "2026-11-27",
-"h": "a8b9ddb049c5"
+"d": "2026-12-14",
+"h": "595b30217840"
 },
 "ecran-pc/acer-pd163q/": {
 "d": "2026-11-27",
@@ -452,8 +452,8 @@
 "h": "069dc0fd2e42"
 },
 "ecran-pc/bureautique/": {
-"d": "2026-11-27",
-"h": "66b97f9ab4fb"
+"d": "2026-12-14",
+"h": "c28791525ef1"
 },
 "ecran-pc/creation/": {
 "d": "2026-11-27",
@@ -468,8 +468,8 @@
 "h": "23d9cce5afe8"
 },
 "ecran-pc/gaming/": {
-"d": "2026-12-06",
-"h": "4f62fbb77f64"
+"d": "2026-12-14",
+"h": "6e4cbc014c1c"
 },
 "ecran-pc/msi-mpg-271qr-x50/": {
 "d": "2026-11-27",
@@ -488,8 +488,8 @@
 "h": "753add0a3482"
 },
 "ecran-pc/portable/": {
-"d": "2026-11-27",
-"h": "8ae23f5ea3ad"
+"d": "2026-12-14",
+"h": "9d45aac78915"
 },
 "ecran-pc/sony-inzone-m10s/": {
 "d": "2026-11-27",
@@ -505,7 +505,7 @@
 },
 "imprimante/": {
 "d": "2026-12-14",
-"h": "545ef29112d0"
+"h": "9fb9ab658653"
 },
 "imprimante/canon-pixma-ts7550i/": {
 "d": "2026-12-14",
@@ -541,7 +541,7 @@
 },
 "imprimante/laser-couleur/": {
 "d": "2026-12-14",
-"h": "bad58193ee47"
+"h": "b4ac10d92a3e"
 },
 "imprimante/laser-noir-et-blanc/": {
 "d": "2026-12-14",
@@ -549,7 +549,7 @@
 },
 "imprimante/petit-prix/": {
 "d": "2026-12-14",
-"h": "b9f0e5e47d12"
+"h": "86bb7c54f9e9"
 },
 "imprimante/photo/": {
 "d": "2026-12-14",
@@ -557,7 +557,7 @@
 },
 "imprimante/reservoir/": {
 "d": "2026-12-14",
-"h": "d29befbc2f8d"
+"h": "171e530fe985"
 },
 "imprimante/xerox-c320/": {
 "d": "2026-12-14",
@@ -577,7 +577,7 @@
 },
 "ordinateur-de-bureau/acer-predator-orion-7000/": {
 "d": "2026-12-14",
-"h": "437da47a71a7"
+"h": "8f04bcb62e8c"
 },
 "ordinateur-de-bureau/apple-imac-24-m4/": {
 "d": "2026-12-14",
@@ -601,15 +601,15 @@
 },
 "ordinateur-de-bureau/bureautique/": {
 "d": "2026-12-14",
-"h": "d1952716849b"
+"h": "32c698961bfe"
 },
 "ordinateur-de-bureau/creation/": {
 "d": "2026-12-14",
-"h": "3fdba8d4f7d4"
+"h": "b26fdd5c669d"
 },
 "ordinateur-de-bureau/gaming/": {
 "d": "2026-12-14",
-"h": "174eb8e2d4cc"
+"h": "6f456e2132eb"
 },
 "ordinateur-de-bureau/geekom-a5-pro/": {
 "d": "2026-12-14",
@@ -657,7 +657,7 @@
 },
 "ordinateur-de-bureau/gmktec-nucbox-k13/": {
 "d": "2026-12-14",
-"h": "1fa812dda456"
+"h": "6c8ed41f6057"
 },
 "ordinateur-de-bureau/hp-omen-35l/": {
 "d": "2026-12-14",
@@ -665,7 +665,7 @@
 },
 "ordinateur-de-bureau/hp-z2-mini-g1a/": {
 "d": "2026-12-14",
-"h": "2e461f0a6d0b"
+"h": "02dc4ced2cd3"
 },
 "ordinateur-de-bureau/lenovo-loq-tower/": {
 "d": "2026-12-14",
@@ -673,7 +673,7 @@
 },
 "ordinateur-de-bureau/mini-pc/": {
 "d": "2026-12-14",
-"h": "c765fcdeb262"
+"h": "b456a87b7476"
 },
 "ordinateur-de-bureau/minisforum-ai-x1-pro/": {
 "d": "2026-12-14",
@@ -692,8 +692,8 @@
 "h": "a9190c4010dc"
 },
 "pc-portable/": {
-"d": "2026-12-06",
-"h": "80867b0b323a"
+"d": "2026-12-14",
+"h": "9791fb64aca7"
 },
 "pc-portable/acer-aspire-go-15/": {
 "d": "2026-11-20",
@@ -848,8 +848,8 @@
 "h": "0f3f69407fa3"
 },
 "pc-portable/lowcost/": {
-"d": "2026-12-06",
-"h": "c8666d848f26"
+"d": "2026-12-14",
+"h": "90ab6ae7eed7"
 },
 "pc-portable/microsoft-surface-laptop-13/": {
 "d": "2026-12-06",
