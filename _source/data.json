@@ -815,7 +815,7 @@
      "cfg": "8 Go · 256 Go",
      "ean": "0821844416990",
      "edid": "10019070",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "img": "omnibook3-17.webp",
@@ -7035,7 +7035,7 @@
      "cfg": "15AMN8 · Ryzen 5 · 8 Go · 512 Go",
      "ean": "0199275183737",
      "edid": "10018724",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "img": "ideapad-slim3.webp",
@@ -7231,7 +7231,7 @@
      "cfg": "4 Go · 64 Go",
      "ean": "4711721178829",
      "edid": "10018899",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "img": "chromebook-315.webp",
@@ -7739,7 +7739,7 @@
      "cfg": "4 Go · 128 Go",
      "ean": "0199275252853",
      "edid": "10018811",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -7854,9 +7854,9 @@
    ],
    "id": "mac-mini-m6",
    "press": {
-    "avg": 8.716666666666667,
-    "n": 6,
-    "tests": 9,
+    "avg": 8.7,
+    "n": 9,
+    "tests": 12,
     "scope": "modele",
     "src": [
      "",
@@ -7871,6 +7871,22 @@
       "avant": 8.0,
       "corrige": "10/10/2026",
       "verifie": "16/10/2026"
+     },
+     {
+      "src": "Macwelt",
+      "score": 9.0,
+      "url": "https://www.macwelt.de/article/3240853/test-mac-mini-m6-ist-schneller-beerdigt-aber-den-gunstigen-mac-einstieg.html",
+      "date": "2026-09-22",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
+      "src": "Tom's Guide",
+      "score": 9.0,
+      "url": "https://tomsguide.com/computing/apple-desktops/mac-mini-m6-review",
+      "date": "2026-09-21",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
      },
      {
       "src": "Wired",
@@ -7915,6 +7931,14 @@
       "verifie": "16/10/2026"
      },
      {
+      "src": "Tom's Hardware",
+      "score": 8.0,
+      "url": "https://www.tomshardware.com/desktops/mini-pcs/apple-mac-mini-late-2026-review",
+      "date": "2026-09-21",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
       "src": "ComputerBase",
       "score": null,
       "url": "https://www.computerbase.de/artikel/pc-systeme/apple-mac-mini-m6-test.99469/",
@@ -7945,7 +7969,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 939.0,
+     "price": 863.0,
      "url": "https://www.amazon.fr/dp/B0HGGL1RJ1?tag=geekconcept-21",
      "name": "Apple Mac Mini avec Puce Apple M6 - Argent",
      "cfg": "",
@@ -7962,16 +7986,16 @@
    "img": "mac-mini-m6.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 939.0,
+   "prix": 863.0,
    "synthese": {
-    "texte": "Notebookcheck, Clubic et Engadget ont tous reçu la même configuration, M6 avec 24 Go de mémoire, et dressent le même constat : la puce place ce boîtier de 12,7 cm de côté parmi les ordinateurs de bureau les plus rapides en monocœur. Notebookcheck mesure environ 40 à 50 % de gain en multicœur face au Mac mini M4, Engadget fait tourner Cyberpunk 2077 autour de 55 images par seconde en 1080p et transcode une vidéo 4K en 18 secondes. Clubic relève 2 à 3 W au repos et une quarantaine de watts en charge processeur, sans chauffe ni bruit notables.\n\nLes critiques convergent aussi, mais sur d'autres terrains. Le bouton d'alimentation reste caché sous l'appareil, le Wi-Fi 7 est limité à des canaux de 160 MHz, et rien n'est évolutif : Clubic souligne que le SSD est désormais soudé, Notebookcheck regrette l'absence de toute possibilité de maintenance et une garantie de douze mois. Engadget et Clubic pointent surtout le coût des options de mémoire et la hausse de tarif face à la génération M4.\n\nNotebookcheck oriente vers le M5 Pro ceux qui ont besoin de plus de 32 Go ou de davantage de puissance graphique. Pour tous les autres, c'est un Mac de bureau compact et silencieux ; choisissez dès l'achat la mémoire et le stockage dont vous aurez besoin, puisqu'ils ne bougeront plus.",
-    "date": "2026-11-09",
-    "n": 6,
-    "tests": 9,
+    "texte": "Les trois tests mettent en avant la puce M6, gravée en 2 nm selon Les Numériques, avec 12 cœurs processeur et 12 cœurs graphiques. Tom's Guide et Tom's Hardware convertissent une vidéo 4K en 1080p sous HandBrake en 2 min 45 s environ, au niveau du Mac mini M4 Pro de la génération précédente, et relèvent un net progrès en monocœur. Tom's Guide mesure aussi des copies de fichiers deux fois plus rapides que sur le M4.\n\nLe boîtier reste froid et silencieux : Les Numériques relève 36,5 °C au plus sur le châssis après dix minutes d'encodage, 48 W en charge multicœur et 4,5 W au repos. En jeu, Tom's Hardware obtient des images fluides en 1080p, mais voit le débit tomber autour de 20 images par seconde en 1440p avec le ray tracing activé.\n\nLes réserves portent sur la hausse de tarif face au M4, soulignée par Tom's Hardware et Tom's Guide, sur le coût des options de mémoire et de stockage et sur l'absence de toute évolution après l'achat. Tom's Guide regrette aussi le bouton d'alimentation placé sous l'appareil et le SSD de 256 Go de la version de base. Il convient à qui veut un Mac de bureau compact et silencieux, en venant d'un MacBook ou de Windows ; choisissez la mémoire et le stockage dès la commande.",
+    "date": "2026-12-14",
+    "n": 9,
+    "tests": 12,
     "sources": [
-     "Notebookcheck",
-     "Clubic",
-     "Engadget"
+     "Tom's Hardware",
+     "Tom's Guide",
+     "Les Numériques"
     ]
    }
   },
@@ -8031,7 +8055,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 746.9,
+     "price": 821.69,
      "url": "https://www.amazon.fr/dp/B0FJFYYW7X?tag=geekconcept-21",
      "name": "Lenovo IdeaCentre Mini 01IRH8 Ordinateur de Bureau (Intel Core i5-13420H, RAM 16Go, SSD 512Go, Graphique Intel UHD Intég",
      "cfg": "16 Go · 512 Go",
@@ -8048,7 +8072,7 @@
    "img": "ideacentre-mini.webp",
    "rating": 5.0,
    "nrev": 1,
-   "prix": 746.9
+   "prix": 821.69
   },
   "omnidesk-slim": {
    "cat": "d-bureau",
@@ -8238,7 +8262,8 @@
      "url": "https://www.amazon.fr/dp/B0H5QRSGY9?tag=geekconcept-21",
      "name": "Lenovo IdeaCentre 3 08IRR9 Tower i5-14400 16GB DDR5 512GB SSD WiFi 6 Win11 (90XS006WGF)",
      "cfg": "16 Go · 512 Go",
-     "asin": "B0H5QRSGY9"
+     "asin": "B0H5QRSGY9",
+     "dispo": false
     }
    ],
    "img": "ideacentre-tower.webp",
@@ -8599,7 +8624,7 @@
    "offers": [
     {
      "m": "Geekom",
-     "price": 299.0,
+     "price": 279.0,
      "url": "https://www.geekom.fr/geekom-mini-air-12-lite-mini-pc/",
      "name": "GEEKOM Mini Air 12 Mini-PC avec Intel Alder Lake N100",
      "cfg": ""
@@ -8802,9 +8827,9 @@
    ],
    "id": "mac-mini-m5pro",
    "press": {
-    "avg": 8.25,
-    "n": 4,
-    "tests": 4,
+    "avg": 8.0,
+    "n": 5,
+    "tests": 6,
     "scope": "modele",
     "src": [
      "",
@@ -8845,6 +8870,21 @@
       "avant": null,
       "corrige": "13/11/2026",
       "verifie": "13/11/2026"
+     },
+     {
+      "src": "Macworld",
+      "score": 7.0,
+      "url": "https://www.macworld.com/article/3239233/mac-mini-m5-pro-review-killer-performance-at-a-lethal-price.html",
+      "date": "2026-09-22",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
+      "src": "Expert Reviews",
+      "score": null,
+      "url": "https://www.expertreviews.co.uk/desktops/apple-mac-mini-2026-m5-pro-review",
+      "date": "2026-10-08",
+      "ajout": "14/12/2026"
      }
     ],
     "src_initiale": [
@@ -8856,7 +8896,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 1899.0,
+     "price": 1999.0,
      "url": "https://www.amazon.fr/dp/B0HGGDQ29W?tag=geekconcept-21",
      "name": "Apple Mac Mini avec Puce Apple M5 Pro - Argent",
      "cfg": "",
@@ -8873,17 +8913,16 @@
    "img": "mac-mini-m5pro.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 1899.0,
+   "prix": 1999.0,
    "synthese": {
-    "texte": "Sur la puissance, les tests vont dans le même sens. PCMag place ce Mac mini devant tous les mini PC Windows de son comparatif, dont le HP Z2 Mini, à une exception près en Cinebench multicœur, et mesure un net progrès sur le modèle M4 Pro dans HandBrake et Geekbench. ZDNet monte de la vidéo 4K sous Final Cut Pro sans difficulté, Trusted Reviews fait tourner Cyberpunk 2077 à 60 images par seconde en réglages élevés, et tous rappellent que la puce M5 Pro reste plus puissante que la M6 du modèle d'entrée.\n\nLe boîtier n'a pas changé depuis le M4 Pro : trois ports Thunderbolt 5 à l'arrière, deux USB-C en façade, Wi-Fi 7 et jusqu'à trois écrans externes. ZDNet le trouve silencieux la plupart du temps, les ventilateurs se déclenchant rarement même quand il chauffe. Trusted Reviews regrette le bouton d'alimentation placé dessous, l'absence de lecteur SD et de port USB-A, et un SSD désormais impossible à remplacer.\n\nMacwelt est le plus critique : les performances progressent comme attendu, mais le coût des options de mémoire et de stockage a grimpé plus vite, sans changement de design ni de fonctions pour compenser. Pour le montage vidéo, le développement ou l'IA locale, il convient bien ; pour un usage courant, ZDNet et Trusted Reviews jugent le modèle M6 suffisant.",
-    "date": "2026-11-13",
-    "n": 4,
-    "tests": 4,
+    "texte": "Côté performances, les tests concordent. PCMag place ce Mac mini devant les mini PC Windows de son comparatif, hors un résultat Cinebench multicœur, le voit devancer le HP Z2 Mini sous HandBrake et le trouve frais et silencieux même en charge prolongée. Macworld chiffre le gain face au M4 Pro à 10 à 30 % en processeur et 20 à 40 % en graphique. Expert Reviews fait tourner sans difficulté un modèle de langage Gemma de 12 milliards de paramètres sous LM Studio.\n\nLe boîtier est identique à celui du modèle M4 Pro, note Macworld ; les nouveautés se limitent à l'Ethernet 2,5 Gbit/s, au Wi-Fi 7, au Bluetooth 6 et au Thunderbolt 5, que PCMag met à son crédit. PCMag regrette en revanche un stockage de base réduit.\n\nLe prix divise. Macworld et Expert Reviews jugent la hausse de tarif et le coût des options de mémoire et de stockage difficiles à justifier ; Macworld remarque qu'un Mac Studio M5 Max proche coûte moins cher, et Expert Reviews conseille de garder sa machine ou de passer par le reconditionné. PCMag, plus enthousiaste, y voit un poste de travail de milieu de gamme convaincant. Il s'adresse surtout au développement, à la vidéo et à l'IA locale.",
+    "date": "2026-12-14",
+    "n": 5,
+    "tests": 6,
     "sources": [
-     "PCMag",
-     "ZDNet",
-     "Trusted Reviews",
-     "Macwelt"
+     "Macworld",
+     "Expert Reviews",
+     "PCMag"
     ]
    }
   },
@@ -8908,9 +8947,9 @@
    ],
    "id": "mac-studio-m5max",
    "press": {
-    "avg": 9.275,
-    "n": 4,
-    "tests": 5,
+    "avg": 9.183333333333334,
+    "n": 6,
+    "tests": 7,
     "scope": "modele",
     "src": [
      "",
@@ -8944,6 +8983,22 @@
       "avant": null,
       "corrige": "13/11/2026",
       "verifie": "13/11/2026"
+     },
+     {
+      "src": "Digital Camera World",
+      "score": 9.0,
+      "url": "https://www.digitalcameraworld.com/tech/computers/apple-mac-studio-m5-max-review",
+      "date": "2026-10-18",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
+      "src": "Macworld",
+      "score": 9.0,
+      "url": "https://www.macworld.com/article/3238319/mac-studio-m5-max-review.html",
+      "date": "2026-09-21",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
      },
      {
       "src": "Wired",
@@ -8981,21 +9036,22 @@
      "url": "https://www.amazon.fr/dp/B0HGS3C159?tag=geekconcept-21",
      "name": "Apple Mac Studio avec Puce M5 Max - Argent",
      "cfg": "",
-     "asin": "B0HGS3C159"
+     "asin": "B0HGS3C159",
+     "dispo": false
     }
    ],
    "img": "mac-studio-m5max.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 2699.0,
+   "prix": 2999.0,
    "synthese": {
-    "texte": "Les trois tests ont reçu la même configuration haut de gamme, M5 Max à 40 cœurs graphiques avec 128 Go de mémoire et 4 To de stockage, et la placent en tête de leurs mesures. GeekCulture chronomètre une conversion HandBrake de dix minutes de vidéo 4K en 3 min 36 s, contre 6 min 29 s pour le Mac Studio M4 Max, et un export Premiere Pro 4K en 4 min 27 s. Creative Bloq le voit prendre la première place de ses tests Geekbench, et Les Numériques le classe premier de son comparatif de PC de bureau, tout en notant que le Mac mini M6 le suit de près en indice processeur.\n\nLe silence fait l'unanimité : Les Numériques relève 32,7 dB en charge courante et n'entend les ventilateurs accélérer qu'une vingtaine de secondes sous Prime95, à 144 W et 85 °C. Le boîtier en aluminium et la connectique n'ont pas bougé depuis la génération précédente, hormis le passage au Wi-Fi 7 et au Bluetooth 6 ; Creative Bloq apprécie le bouton d'alimentation accessible sans retourner la machine et la présence de ports USB-A.\n\nLes trois rédactions le destinent aux créateurs vidéo et photo et à l'IA locale. Les Numériques rappelle que ses atouts se jouent dans les tâches multicœurs et que les nouveautés face au M4 Max sont minces.",
-    "date": "2026-11-13",
-    "n": 4,
-    "tests": 5,
+    "texte": "Macworld et Creative Bloq ont testé la version la plus équipée du M5 Max, avec 18 cœurs processeur, 40 cœurs graphiques et 128 Go de mémoire, et Digital Camera World une configuration proche. Creative Bloq place sa partie graphique à 4,2 % d'une RTX 5070 Ti de bureau sous Cinebench 2026 et le voit prendre la tête de ses mesures sous Premiere Pro et Photoshop. Digital Camera World décrit un traitement fluide de la vidéo 8K et des exports rapides grâce au moteur d'encodage matériel ; Macworld insiste sur un SSD nettement plus rapide.\n\nLa connectique fait consensus : Macworld liste quatre Thunderbolt 5, Ethernet 10 Gbit/s, deux USB-A, HDMI 2.1, lecteur SDXC et jusqu'à cinq écrans, et Creative Bloq apprécie la richesse des ports dans un boîtier aussi compact. Digital Camera World rappelle en revanche qu'aucun composant n'est évolutif.\n\nLes trois rédactions jugent la facture lourde dès que l'on ajoute de la mémoire ; Macworld précise qu'au-delà de 36 Go il faut passer à une puce supérieure. Il vise la retouche photo, le montage vidéo et l'IA locale. Macworld juge le gain de SSD suffisant pour quitter un M4 Max, mais conseille aux utilisateurs centrés sur l'IA d'attendre la génération suivante.",
+    "date": "2026-12-14",
+    "n": 6,
+    "tests": 7,
     "sources": [
-     "Les Numériques",
-     "GeekCulture",
+     "Macworld",
+     "Digital Camera World",
      "Creative Bloq"
     ]
    }
@@ -9022,8 +9078,8 @@
    ],
    "id": "geekom-a9max",
    "press": {
-    "avg": 8.272222222222222,
-    "n": 18,
+    "avg": 8.310526315789474,
+    "n": 19,
     "tests": 26,
     "scope": "modele",
     "src": [
@@ -9054,6 +9110,15 @@
       "avant": null,
       "corrige": "16/10/2026",
       "verifie": "16/10/2026"
+     },
+     {
+      "src": "Neowin",
+      "score": 9.0,
+      "url": "https://www.neowin.net/reviews/geekom-a9-max-review-a-fully-qualified-copilot-ai-mini-pc-for-under-1000-yep/",
+      "date": "2025-09-07",
+      "avant": null,
+      "corrige": "14/12/2026",
+      "verifie": "14/12/2026"
      },
      {
       "src": "TechRadar",
@@ -9196,12 +9261,6 @@
       "score": null,
       "url": "https://www.connect.de/testbericht/geekom-a9-max-mini-ai-pc-2026-edition-test-3212586.html",
       "date": "2026-05-27"
-     },
-     {
-      "src": "Neowin",
-      "score": null,
-      "url": "https://www.neowin.net/reviews/geekom-a9-max-review-a-fully-qualified-copilot-ai-mini-pc-for-under-1000-yep/",
-      "date": "2025-09-07"
      },
      {
       "src": "Neowin",
@@ -10018,9 +10077,9 @@
    ],
    "id": "omen35l",
    "press": {
-    "avg": 8.671428571428573,
-    "n": 7,
-    "tests": 7,
+    "avg": 8.7125,
+    "n": 8,
+    "tests": 8,
     "scope": "modele",
     "src": [
      "",
@@ -10040,6 +10099,14 @@
       "url": "https://leclaireur.fnac.com/test/641742-test-labo-hp-omen-35l-valorant-peut-on-rever-mieux/",
       "date": "2025-12-10",
       "verifie": "16/10/2026"
+     },
+     {
+      "src": "Tom's Guide",
+      "score": 9.0,
+      "url": "https://www.tomsguide.com/computing/gaming-desktops/i-spent-2-weeks-testing-the-hp-omen-35l-and-its-the-only-gaming-pc-ill-ever-need-if-my-wallet-will-allow-it",
+      "date": "2026-09-02",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
      },
      {
       "src": "LeCafeDuGeek",
@@ -10108,16 +10175,14 @@
    "nrev": 6,
    "prix": 2199.99,
    "synthese": {
-    "texte": "Une partie des tests porte sur d'anciennes configurations (RTX 4070 Super ou 4080 Super chez GamesRadar, Tom's Hardware et Windows Central) ; PC Gamer a testé l'édition 2026 avec Ryzen 7 9800X3D et RTX 5070 Ti. Le châssis et le refroidissement restant proches, les constats se recoupent : bonnes performances en 1440p et en 4K selon les réglages, températures contenues (autour de 60 °C en moyenne chez PC Gamer) et pièces standard, carte mère micro-ATX et alimentation ATX, qui facilitent les évolutions.\n\nLe bruit fait débat. PC Gamer, GamesRadar et Tom's Hardware le décrivent très discret, alors que Windows Central entend les ventilateurs siffler plus tôt sous charge et note un peu de coil whine. Ce même média signale des bugs (deux plantages, accès au BIOS laborieux) que les autres n'ont pas rencontrés.\n\nLimites citées : trop de logiciels préinstallés selon Tom's Hardware et Windows Central, un emplacement M.2 ou PCIe en partie masqué par la carte graphique, ni USB4 ni USB-C au-delà de 10 Gbit/s sur l'édition AMD testée par PC Gamer, et un tarif jugé élevé. Si vous voulez un PC de jeu prêt à l'emploi, calme et évolutif avec des composants du commerce, il répond à la demande ; si vous changez de matériel à chaque génération, PC Gamer estime qu'il ne s'adresse pas à vous.",
-    "date": "2026-10-16",
-    "n": 7,
-    "tests": 7,
+    "texte": "Les configurations testées diffèrent : Tom's Guide et PC Gamer ont reçu l'édition 2026 avec RTX 5070 Ti, Ryzen 7 9800X3D chez PC Gamer, et Tom's Hardware une version antérieure associant Ryzen 7 8700G et RTX 4080 Super. Toutes tiennent la 4K : Tom's Guide atteint 50 images par seconde dans Doom: The Dark Ages en réglages maximaux sans DLSS, et plus de 120 avec, tandis que Tom's Hardware enchaîne quinze passes de Metro Exodus sans variation notable.\n\nLe silence revient dans les trois tests, aidé par le refroidissement liquide du processeur décrit par PC Gamer. L'évolutivité aussi : Tom's Hardware apprécie des pièces standard, qu'il oppose aux composants propriétaires d'un Alienware Aurora R16, Tom's Guide salue une conception pensée pour les mises à niveau et PC Gamer rappelle que la plateforme AM5 laisse de la marge pour un futur processeur.\n\nLes limites tiennent au tarif des configurations haut de gamme, souligné par Tom's Guide et PC Gamer, aux logiciels préinstallés relevés par Tom's Guide, et à l'association processeur et carte graphique que Tom's Hardware trouve discutable sur sa version. Si vous voulez une tour de jeu prête à l'emploi, discrète et évolutive sans la monter vous-même, il répond à la demande ; écran, clavier et souris restent à prévoir.",
+    "date": "2026-12-14",
+    "n": 8,
+    "tests": 8,
     "sources": [
+     "Tom's Guide",
      "PC Gamer",
-     "Tom's Hardware",
-     "Windows Central",
-     "GamesRadar",
-     "Labo Fnac"
+     "Tom's Hardware"
     ]
    }
   },
@@ -10866,7 +10931,8 @@
      "url": "https://www.amazon.fr/dp/B0F1RTRYSL?tag=geekconcept-21",
      "name": "Alienware Area-51 Ordinateur de Bureau Gaming, Intel Core Ultra 9 285K",
      "cfg": "",
-     "asin": "B0F1RTRYSL"
+     "asin": "B0F1RTRYSL",
+     "dispo": false
     }
    ],
    "img": "area-51.webp",
@@ -11104,8 +11170,8 @@
    ],
    "id": "geekom-a5pro",
    "press": {
-    "avg": 7.811111111111111,
-    "n": 9,
+    "avg": 7.779999999999999,
+    "n": 10,
     "tests": 12,
     "scope": "modele",
     "src": [
@@ -11161,6 +11227,15 @@
       "verifie": "16/10/2026"
      },
      {
+      "src": "Neowin",
+      "score": 7.5,
+      "url": "https://www.neowin.net/reviews/geekom-a5-pro-2026-edition-review-tiny-amd-mini-pc-for-your-office-at-under-600/",
+      "date": "2026-03-14",
+      "avant": null,
+      "corrige": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
       "src": "Presse-citron",
       "score": 7.5,
       "url": "https://www.presse-citron.net/geekom-a5-pro-test/",
@@ -11196,12 +11271,6 @@
       "score": null,
       "url": "https://www.connect.de/testbericht/geekom-a5-pro-2026-test-3212201.html",
       "date": "2026-03-27"
-     },
-     {
-      "src": "Neowin",
-      "score": null,
-      "url": "https://www.neowin.net/reviews/geekom-a5-pro-2026-edition-review-tiny-amd-mini-pc-for-your-office-at-under-600/",
-      "date": "2026-03-14"
      }
     ]
    },
@@ -11259,8 +11328,8 @@
    ],
    "id": "geekom-a6",
    "press": {
-    "avg": 8.0,
-    "n": 1,
+    "avg": 7.75,
+    "n": 2,
     "tests": 4,
     "scope": "modele",
     "src": [
@@ -11278,6 +11347,15 @@
       "verifie": "16/10/2026"
      },
      {
+      "src": "Neowin",
+      "score": 7.5,
+      "url": "https://www.neowin.net/reviews/geekom-a6-mini-pc-review-better-memory-more-storage-still-affordable-at-under-429/",
+      "date": "2025-02-08",
+      "avant": null,
+      "corrige": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
       "src": "ChinaHandys",
       "score": null,
       "url": "https://www.smartzone.de/geekom-a6-mini-pc-im-test/",
@@ -11288,12 +11366,6 @@
       "score": null,
       "url": "https://www.gamestar.de/artikel/geekom-a6-review,3427500.html",
       "date": "2025-02-14"
-     },
-     {
-      "src": "Neowin",
-      "score": null,
-      "url": "https://www.neowin.net/reviews/geekom-a6-mini-pc-review-better-memory-more-storage-still-affordable-at-under-429/",
-      "date": "2025-02-08"
      }
     ],
     "src_initiale": [
@@ -11309,7 +11381,8 @@
      "url": "https://www.amazon.fr/dp/B0FX9TSV4J?tag=geekconcept-21",
      "name": "GEEKOM A6 Business Mini PC Ryzen 7 6800H, 16 Go DDR5 512 Go SSD (Évolutif)",
      "cfg": "16 Go · 512 Go",
-     "asin": "B0FX9TSV4J"
+     "asin": "B0FX9TSV4J",
+     "dispo": false
     },
     {
      "m": "Geekom",
@@ -11322,7 +11395,7 @@
    "img": "geekom-a6.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 569.0
+   "prix": 649.0
   },
   "geekom-a7": {
    "cat": "d-mini",
@@ -11346,21 +11419,15 @@
    ],
    "id": "geekom-a7",
    "press": {
-    "avg": 8.35625,
-    "n": 16,
-    "tests": 22,
+    "avg": 8.246666666666666,
+    "n": 15,
+    "tests": 21,
     "scope": "modele",
     "src": [
      "Synthèse CommentChoisir",
      "https://www.commentchoisir.fr/test-Geekom_A7.htm"
     ],
     "notes": [
-     {
-      "src": "AndroidPit",
-      "score": 10.0,
-      "url": "https://www.nextpit.fr/geekom-a7-test-complet",
-      "date": "2024-04-01"
-     },
      {
       "src": "IT Pro",
       "score": 10.0,
@@ -11574,9 +11641,9 @@
    ],
    "id": "geekom-it13",
    "press": {
-    "avg": 8.333333333333334,
-    "n": 21,
-    "tests": 30,
+    "avg": 8.3,
+    "n": 20,
+    "tests": 29,
     "scope": "modele",
     "src": [
      "Synthèse CommentChoisir",
@@ -11591,12 +11658,6 @@
       "avant": null,
       "corrige": "10/10/2026",
       "verifie": "16/10/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 9.0,
-      "url": "https://www.nextpit.fr/geekom-mini-it-13-test-complet",
-      "date": "2023-10-20"
      },
      {
       "src": "Basic Tutorials",
@@ -12336,15 +12397,31 @@
    ],
    "id": "imac-m4",
    "press": {
-    "avg": 7.957142857142857,
-    "n": 7,
-    "tests": 9,
+    "avg": 8.411111111111111,
+    "n": 9,
+    "tests": 11,
     "scope": "modele",
     "src": [
      "Synthèse CommentChoisir",
      "https://www.commentchoisir.fr/test-Apple_iMac+M4.htm"
     ],
     "notes": [
+     {
+      "src": "Macworld",
+      "score": 10.0,
+      "url": "https://www.macworld.com/article/2508893/imac-m4-review.html",
+      "date": "2024-11-03",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
+      "src": "TechRadar",
+      "score": 9.0,
+      "url": "https://global.techradar.com/fr-fr/computing/macs/test-de-limac-24-pouces-m4-2024-dapple",
+      "date": "2024-11-13",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
      {
       "src": "GeekCulture",
       "score": 8.7,
@@ -12385,6 +12462,14 @@
       "verifie": "16/10/2026"
      },
      {
+      "src": "Tom's Guide",
+      "score": 8.0,
+      "url": "https://tomsguide.com/computing/apple-desktops/apple-imac-m4-review",
+      "date": "2024-11-07",
+      "ajout": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
       "src": "Trusted Reviews",
       "score": 8.0,
       "url": "https://www.trustedreviews.com/reviews/apple-imac-m4",
@@ -12392,12 +12477,6 @@
       "avant": null,
       "corrige": "10/10/2026",
       "verifie": "16/10/2026"
-     },
-     {
-      "src": "AndroidPit",
-      "score": 7.0,
-      "url": "https://www.nextpit.fr/apple-imac-m4-test-complet",
-      "date": "2024-11-25"
      },
      {
       "src": "Future Zone",
@@ -12436,15 +12515,14 @@
    "nrev": 14,
    "prix": 1799.0,
    "synthese": {
-    "texte": "Sur la puce M4, les tests sont d'accord : Digital Camera World et GeekCulture rapportent une utilisation fluide de Photoshop et Lightroom, avec un gain marqué face aux anciens iMac Intel et plus modeste face au M3. Trusted Reviews et GeekCulture notent que la machine reste silencieuse sous charge. La webcam 12 Mpx avec Center Stage et les six haut-parleurs plaisent, même si Digital Camera World trouve ces derniers bons sans plus.\n\nL'écran 4,5K partage les avis. Digital Camera World le décrit lumineux, net et adapté à la retouche photo, alors que le Labo Fnac pointe une luminosité insuffisante et une directivité médiocre, tout en lui accordant la note maximale en fidélité des couleurs. Trusted Reviews rappelle l'absence de HDR et qu'un 24 pouces peut sembler petit.\n\nLes critiques communes visent le pied réglable seulement en inclinaison, la mémoire et le stockage impossibles à faire évoluer après l'achat, et une connectique limitée à l'USB-C. Prudence avec l'édition 8 cœurs : Trusted Reviews et Digital Camera World y relèvent deux ports Thunderbolt seulement, sans Ethernet ni Touch ID, et conseillent la version 10 cœurs. Si vous voulez un tout-en-un soigné pour la famille, la bureautique ou la photo, il fait l'affaire ; si vous avez déjà un écran, ces deux médias suggèrent plutôt un Mac mini.",
-    "date": "2026-10-16",
-    "n": 7,
-    "tests": 9,
+    "texte": "Tom's Guide, Macworld et TechRadar retiennent les mêmes apports : la puce M4, la mémoire de base portée à 16 Go et la caméra 12 Mpx avec Center Stage. Macworld y ajoute le Thunderbolt sur les modèles supérieurs et l'option de verre nano-texturé, TechRadar les nouvelles couleurs et le passage du clavier et de la souris à l'USB-C, avec un port de recharge de la Magic Mouse mal placé.\n\nL'écran 4,5K évolue peu : Tom's Guide mesure 513 nits, presque comme sur le modèle M3, et regrette l'absence de HDR, d'écran tactile et de réglage en hauteur du pied ; TechRadar rappelle qu'il reste limité à 60 Hz. Pour le jeu, Tom's Guide peine à atteindre 60 images par seconde dans les titres récents, même avec la puce à 10 cœurs graphiques et 24 Go de mémoire.\n\nLes avis divergent sur l'ampleur de la mise à jour. Tom's Guide parle d'un demi-pas en avant face au M3, alors que Macworld en fait un achat évident pour les possesseurs d'iMac Intel, tout en estimant que ceux d'un iMac M1 ou M3 n'ont pas besoin de changer. Il s'adresse aux familles, aux étudiants et à la bureautique ; pour jouer, mieux vaut regarder ailleurs.",
+    "date": "2026-12-14",
+    "n": 9,
+    "tests": 11,
     "sources": [
-     "GeekCulture",
-     "Digital Camera World",
-     "Labo Fnac",
-     "Trusted Reviews"
+     "Tom's Guide",
+     "Macworld",
+     "TechRadar"
     ]
    }
   },
@@ -12682,7 +12760,7 @@
     },
     {
      "m": "Amazon",
-     "price": 699.0,
+     "price": 699.99,
      "url": "https://www.amazon.fr/dp/B0GYXPDY2J?tag=geekconcept-21",
      "name": "HP OmniStudio Tout-en-Un 27\" | AMD Ryzen 5 Pro 40 | 8 Go RAM | 512 Go SSD",
      "cfg": "8 Go · 512 Go",
@@ -12692,7 +12770,7 @@
    "img": "hp-omnistudio-27.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 699.0
+   "prix": 699.99
   },
   "yoga-aio-32": {
    "cat": "d-aio",
@@ -12835,7 +12913,8 @@
      "url": "https://www.amazon.fr/dp/B0GXLBY6VL?tag=geekconcept-21",
      "name": "Lenovo IdeaCentre 27IRH9 Ordinateur de Bureau Tout-en-Un Écran 27\" FHD, Intel Core 5 210H, 512Go SSD, RAM 16Go, WiFi 6, ",
      "cfg": "16 Go · 512 Go",
-     "asin": "B0GXLBY6VL"
+     "asin": "B0GXLBY6VL",
+     "dispo": false
     }
    ],
    "img": "ideacentre-aio-27.webp",
@@ -12864,8 +12943,8 @@
    ],
    "id": "asus-v400",
    "press": {
-    "avg": null,
-    "n": 0,
+    "avg": 8.0,
+    "n": 1,
     "tests": 6,
     "scope": "gamme",
     "src": [
@@ -12874,17 +12953,20 @@
     ],
     "notes": [
      {
+      "src": "CGMagazine",
+      "score": 8.0,
+      "url": "https://www.cgmagonline.com/review/hardware/asus-v400-aio-27-inch-aio-pc/",
+      "date": "2025-10-12",
+      "ajout": "20/11/2026",
+      "avant": null,
+      "corrige": "14/12/2026",
+      "verifie": "14/12/2026"
+     },
+     {
       "src": "All of the Above",
       "score": null,
       "url": "https://www.alloftheaboveph.com/2025/10/review-asus-v400-aio-all-in-one-you-need.html",
       "date": "2025-10-20"
-     },
-     {
-      "src": "CGMagazine",
-      "score": null,
-      "url": "https://www.cgmagonline.com/review/hardware/asus-v400-aio-27-inch-aio-pc/",
-      "date": "2025-10-12",
-      "ajout": "20/11/2026"
      },
      {
       "src": "Digit",
@@ -19227,7 +19309,7 @@
      "cfg": "",
      "ean": "4549292194692",
      "edid": "10018462",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20024,7 +20106,7 @@
      "cfg": "",
      "ean": "4549292247985",
      "edid": "10020364",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20103,13 +20185,13 @@
     },
     {
      "m": "Electro Dépôt",
-     "price": 49.98,
+     "price": 58.98,
      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-epson-xp-2205.html",
      "name": "Imprimante Epson Expression Xp-2205 Multifonction",
      "cfg": "version XP-2205",
      "ean": "8715946702797",
      "edid": "975904",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20182,7 +20264,7 @@
      "cfg": "version TS4150i",
      "ean": "4549292248067",
      "edid": "10016130",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -20319,7 +20401,7 @@
      "cfg": "",
      "ean": "4549292237368",
      "edid": "10017501",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -20396,7 +20478,7 @@
      "cfg": "",
      "ean": "4549292247947",
      "edid": "10020365",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20558,7 +20640,7 @@
      "cfg": "",
      "ean": "0198154304485",
      "edid": "10012839",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -20629,7 +20711,7 @@
      "cfg": "",
      "ean": "4038986182980",
      "edid": "10010548",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20692,7 +20774,8 @@
      "cfg": "",
      "ean": "8715946737331",
      "edid": "10013177",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14",
+     "dispo": false
     }
    ],
    "press": {
@@ -20755,13 +20838,13 @@
    "offers": [
     {
      "m": "Electro Dépôt",
-     "price": 419.9,
+     "price": 448.98,
      "url": "https://track.effiliation.com/servlet/effi.redir?id_compteur=23321274&url=https%3A%2F%2Fwww.electrodepot.fr%2Fimprimante-laser-hp-jet-pro-3302sdw.html",
      "name": "Imprimante Hp Laser Jet Pro 3302sdw",
      "cfg": "",
      "ean": "0196786388484",
      "edid": "10003125",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20795,7 +20878,7 @@
     ],
     "releve_source": "30/10/2026"
    },
-   "prix": 419.9,
+   "prix": 448.98,
    "img": "hp-color-laserjet-pro-3302sdw.webp",
    "rating": null,
    "nrev": 0
@@ -20830,7 +20913,7 @@
      "cfg": "",
      "ean": "0197029469199",
      "edid": "993267",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -20900,7 +20983,7 @@
      "cfg": "",
      "ean": "0197498438948",
      "edid": "10002597",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -20970,7 +21053,7 @@
      "cfg": "",
      "ean": "0198828789815",
      "edid": "10013176",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -21064,7 +21147,7 @@
      "name": "DELL 5420 CORE-I5-1145G7 2.6GHZ - RAM 16 Go - SSD 250 Go - WINDOWS",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "4741",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "latitude-5420.webp",
@@ -21129,7 +21212,7 @@
      "name": "LENOVO T14 G1 AMD RYZEN 5 PRO 4650U - RAM 8Go - SSD 500Go- Windows",
      "cfg": "Ryzen 5 · 8 Go · SSD 500 Go · Windows 11 · grade B · reconditionné",
      "ppid": "5106",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "thinkpad-t14-gen1.webp",
@@ -21200,7 +21283,7 @@
      "name": "LENOVO T490 - GRADE B - Core I5 - RAM 16 GO - SSD 250 GO - Windows",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "3052",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "thinkpad-t490.webp",
@@ -21271,7 +21354,7 @@
      "name": "LENOVO THINKPAD T480 - I5 - WINDOWS 11 - SSD 250 GO - RAM 8 GO",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "2289",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "thinkpad-t480.webp",
@@ -21349,7 +21432,7 @@
      "name": "DELL E7490 - Windows 11 - SSD 250 Go - Ram 8 Go - N°160415 - GRADE B",
      "cfg": "8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "2903",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "latitude-7490.webp",
@@ -21435,7 +21518,7 @@
      "name": "LENOVO t470s - Core I5 - RAM 8 GO - SSD 500 GO - Windows 11",
      "cfg": "Core i5 · 8 Go · SSD 500 Go · Windows 11 · grade B · reconditionné",
      "ppid": "3888",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "thinkpad-t470s.webp",
@@ -21490,7 +21573,7 @@
      "name": "HP 840 G6 I5 - RAM 8 Go - SSD 250 Go - WINDOWS 11-290725209",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · reconditionné",
      "ppid": "4668",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": null,
@@ -21554,7 +21637,7 @@
      "name": "DELL LATITUDE 5510 I5 Gen 10 RAM 8 Go - SSD 250 Go - WINDOWS 11",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "5137",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "latitude-5510.webp",
@@ -21617,7 +21700,7 @@
      "name": "LENOVO THINKPAD L14 Génération 1 – Intel Core i5-10310U – RAM 16 Go",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · reconditionné",
      "ppid": "5166",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": null,
@@ -21702,7 +21785,7 @@
      "name": "LENOVO X280 - GRADE B - Core I5 - RAM 16 GO - SSD 250 Go - Windows",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "4071",
-     "releve": "2026-11-27"
+     "releve": "2026-12-14"
     }
    ],
    "img": "thinkpad-x280.webp",
@@ -22508,7 +22591,7 @@
      "cfg": "",
      "ean": "6977328066381",
      "edid": "10011577",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -22686,7 +22769,7 @@
      "cfg": "",
      "ean": "6978515257025",
      "edid": "10016676",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -22908,7 +22991,7 @@
      "cfg": "",
      "ean": "6978794732749",
      "edid": "10016684",
-     "releve": "2026-12-09",
+     "releve": "2026-12-14",
      "dispo": false
     }
    ],
@@ -23053,7 +23136,7 @@
      "cfg": "",
      "ean": "6979181924129",
      "edid": "10020078",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -24439,7 +24522,7 @@
      "cfg": "",
      "ean": "6974653813628",
      "edid": "10020540",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -24548,7 +24631,7 @@
      "cfg": "",
      "ean": "6977328063854",
      "edid": "10009023",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -24913,7 +24996,7 @@
      "cfg": "",
      "ean": "6976233676067",
      "edid": "10019413",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -26064,7 +26147,7 @@
      "cfg": "",
      "ean": "3700342483376",
      "edid": "10009171",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -29367,8 +29450,7 @@
      "cfg": "",
      "ean": "6942351417325",
      "edid": "10011457",
-     "releve": "2026-12-09",
-     "dispo": false
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -29443,7 +29525,7 @@
     ],
     "releve_source": "06/12/2026"
    },
-   "prix": 902.99,
+   "prix": 799.0,
    "img": "hisense-u7q-pro-65.webp",
    "rating": null,
    "nrev": 0,
@@ -29496,7 +29578,7 @@
      "cfg": "",
      "ean": "8806096058640",
      "edid": "10015474",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -30214,7 +30296,7 @@
      "cfg": "",
      "ean": "1200130034282",
      "edid": "10018105",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -30737,7 +30819,7 @@
      "cfg": "",
      "ean": "1200130024849",
      "edid": "10013118",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -30886,7 +30968,7 @@
      "cfg": "",
      "ean": "1200130018589",
      "edid": "10005191",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -31839,7 +31921,7 @@
      "cfg": "",
      "ean": "4895252501599",
      "edid": "10009498",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -33314,7 +33396,7 @@
      "cfg": "",
      "ean": "0195949689673",
      "edid": "10008780",
-     "releve": "2026-12-09"
+     "releve": "2026-12-14"
     }
    ],
    "press": {
@@ -44228,10 +44310,10 @@
    "tente": "2026-11-20"
   },
   "bureau": {
-   "date": "20/11/2026",
-   "prix_date": "octobre 2026",
-   "iso": "2026-10-05",
-   "tente": "2026-11-13"
+   "date": "14/12/2026",
+   "prix_date": "décembre 2026",
+   "iso": "2026-12-14",
+   "tente": "2026-12-14"
   },
   "ecran": {
    "date": "27/11/2026",
@@ -44240,7 +44322,7 @@
    "tente": "2026-11-27"
   },
   "imprimante": {
-   "date": "09/12/2026",
+   "date": "14/12/2026",
    "prix_date": "décembre 2026",
    "iso": "2026-12-04",
    "tente": "2026-12-04"
@@ -44252,7 +44334,7 @@
    "tente": "2026-11-25"
   },
   "tv": {
-   "date": "09/12/2026",
+   "date": "14/12/2026",
    "prix_date": "novembre 2026",
    "iso": "2026-12-06",
    "tente": "2026-12-06"
@@ -44272,7 +44354,8 @@
  },
  "dates": {
   "Acer Store": "20/11/2026",
-  "Amazon": "09/12/2026"
+  "Amazon": "09/12/2026",
+  "Geekom": "14/12/2026"
  },
  "bf_actif": false
 }

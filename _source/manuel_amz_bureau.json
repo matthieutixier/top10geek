@@ -1,0 +1,237 @@
+[
+{
+"id": "mac-mini-m6",
+"j": 0,
+"price": 863.0
+},
+{
+"id": "ideacentre-mini",
+"j": 0,
+"price": 821.69
+},
+{
+"id": "omnidesk-slim",
+"j": 1,
+"status": "marketplace",
+"note": "seller=Lucky iT 599.99 EUR, relevé 14/12/2026"
+},
+{
+"id": "dell-slim",
+"j": 1,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "ideacentre-tower",
+"j": 1,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "asus-v500",
+"j": 0,
+"status": "marketplace",
+"note": "seller=FirenzePC srl 650.99 EUR, relevé 14/12/2026"
+},
+{
+"id": "aspire-xc",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "geekom-air12-lite",
+"j": 1,
+"status": "marketplace",
+"note": "seller=GEEKOM Mini PC FR 279 EUR, relevé 14/12/2026"
+},
+{
+"id": "geekom-it12",
+"j": 1,
+"status": "marketplace",
+"note": "seller=GEEKOM Mini PC FR 499 EUR, relevé 14/12/2026"
+},
+{
+"id": "mac-mini-m5pro",
+"j": 0,
+"price": 1999.0
+},
+{
+"id": "mac-studio-m5max",
+"j": 1,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "geekom-it15",
+"j": 1,
+"status": "marketplace",
+"note": "seller=GEEKOM Mini PC FR 1399 EUR, relevé 14/12/2026"
+},
+{
+"id": "hp-z2-mini",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "thinkstation-p3",
+"j": 0,
+"status": "marketplace",
+"note": "seller=Monsieur Plus 1344.99 EUR, relevé 14/12/2026"
+},
+{
+"id": "minisforum-ai-x1-pro",
+"j": 0,
+"status": "marketplace",
+"note": "seller=MICRO COMPUTER (HK) TECH LIMITED 1349 EUR, relevé 14/12/2026"
+},
+{
+"id": "minisforum-ms-s1-max",
+"j": 0,
+"status": "marketplace",
+"note": "seller=MICRO COMPUTER (HK) TECH LIMITED 2799 EUR, relevé 14/12/2026"
+},
+{
+"id": "gmktec-evo-x2",
+"j": 0,
+"status": "marketplace",
+"note": "seller=GMKtec-CA 2213.46 EUR, relevé 14/12/2026"
+},
+{
+"id": "omen35l",
+"j": 1,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "omen16l",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "loq-tower",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "legion-tower-5",
+"j": 0,
+"status": "marketplace",
+"note": "seller=Icoza 2001.31 EUR, relevé 14/12/2026"
+},
+{
+"id": "area-51",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "geekom-a5pro",
+"j": 0,
+"status": "marketplace",
+"note": "seller=V SUCCES 538.69 EUR, relevé 14/12/2026"
+},
+{
+"id": "geekom-a6",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "geekom-a7",
+"j": 0,
+"status": "marketplace",
+"note": "seller=GEEKOM Mini PC FR 549 EUR, relevé 14/12/2026"
+},
+{
+"id": "geekom-it13",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "beelink-eq14",
+"j": 0,
+"status": "marketplace",
+"note": "seller=HKZUOYOU 399 EUR, relevé 14/12/2026"
+},
+{
+"id": "beelink-ser9pro",
+"j": 0,
+"status": "marketplace",
+"note": "seller=jinzhiduo 759 EUR, relevé 14/12/2026"
+},
+{
+"id": "nipogi-am06pro",
+"j": 0,
+"status": "marketplace",
+"note": "seller=WEIZHI-FR 449 EUR, relevé 14/12/2026"
+},
+{
+"id": "acemagic-k1",
+"j": 0,
+"status": "marketplace",
+"note": "seller=Liangop 449 EUR, relevé 14/12/2026"
+},
+{
+"id": "gmktec-k13",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "imac-m4",
+"j": 1,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "omnistudio-x32",
+"j": 1,
+"status": "marketplace",
+"note": "seller=Tec & More 2369.12 EUR, relevé 14/12/2026"
+},
+{
+"id": "omnistudio-x27",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "hp-omnistudio-27",
+"j": 1,
+"price": 699.99
+},
+{
+"id": "ideacentre-aio-27",
+"j": 1,
+"status": "indispo",
+"note": "vendu par Amazon mais expédié sous 3 à 7 mois, relevé 14/12/2026"
+},
+{
+"id": "asus-v400",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+},
+{
+"id": "aspire-c27",
+"j": 1,
+"status": "marketplace",
+"note": "seller=Tec & More 1131.83 EUR, relevé 14/12/2026"
+},
+{
+"id": "dell-24-aio",
+"j": 0,
+"price": 999.0
+},
+{
+"id": "msi-modern-am273",
+"j": 0,
+"status": "indispo",
+"note": "actuellement indisponible, relevé 14/12/2026"
+}
+]
