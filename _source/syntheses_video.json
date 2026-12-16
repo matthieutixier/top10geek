@@ -58,15 +58,11 @@
  },
  {
   "id": "reolink-argus-4-pro",
-  "texte": "La Reolink Argus 4 Pro compte 10 notes chiffrées, moyenne 8,3/10, avec un éventail large : Mighty Gadget donne 9,5/10, TechTest 9,2/10, Connect.de et MYC Media 9/10, Basic Tutorials 8,9/10, tandis que Digital Camera World s'arrête à 6/10 et AndroidPit à 7/10.\n\nLes avis retiennent la conception à double objectif (5 120 × 1 440 pixels, champ de 180°), la vision nocturne en couleur du capteur ColorX, le Wi-Fi 6 bibande et une grande batterie. Les critiques portent sur une autonomie moyenne avec le panneau solaire, un enregistrement limité à 15 images par seconde, l'inscription obligatoire auprès du fabricant et l'absence de géo-clôture.",
+  "texte": "La Reolink Argus 4 Pro réunit deux objectifs côte à côte pour couvrir un champ de 180°, et c'est ce que les testeurs mettent en avant en premier. Mighty Gadget souligne la vision nocturne en vraies couleurs permise par le capteur ColorX, et Digital Camera World la décrit comme simple à installer, avec un enregistrement possible sur carte microSD ou dans le cloud.\n\nTechTest la recommande presque sans réserve : image jugée bonne à très bonne, connexion Wi-Fi solide, détection des personnes, des animaux et des véhicules efficace alors qu'elle est calculée dans la caméra, et application utilisable sans créer de compte chez Reolink.\n\nLes limites tiennent surtout à ce grand angle : l'image est très large mais peu haute, note Digital Camera World, et TechTest prévient qu'elle convient mal à la surveillance d'un passage étroit. Mighty Gadget trouve l'autonomie décevante même avec le panneau solaire, le haut-parleur intégré manque de puissance et le stockage dans le cloud reste payant.",
   "sources": [
    "Mighty Gadget",
    "TechTest",
-   "Connect.de",
-   "MYC Media",
-   "Basic Tutorials",
-   "Digital Camera World",
-   "AndroidPit"
+   "Digital Camera World"
   ]
  },
  {
@@ -98,19 +94,11 @@
  },
  {
   "id": "insta360-x5",
-  "texte": "Onze médias ont noté l'Insta360 X5, pour une moyenne de 8,5/10. Basic Tutorials lui donne 9,3/10, Journal du Geek, SlashGear, Presse Citron et NextGenTech 9/10, tandis que Trusted Reviews, Les Numériques, FrAndroid, Neozone, Allround-PC et CNET France s'en tiennent à 8/10.\n\nLes testeurs apprécient la vidéo 8K, le grand écran tactile, l'étanchéité et surtout les objectifs désormais remplaçables, ainsi que le mode InstaFrame qui permet de recadrer après coup. Ils reprochent un prix élevé, une autonomie médiocre, un format grand et lourd pour une caméra d'action et un certain temps d'apprentissage, sans commandes vocales en français.",
+  "texte": "L'Insta360 X5 adopte des capteurs plus grands et un traitement par l'IA pensé pour la faible lumière. Presse-citron confirme une bonne qualité d'image, y compris quand la lumière baisse, une stabilisation efficace, un son réussi et une application compagnon pratique, avec le mode InstaFrame qui produit directement une vidéo classique. Les Numériques apprécie la prise en main, les optiques que l'on remplace soi-même, l'étanchéité sans caisson jusqu'à 15 m, la fixation magnétique et une autonomie qu'il qualifie de record.\n\nPlusieurs réserves reviennent. Presse-citron note une chauffe en usage prolongé et des commandes vocales absentes en français ; Les Numériques pointe un HDR trop appuyé en photo, une batterie peu pratique à retirer et un export 4K qui passe par le site d'Insta360. Frandroid trouve le montage sur mobile moins clair qu'auparavant et rappelle que les lentilles de rechange sont vendues à part.\n\nLes trois médias jugent son tarif élevé, Frandroid précisant qu'il dépasse celui de la concurrente de DJI.",
   "sources": [
-   "Basic Tutorials",
-   "Journal du Geek",
-   "SlashGear",
    "Presse-citron",
-   "NextGenTech",
-   "Trusted Reviews",
    "Les Numériques",
-   "Frandroid",
-   "Neozone",
-   "Allround-PC",
-   "CNET France"
+   "Frandroid"
   ]
  },
  {
@@ -152,12 +140,11 @@
  },
  {
   "id": "dji-osmo-action-6",
-  "texte": "Quatre médias ont noté l'Osmo Action 6, pour une moyenne de 9,6/10, la meilleure de la sélection. T3 et Camera Jabber lui donnent 10/10, Basic Tutorials 9,4/10 et Presse Citron 9/10.\n\nLes tests louent l'ouverture variable de f/2,0 à f/4,0, d'excellentes performances en basse lumière, une longue durée de batterie et des objectifs interchangeables. Ils notent en revanche l'absence de GPS, un poids légèrement supérieur au modèle précédent, un micro mal placé qui risque d'être obstrué et un zoom numérique médiocre. Le faible nombre de tests invite à relativiser cette moyenne.",
+  "texte": "L'Osmo Action 6 reprend la base de l'Osmo Action 5 Pro en y ajoutant un grand capteur carré, une ouverture variable de f/2,0 à f/4,0, une première sur une caméra d'action, et une monture d'objectifs interchangeables. Tom's Guide estime qu'elle améliore sa devancière avec très peu de contreparties. Engadget constate une vidéo propre en basse lumière, une excellente autonomie, du stockage intégré et un large choix de formats.\n\nLes Numériques retient la photo de 38 mégapixels, la vidéo jusqu'en 8K, les modes 4K personnalisables avec D-Log M en 10 bits, le suivi du sujet amélioré, les deux écrans tactiles, l'étanchéité sans caisson jusqu'à 20 m, la base magnétique et une stabilisation numérique très efficace.\n\nLes limites relevées diffèrent d'un média à l'autre. Engadget trouve le contrôle manuel de l'ouverture restreint et les réglages de rendu des couleurs trop peu nombreux. Les Numériques regrette l'absence de pas de vis, de stabilisation optique et de GPS intégré.",
   "sources": [
-   "T3",
-   "Camera Jabber",
-   "Basic Tutorials",
-   "Presse-citron"
+   "Tom's Guide",
+   "Engadget",
+   "Les Numériques"
   ]
  },
  {
@@ -407,11 +394,11 @@
  },
  {
   "id": "dji-neo",
-  "texte": "12 médias ont noté le DJI Neo, pour une moyenne de 8,1/10 ; les plus hautes notes viennent de Camera Jabber à 10/10, Engadget à 9,2/10, SlashGear à 9/10.\n\nLes tests saluent un drone de 135 g qui décolle de la main, suit son sujet et se prend en main sans effort, à un prix contenu. Les réserves portent sur l'autonomie par batterie, une image moins fine que sur les drones à grand capteur et un évitement d'obstacles limité.\n\nParmi les autres médias, AndroidPit lui donne 9/10, Basic Tutorials lui donne 8,8/10, StudioSport lui donne 8/10, Digital Camera World lui donne 8/10.",
+  "texte": "Le DJI Neo est d'abord salué pour sa facilité : SlashGear le décrit comme le drone le plus simple à prendre en main, capable de décoller sans radiocommande, et juge son suivi du sujet et son évitement d'obstacles étonnamment efficaces à ce niveau de gamme. Ses hélices protégées, son faible poids et sa petite taille le rendent facile à emporter, au point que le testeur le glisse dans sa poche comme un téléphone.\n\nEngadget retient un appareil vif et maniable, accessible aux débutants mais doté de fonctions habituellement réservées à des modèles plus haut de gamme. Camera Jabber y voit aussi un bon outil d'apprentissage, puisqu'on y retrouve les commandes et le comportement en vol des grands drones de la marque.\n\nCôté réserves, Engadget relève un sifflement très bruyant, l'absence de vidéo verticale et le besoin d'une radiocommande dédiée pour atteindre la vitesse maximale. SlashGear rappelle que la qualité d'image reste en retrait de celle d'un Mavic et signale un comportement peu fiable au-dessus de l'eau.",
   "sources": [
-   "Camera Jabber",
+   "SlashGear",
    "Engadget",
-   "SlashGear"
+   "Camera Jabber"
   ]
  },
  {
@@ -475,15 +462,11 @@
  },
  {
   "id": "dji-mavic-4-pro",
-  "texte": "Sept médias ont publié une note sur le DJI Mavic 4 Pro, soit en moyenne 9,0/10. Trusted Reviews et Camera Jabber lui attribuent 10/10, FrAndroid, TechRadar et StudioSport 9/10, PhotoTrend et Chip.de 8/10.\n\nCe drone cible les professionnels : trois caméras dont un capteur 4/3 Hasselblad de 100 mégapixels, jusqu'à 51 minutes de vol et une portée vidéo de 30 km. En contrepartie, il pèse lourd, coûte plus de 2 000 euros et, au-delà de 250 g, impose des règles de vol plus strictes que les modèles ultralégers.",
+  "texte": "Le DJI Mavic 4 Pro succède au Mavic 3 Pro avec un bloc de trois caméras monté sur une nacelle capable de tourner librement. Tom's Guide met en avant la caméra principale Hasselblad de 100 mégapixels, la vidéo 6K à 60 images par seconde, une longue durée de vol et la nouvelle radiocommande RC Pro 2, dont l'écran lumineux et réactif facilite le pilotage. TechRadar salue un vol rapide et puissant et des caméras de grande qualité, pour un appareil destiné aux photographes exigeants et aux professionnels.\n\nEngadget confirme une vidéo de très bonne qualité, une détection des obstacles améliorée de nuit grâce au LiDAR, des plans de suivi originaux avec ActiveTrack 360, une autonomie en tête de sa catégorie et la plus longue portée de transmission qu'il connaisse sur un drone.\n\nLes reproches restent limités : Engadget a vu le drone manquer de petits obstacles et le trouve peu agile ; TechRadar signale un poids qui dépasse légèrement 1 kg, un suivi de sujet moins varié que sur le DJI Flip et davantage de fonctions que beaucoup n'en utiliseront.",
   "sources": [
-   "Trusted Reviews",
-   "Camera Jabber",
-   "Frandroid",
+   "Tom's Guide",
    "TechRadar",
-   "StudioSport",
-   "PhotoTrend",
-   "Chip.de"
+   "Engadget"
   ]
  }
 ]
