@@ -1,7 +1,7 @@
 {
 "": {
-"d": "2026-12-16",
-"h": "2a21e589cc21"
+"d": "2026-12-20",
+"h": "3c5ee2b66fbd"
 },
 "a-propos": {
 "d": "2026-10-30",
@@ -24,8 +24,8 @@
 "h": "7441b7165859"
 },
 "aspirateur-robot/dreame-aqua10-ultra/": {
-"d": "2026-12-16",
-"h": "3db9f9867cd3"
+"d": "2026-12-20",
+"h": "37b8a131b025"
 },
 "aspirateur-robot/dreame-d10-plus-gen-2/": {
 "d": "2026-12-16",
@@ -36,24 +36,24 @@
 "h": "197ad35ed49b"
 },
 "aspirateur-robot/dreame-h14/": {
-"d": "2026-12-16",
-"h": "406ed1a11b55"
+"d": "2026-12-20",
+"h": "4545102fd76c"
 },
 "aspirateur-robot/dreame-h15-pro/": {
-"d": "2026-12-16",
-"h": "31fe88a69fd4"
+"d": "2026-12-20",
+"h": "cc0b65734044"
 },
 "aspirateur-robot/dreame-l10s-pro-gen-3/": {
 "d": "2026-12-16",
 "h": "2e9570f69e93"
 },
 "aspirateur-robot/dreame-l10s-ultra/": {
-"d": "2026-12-16",
-"h": "50139e3d3d93"
+"d": "2026-12-20",
+"h": "52072da32a4e"
 },
 "aspirateur-robot/dreame-l40-ultra/": {
-"d": "2026-12-16",
-"h": "1192d78f611c"
+"d": "2026-12-20",
+"h": "e4314e13ec58"
 },
 "aspirateur-robot/dreame-r20/": {
 "d": "2026-12-16",
@@ -120,8 +120,8 @@
 "h": "a80a70b95d2f"
 },
 "aspirateur-robot/roborock-h60-hub/": {
-"d": "2026-12-16",
-"h": "cf172fcbe8c9"
+"d": "2026-12-20",
+"h": "69b6f0c18a04"
 },
 "aspirateur-robot/roborock-qrevo-curv-2/": {
 "d": "2026-12-16",
@@ -172,8 +172,8 @@
 "h": "5d9b53c4e8b4"
 },
 "audio/apple-airpods-4-anc/": {
-"d": "2026-12-16",
-"h": "217846183f85"
+"d": "2026-12-20",
+"h": "91ebbfd5d036"
 },
 "audio/apple-airpods-max-2/": {
 "d": "2026-12-09",
@@ -244,12 +244,12 @@
 "h": "68eced5425a0"
 },
 "audio/jbl-go-5/": {
-"d": "2026-12-16",
-"h": "c463c4736d4c"
+"d": "2026-12-20",
+"h": "cc421e753340"
 },
 "audio/jbl-grip/": {
-"d": "2026-12-16",
-"h": "676b30f0dee7"
+"d": "2026-12-20",
+"h": "d96fbdf2cd36"
 },
 "audio/jbl-live-780nc/": {
 "d": "2026-12-14",
@@ -376,8 +376,8 @@
 "h": "8cd43d4280fc"
 },
 "black-friday/": {
-"d": "2026-12-16",
-"h": "aaedc4c465ef"
+"d": "2026-12-20",
+"h": "abc3aba78597"
 },
 "ecran-pc/": {
 "d": "2026-12-14",
@@ -500,20 +500,20 @@
 "h": "c96d664d5513"
 },
 "etude-notes-presse/": {
-"d": "2026-12-16",
-"h": "010386de3785"
+"d": "2026-12-20",
+"h": "b2d04ec4ee52"
 },
 "imprimante/": {
 "d": "2026-12-16",
 "h": "7db2b9c396e0"
 },
 "imprimante/canon-pixma-ts7550i/": {
-"d": "2026-12-16",
-"h": "0b74c80bb955"
+"d": "2026-12-20",
+"h": "1faffe315635"
 },
 "imprimante/canon-selphy-cp1500/": {
-"d": "2026-12-16",
-"h": "18b607302b8e"
+"d": "2026-12-20",
+"h": "ce7f1d1371ab"
 },
 "imprimante/canon-selphy-qx20/": {
 "d": "2026-12-16",
@@ -556,8 +556,8 @@
 "h": "9f26f75edc28"
 },
 "imprimante/reservoir/": {
-"d": "2026-12-16",
-"h": "008ed72ba7bc"
+"d": "2026-12-20",
+"h": "6b5f93550e22"
 },
 "imprimante/xerox-c320/": {
 "d": "2026-12-16",
@@ -568,8 +568,8 @@
 "h": "3bb8f8bf5af3"
 },
 "methode": {
-"d": "2026-12-16",
-"h": "5091287a9fb3"
+"d": "2026-12-20",
+"h": "5d806cc05ded"
 },
 "ordinateur-de-bureau/": {
 "d": "2026-12-14",
@@ -692,192 +692,196 @@
 "h": "a9190c4010dc"
 },
 "pc-portable/": {
-"d": "2026-12-14",
-"h": "9791fb64aca7"
+"d": "2026-12-20",
+"h": "004e4bf7cdea"
 },
 "pc-portable/acer-aspire-go-15/": {
-"d": "2026-11-20",
-"h": "41f509e84b30"
+"d": "2026-12-20",
+"h": "375ccffee719"
 },
 "pc-portable/acer-chromebook-plus-514/": {
-"d": "2026-11-20",
-"h": "286c2dac2b8d"
+"d": "2026-12-20",
+"h": "4bc01ff03702"
+},
+"pc-portable/acer-nitro-v-16-ai/": {
+"d": "2026-12-20",
+"h": "5668a67f8f27"
 },
 "pc-portable/acer-predator-helios-neo-16-ai/": {
-"d": "2026-11-20",
-"h": "412791efe778"
+"d": "2026-12-20",
+"h": "5ed98fc92485"
 },
 "pc-portable/acer-swift-16-ai/": {
-"d": "2026-11-20",
-"h": "c62284c0580a"
+"d": "2026-12-20",
+"h": "6ce13c093eb0"
 },
 "pc-portable/acer-swift-air-14/": {
-"d": "2026-12-06",
-"h": "f181aa1149a3"
+"d": "2026-12-20",
+"h": "6463714505b4"
 },
 "pc-portable/apple-macbook-air-13-m5/": {
-"d": "2026-12-06",
-"h": "00ddbd01adc3"
+"d": "2026-12-20",
+"h": "16299a603400"
 },
 "pc-portable/apple-macbook-air-15-m5/": {
-"d": "2026-11-20",
-"h": "11033fe50772"
+"d": "2026-12-20",
+"h": "57ba8bf02cbe"
 },
 "pc-portable/apple-macbook-neo/": {
-"d": "2026-12-06",
-"h": "6efd827109b1"
+"d": "2026-12-20",
+"h": "b1883466ed0e"
 },
 "pc-portable/apple-macbook-pro-14-m5/": {
-"d": "2026-11-20",
-"h": "b2aa99c5eab3"
+"d": "2026-12-20",
+"h": "60eac929ff15"
 },
 "pc-portable/asus-proart-p16/": {
-"d": "2026-11-20",
-"h": "5340ab504203"
+"d": "2026-12-20",
+"h": "29180fc5030d"
 },
 "pc-portable/asus-proart-px13/": {
-"d": "2026-11-20",
-"h": "dd9cdc1314fc"
+"d": "2026-12-20",
+"h": "bcc6b2713b59"
 },
 "pc-portable/asus-rog-strix-g16/": {
-"d": "2026-11-20",
-"h": "614f605ea9b9"
+"d": "2026-12-20",
+"h": "33542fdb6f25"
 },
 "pc-portable/asus-rog-zephyrus-g16/": {
-"d": "2026-11-20",
-"h": "97e52e8546ee"
+"d": "2026-12-20",
+"h": "e9f3058eb168"
 },
 "pc-portable/asus-vivobook-s14/": {
-"d": "2026-11-20",
-"h": "87d17e15b6bf"
+"d": "2026-12-20",
+"h": "645a37abb93d"
 },
 "pc-portable/asus-zenbook-a14/": {
-"d": "2026-12-06",
-"h": "930826a422c4"
+"d": "2026-12-20",
+"h": "4f85ee4019a6"
 },
 "pc-portable/asus-zenbook-a16/": {
-"d": "2026-12-06",
-"h": "8f9512bd840f"
+"d": "2026-12-20",
+"h": "f017e84798bf"
 },
 "pc-portable/asus-zenbook-duo/": {
-"d": "2026-11-20",
-"h": "3394e104a25d"
+"d": "2026-12-20",
+"h": "9d177a6bd33e"
 },
 "pc-portable/asus-zenbook-s-14/": {
-"d": "2026-11-20",
-"h": "60abad1a1f86"
+"d": "2026-12-20",
+"h": "247678e1f6f2"
 },
 "pc-portable/asus-zenbook-s-16/": {
-"d": "2026-11-20",
-"h": "3285d65c2d66"
+"d": "2026-12-20",
+"h": "d811f51705e7"
 },
 "pc-portable/bureautique/": {
-"d": "2026-12-06",
-"h": "533174d04274"
+"d": "2026-12-20",
+"h": "97314f577775"
 },
 "pc-portable/creation/": {
-"d": "2026-11-20",
-"h": "2c6eb9f1484e"
+"d": "2026-12-20",
+"h": "00b6dfe714a4"
 },
 "pc-portable/dell-xps-14-2026/": {
-"d": "2026-11-20",
-"h": "75aeba165610"
+"d": "2026-12-20",
+"h": "431c9540141b"
 },
 "pc-portable/gaming/": {
-"d": "2026-11-20",
-"h": "cfab4651b0e1"
+"d": "2026-12-20",
+"h": "2b2c69438ad5"
 },
 "pc-portable/gigabyte-aero-x16/": {
-"d": "2026-11-20",
-"h": "f4c61429f621"
+"d": "2026-12-20",
+"h": "6c97ca0362b9"
 },
 "pc-portable/gigabyte-gaming-a16/": {
-"d": "2026-11-20",
-"h": "0d8c9cb8f1ad"
+"d": "2026-12-20",
+"h": "d8d3f5351b07"
 },
 "pc-portable/hp-omen-max-16/": {
-"d": "2026-11-20",
-"h": "5577867bbff2"
+"d": "2026-12-20",
+"h": "d869b155389a"
 },
 "pc-portable/hp-omnibook-5-14/": {
-"d": "2026-12-06",
-"h": "d0940065ea63"
+"d": "2026-12-20",
+"h": "ff12cf6d54f4"
 },
 "pc-portable/hp-omnibook-x-flip-14/": {
-"d": "2026-11-20",
-"h": "2bcc80d7f0d2"
+"d": "2026-12-20",
+"h": "5d456098eec4"
 },
 "pc-portable/lenovo-chromebook-duet-11/": {
-"d": "2026-11-20",
-"h": "e955eea122ff"
+"d": "2026-12-20",
+"h": "e264157e968d"
 },
 "pc-portable/lenovo-ideapad-1-15/": {
-"d": "2026-11-20",
-"h": "0e58ef1c3902"
+"d": "2026-12-20",
+"h": "6e01ac836991"
 },
 "pc-portable/lenovo-ideapad-slim-3/": {
-"d": "2026-12-16",
-"h": "76b2206378a3"
+"d": "2026-12-20",
+"h": "93ec5a50fb18"
 },
 "pc-portable/lenovo-ideapad-slim-3x-15/": {
-"d": "2026-12-06",
-"h": "e4a80e994f93"
+"d": "2026-12-20",
+"h": "4e37f8899cfe"
 },
 "pc-portable/lenovo-loq-15/": {
-"d": "2026-11-20",
-"h": "39930ed3de3c"
+"d": "2026-12-20",
+"h": "10121327fcb7"
 },
 "pc-portable/lenovo-yoga-7-2-en-1/": {
-"d": "2026-11-20",
-"h": "bf14a89e29d2"
+"d": "2026-12-20",
+"h": "5d759e7f962b"
 },
 "pc-portable/lenovo-yoga-pro-9i-16/": {
-"d": "2026-11-20",
-"h": "08bc10907047"
+"d": "2026-12-20",
+"h": "a182fc7eb41a"
 },
 "pc-portable/lenovo-yoga-slim-7-14/": {
-"d": "2026-11-20",
-"h": "1973a139903f"
+"d": "2026-12-20",
+"h": "f2c45c1bacd3"
 },
 "pc-portable/lenovo-yoga-slim-7x/": {
-"d": "2026-11-20",
-"h": "9eaa9973d242"
+"d": "2026-12-20",
+"h": "bab77b73b809"
 },
 "pc-portable/lg-gram-17/": {
-"d": "2026-11-20",
-"h": "0f3f69407fa3"
+"d": "2026-12-20",
+"h": "05d549b218f8"
 },
 "pc-portable/lowcost/": {
-"d": "2026-12-14",
-"h": "90ab6ae7eed7"
+"d": "2026-12-20",
+"h": "725453347e81"
 },
 "pc-portable/microsoft-surface-laptop-13/": {
-"d": "2026-12-06",
-"h": "aaf988faf71f"
+"d": "2026-12-20",
+"h": "1ed51d7ddbeb"
 },
 "pc-portable/msi-crosshair-16-hx-ai/": {
-"d": "2026-11-20",
-"h": "00493172ee28"
+"d": "2026-12-20",
+"h": "aa56e2eef20f"
 },
 "pc-portable/msi-cyborg-15/": {
-"d": "2026-11-20",
-"h": "8e661faa7f22"
+"d": "2026-12-20",
+"h": "4f7340117665"
 },
 "pc-portable/msi-katana-15-hx/": {
-"d": "2026-11-20",
-"h": "cda0e236446e"
+"d": "2026-12-20",
+"h": "8f843a1704d4"
 },
 "pc-portable/polyvalent/": {
-"d": "2026-11-20",
-"h": "f76cb55f9713"
+"d": "2026-12-20",
+"h": "3b035c21bee9"
 },
 "pc-portable/reconditionnes/": {
-"d": "2026-11-20",
-"h": "778f34608265"
+"d": "2026-12-20",
+"h": "ee2511a187e7"
 },
 "pc-portable/samsung-galaxy-book4-edge-15/": {
-"d": "2026-12-06",
-"h": "f07a829bf2a0"
+"d": "2026-12-20",
+"h": "fbd62edecb47"
 },
 "photo-video/": {
 "d": "2026-12-16",
@@ -1092,123 +1096,123 @@
 "h": "e64d6cdd0222"
 },
 "tv/": {
-"d": "2026-12-14",
-"h": "5499642a2202"
+"d": "2026-12-20",
+"h": "8a328024678c"
 },
 "tv/50-55-pouces/": {
-"d": "2026-12-14",
-"h": "b290934eb61b"
+"d": "2026-12-20",
+"h": "18d5abbf966a"
 },
 "tv/65-pouces-et-plus/": {
-"d": "2026-12-14",
-"h": "901e2d6b9dd6"
+"d": "2026-12-20",
+"h": "44b4035f0e94"
 },
 "tv/barres-de-son/": {
-"d": "2026-12-14",
-"h": "b39afd9abb10"
+"d": "2026-12-20",
+"h": "c6328fdb0492"
 },
 "tv/hisense-e7q-pro-55/": {
-"d": "2026-12-14",
-"h": "714d748ab7bd"
+"d": "2026-12-20",
+"h": "217f1aadfafc"
 },
 "tv/hisense-e7q-pro-65/": {
-"d": "2026-12-14",
-"h": "e91045f9d372"
+"d": "2026-12-20",
+"h": "46a2f5bd2584"
 },
 "tv/hisense-hs2100/": {
-"d": "2026-12-14",
-"h": "e1278e197956"
+"d": "2026-12-20",
+"h": "0980a5cf76ad"
 },
 "tv/hisense-u7q-55/": {
-"d": "2026-12-14",
-"h": "80080b934ac1"
+"d": "2026-12-20",
+"h": "0ee93b68563f"
 },
 "tv/hisense-u7q-pro-65/": {
-"d": "2026-12-16",
-"h": "47f987179d79"
+"d": "2026-12-20",
+"h": "4fb76c5287ed"
 },
 "tv/lg-oled-c5-48/": {
-"d": "2026-12-14",
-"h": "3b032a50feb5"
+"d": "2026-12-20",
+"h": "a1fd326b8967"
 },
 "tv/lg-oled-g5-55/": {
-"d": "2026-12-14",
-"h": "8a4fb9aad412"
+"d": "2026-12-20",
+"h": "3ca9096f40e6"
 },
 "tv/lg-qned85-55/": {
-"d": "2026-12-14",
-"h": "fd9b52a2f53b"
+"d": "2026-12-20",
+"h": "4c4844207d82"
 },
 "tv/lg-qned85-65/": {
-"d": "2026-12-14",
-"h": "ec008cdbbdd3"
+"d": "2026-12-20",
+"h": "3304f1f86820"
 },
 "tv/petit-prix/": {
-"d": "2026-12-14",
-"h": "36c2c8f980a2"
+"d": "2026-12-20",
+"h": "ef664c1fba64"
 },
 "tv/petits-formats/": {
-"d": "2026-12-14",
-"h": "513dcb36f8ba"
+"d": "2026-12-20",
+"h": "e37fcd1a2afc"
 },
 "tv/samsung-crystal-uhd-u8000f-55/": {
-"d": "2026-12-14",
-"h": "c21bbcba65b2"
+"d": "2026-12-20",
+"h": "76f0cbfd40fd"
 },
 "tv/samsung-hw-qs700f/": {
-"d": "2026-12-14",
-"h": "75c4f33caebe"
+"d": "2026-12-20",
+"h": "7a7310998845"
 },
 "tv/samsung-neo-qled-qn80f-50/": {
-"d": "2026-12-14",
-"h": "589fb77d9e35"
+"d": "2026-12-20",
+"h": "dfc1c0368df1"
 },
 "tv/samsung-neo-qled-qn80f-55/": {
-"d": "2026-12-14",
-"h": "927652129050"
+"d": "2026-12-20",
+"h": "72a2bf679952"
 },
 "tv/samsung-neo-qled-qn80f-65/": {
-"d": "2026-12-14",
-"h": "9f01516fd17e"
+"d": "2026-12-20",
+"h": "393d6cfd31d7"
 },
 "tv/samsung-neo-qled-qn90f-50/": {
-"d": "2026-12-14",
-"h": "1ce7ca6ca91e"
+"d": "2026-12-20",
+"h": "3ae7c2eca259"
 },
 "tv/samsung-oled-s90f-42/": {
-"d": "2026-12-14",
-"h": "cc80c3e77d8c"
+"d": "2026-12-20",
+"h": "6c4d787b1485"
 },
 "tv/samsung-oled-s90f-65/": {
-"d": "2026-12-14",
-"h": "1197dc543ebb"
+"d": "2026-12-20",
+"h": "159cda994226"
 },
 "tv/sonos-beam-ultra/": {
-"d": "2026-12-14",
-"h": "ec0f2fe9abea"
+"d": "2026-12-20",
+"h": "b594669e3fa8"
 },
 "tv/sony-bravia-3-43/": {
-"d": "2026-12-14",
-"h": "03c6eed1f0db"
+"d": "2026-12-20",
+"h": "9b04dd2374ca"
 },
 "tv/sony-bravia-3-55/": {
-"d": "2026-12-14",
-"h": "01ce275013dc"
+"d": "2026-12-20",
+"h": "1c4a562e373a"
 },
 "tv/sony-bravia-3-65/": {
-"d": "2026-12-14",
-"h": "5d0b9af92fae"
+"d": "2026-12-20",
+"h": "14dcc746675a"
 },
 "tv/sony-bravia-theatre-bar-7/": {
-"d": "2026-12-14",
-"h": "9888a4361dd6"
+"d": "2026-12-20",
+"h": "b7e34127217b"
 },
 "tv/tcl-p7k-65/": {
-"d": "2026-12-14",
-"h": "ccefbc0435f7"
+"d": "2026-12-20",
+"h": "cc63c3664b3a"
 },
 "tv/tcl-q65h/": {
-"d": "2026-12-14",
-"h": "83066118ac8d"
+"d": "2026-12-20",
+"h": "735695df8d62"
 }
 }

@@ -289,7 +289,8 @@
      "url": "https://www.amazon.fr/dp/B09CQ4XG5P?tag=geekconcept-21",
      "name": "ASUS Zenbook A14 UX3407QA 14\" WUXGA OLED (Snapdragon X1, 16Go LPDDR5X, 1To SSD, Adreno GPU, Windows 11) - Clavier AZERTY",
      "cfg": "16 Go · 1 To",
-     "asin": "B09CQ4XG5P"
+     "asin": "B09CQ4XG5P",
+     "dispo": false
     }
    ],
    "img": "zenbook-a14.webp",
@@ -329,9 +330,9 @@
    ],
    "id": "mba13-m5",
    "press": {
-    "avg": 8.933333333333334,
-    "n": 12,
-    "tests": 13,
+    "avg": 8.9,
+    "n": 13,
+    "tests": 14,
     "scope": "modele",
     "src": [
      "",
@@ -346,6 +347,14 @@
       "avant": null,
       "corrige": "10/10/2026",
       "verifie": "23/10/2026"
+     },
+     {
+      "src": "TechRadar",
+      "score": 9.5,
+      "url": "https://www.techradar.com/computing/macbooks/apple-macbook-air-13-inch-m5-review",
+      "date": "2026-03-09",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
      },
      {
       "src": "Engadget",
@@ -368,15 +377,6 @@
       "date": "2026-04-03",
       "avant": null,
       "corrige": "10/10/2026",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "Les Numériques",
-      "score": 9.0,
-      "url": "https://www.lesnumeriques.com/ordinateur-portable/apple-macbook-air-13-pouces-m5-p77888/test.html",
-      "date": "2026-03-07",
-      "avant": 10.0,
-      "corrige": "23/10/2026",
       "verifie": "23/10/2026"
      },
      {
@@ -439,6 +439,15 @@
       "verifie": "23/10/2026"
      },
      {
+      "src": "Les Numériques",
+      "score": 8.0,
+      "url": "https://www.lesnumeriques.com/ordinateur-portable/apple-macbook-air-13-pouces-m5-p77888/test.html",
+      "date": "2026-03-07",
+      "avant": 9.0,
+      "corrige": "20/12/2026",
+      "verifie": "23/10/2026"
+     },
+     {
       "src": "Tweakers",
       "score": null,
       "url": "https://tweakers.net/reviews/14518/apple-macbook-air-m5-op-zoek-naar-de-meerwaarde-boven-de-neo.html",
@@ -454,7 +463,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 1199.0,
+     "price": 1223.0,
      "url": "https://www.amazon.fr/dp/B0GR1YQD11?tag=geekconcept-21",
      "name": "Apple MacBook Air 13 Pouces Portable avec Puce M5 : Conçu pour l’IA, Écran Liquid Retina 13,6 Pouces, Mémoire unifiée 16",
      "cfg": "",
@@ -471,16 +480,16 @@
    "img": "mba13-m5.webp",
    "rating": 4.9,
    "nrev": 29,
-   "prix": 1199.0,
+   "prix": 1223.0,
    "synthese": {
-    "texte": "Clubic, Tom's Hardware et Notebookcheck saluent un MacBook Air 13 M5 très rapide en monocœur, totalement silencieux grâce à son refroidissement sans ventilateur et mieux équipé qu'avant : 512 Go de stockage dès la version de base, un SSD plus rapide et le Wi-Fi 7. Le clavier et le trackpad sont jugés excellents, et l'écran IPS est bien calibré, sans scintillement selon Notebookcheck.\n\nLes avis divergent sur l'endurance et la chauffe. Tom's Hardware mesure 15 h 28 d'autonomie, alors que Clubic relève 10 à 12 heures en usage réel, un peu moins que le modèle M4, et une surface qui monte vers 51 °C. Sous charge longue, les performances multicœurs baissent : Tom's Hardware voit ses scores Cinebench chuter d'environ un tiers et Notebookcheck mesure un écart d'environ 18 % avec le MacBook Pro 14 M5. Tous regrettent l'écran limité à 60 Hz, l'encoche, la mémoire et le stockage soudés, et un design inchangé depuis 2022.\n\nIl vous conviendra si vous voulez un ordinateur léger et silencieux pour la bureautique, le web et des tâches exigeantes de courte durée. Pour du montage vidéo ou des exports longs, les testeurs orientent plutôt vers le MacBook Pro.",
-    "date": "2026-10-23",
-    "n": 12,
-    "tests": 13,
+    "texte": "TechRadar, Clubic et Tom's Hardware décrivent une évolution par petites touches : même châssis en aluminium léger introduit avec le M2, même écran Liquid Retina de 13,6 pouces, mais une puce M5 plus rapide et un stockage de base doublé à 512 Go, avec un SSD nettement plus véloce selon Clubic. TechRadar le juge aussi réussi que le modèle M4, en un peu plus rapide, et salue la caméra Center Stage de 12 mégapixels, le clavier rétroéclairé et le trackpad.\n\nLes avis divergent sur l'endurance : TechRadar et Tom's Hardware la rangent parmi les points forts, alors que Clubic relève une autonomie en recul, autour de 10 à 12 heures, et une chauffe un peu plus marquée que sur le modèle M4, la puce étant refroidie sans ventilateur. Clubic note en revanche un écran IPS toujours bien calibré.\n\nTom's Hardware regrette l'encoche de l'écran, toujours présente. Il convient à qui veut un ultraportable silencieux, léger et polyvalent pour le travail, les études et la retouche occasionnelle, en particulier sous macOS ; ceux qui ont besoin de Windows ou d'une puissance soutenue sur la durée regarderont ailleurs.",
+    "date": "2026-12-20",
+    "n": 13,
+    "tests": 14,
     "sources": [
+     "TechRadar",
      "Clubic",
-     "Tom's Hardware",
-     "Notebookcheck"
+     "Tom's Hardware"
     ]
    }
   },
@@ -815,7 +824,7 @@
      "cfg": "8 Go · 256 Go",
      "ean": "0821844416990",
      "edid": "10019070",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "img": "omnibook3-17.webp",
@@ -1402,7 +1411,8 @@
      "url": "https://www.amazon.fr/dp/B0GX64X4FC?tag=geekconcept-21",
      "name": "Lenovo IdeaPad Slim 3 15Q8X10 - Ordinateur Portable 15.3'' WUXGA Copilot+ (Snapdragon X X1-26-100, RAM 16Go, SSD 256Go, ",
      "cfg": "16 Go · 256 Go",
-     "asin": "B0GX64X4FC"
+     "asin": "B0GX64X4FC",
+     "dispo": false
     },
     {
      "m": "Darty",
@@ -1415,7 +1425,7 @@
    "img": "ideapad-slim3x.webp",
    "rating": 5.0,
    "nrev": 1,
-   "prix": 749.99,
+   "prix": 979.99,
    "synthese": {
     "texte": "Avant de comparer les avis, vérifiez l'écran de la version que vous visez : il change tout. Frandroid et PCWorld ont eu la dalle IPS 1920 x 1200, jugée terne et peu lumineuse (319 cd/m² et seulement 57 % du sRGB mesurés par Frandroid). tuttoteK a reçu une déclinaison OLED 2560 x 1600 qu'il range parmi les points forts, et IT Pro trouve son écran agréable en intérieur mais limité en plein soleil.\n\nL'endurance du Snapdragon X fait presque consensus : plus de 16 heures en lecture vidéo chez PCWorld, une vingtaine d'heures en bureautique pour Frandroid, entre 15 et 18 heures en usage mixte pour tuttoteK. IT Pro fait exception avec 6 à 7 heures en usage mixte, compensées par une charge rapide. Tous notent une machine fraîche et quasi silencieuse, à l'aise en navigation et en bureautique, mais une puce graphique Adreno trop faible pour les jeux 3D récents. Le clavier avec pavé numérique partage les testeurs : touches molles pour Frandroid et PCWorld, frappe ferme et course correcte selon IT Pro et tuttoteK.\n\nPlusieurs économies reviennent : chargeur à fiche ronde plutôt qu'en USB-C, ports limités à 5 Gbit/s et HDMI 1.4, haut-parleurs sans graves, webcam 720p sur les versions de Frandroid et PCWorld. Certains logiciels anciens ou pilotes de périphériques x86 peuvent aussi coincer sous ARM. Ce 15 pouces convient à qui privilégie l'autonomie pour du web et des documents, de préférence en version OLED ; pour le jeu ou la création graphique, regardez ailleurs.",
     "date": "2026-11-10",
@@ -1451,9 +1461,9 @@
    ],
    "id": "galaxy-book4-edge",
    "press": {
-    "avg": 8.052380952380954,
+    "avg": 8.052380952380952,
     "n": 21,
-    "tests": 26,
+    "tests": 25,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
@@ -1626,12 +1636,6 @@
       "verifie": "23/10/2026"
      },
      {
-      "src": "ChinaHandys",
-      "score": null,
-      "url": "https://www.smartzone.de/samsung-galaxy-book-4-edge-14-test/",
-      "date": "2024-11-15"
-     },
-     {
       "src": "ComputerBase",
       "score": null,
       "url": "https://www.computerbase.de/2024-09/samsung-galaxy-book4-edge-x1e-84-10-test/",
@@ -1787,7 +1791,7 @@
    "offers": [
     {
      "m": "Acer Store",
-     "price": 899.99,
+     "price": 699.99,
      "url": "https://store.acer.com/fr-fr/acer-swift-air-14-ordinateur-portable-ultrafin-sfa14-i31-rose",
      "name": "Acer Swift Air 14 SFA14-I31 Rose (NX.W4BEF.001)",
      "cfg": ""
@@ -1796,7 +1800,7 @@
    "img": "swift-air-14.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 899.99,
+   "prix": 699.99,
    "synthese": {
     "texte": "Clubic, Tom's Hardware et le Journal du Geek ont testé la même configuration d'entrée de gamme, Core 5 320 avec 8 Go de mémoire et 512 Go de SSD, et la comparent tous au MacBook Neo. Ils relèvent le poids de 1,19 kg, le châssis métallique, l'écran IPS 14 pouces à 120 Hz aux couleurs justes (écart moyen de 1,17 chez Clubic) et une connectique plus complète que celle du Mac, avec deux Thunderbolt 4, un USB-A et une prise jack. Le clavier rétroéclairé plaît à Clubic et au Journal du Geek.\n\nL'autonomie varie selon le protocole : près de 17 heures en usage léger chez Tom's Hardware, 10 à 13 heures en usage mixte pour le Journal du Geek, 8 à 10 heures estimées par Clubic. L'écran, autour de 350 cd/m², est assez lumineux pour Clubic mais trop sombre pour Tom's Hardware. Le reste des critiques est partagé : châssis qui fléchit, puissance limitée, 8 Go de mémoire vite saturés par Windows 11 selon Clubic, jeux à peine jouables même en réglages minimaux d'après le Journal du Geek. Tom's Hardware ajoute des logiciels préinstallés en nombre et une webcam médiocre.\n\nC'est un portable léger pour les études et la bureautique, qui gagne sur la connectique mais reste derrière le MacBook Neo en puissance aux yeux de Clubic et du Journal du Geek.",
     "date": "2026-11-09",
@@ -1831,9 +1835,9 @@
    ],
    "id": "mbp14-m5",
    "press": {
-    "avg": 9.309999999999999,
-    "n": 10,
-    "tests": 17,
+    "avg": 9.25,
+    "n": 14,
+    "tests": 21,
     "scope": "modele",
     "src": [
      "",
@@ -1853,6 +1857,14 @@
       "url": "https://www.frandroid.com/marques/apple/3081219_test-de-lapple-macbook-pro-14-m5-pro-2026-la-reference-du-marche-tout-simplement",
       "date": "2026-05-07",
       "verifie": "23/10/2026"
+     },
+     {
+      "src": "IT Pro",
+      "score": 10.0,
+      "url": "https://www.itpro.com/hardware/laptops/m5-macbook-pro-is-a-minor-spec-bump-with-increased-gpu-performance-but-once-again-the-immense-battery-life-is-the-standout-feature",
+      "date": "2025-11-10",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
      },
      {
       "src": "Labo Fnac",
@@ -1887,6 +1899,14 @@
       "verifie": "23/10/2026"
      },
      {
+      "src": "Macworld",
+      "score": 9.0,
+      "url": "https://www.macworld.com/article/2946344/m5-macbook-pro-review.html",
+      "date": "2025-10-21",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
       "src": "Numerama",
       "score": 9.0,
       "url": "https://www.numerama.com/tech/2098529-test-du-macbook-pro-2025-on-a-mis-le-nouveau-processeur-apple-m5-a-lepreuve-tous-les-benchmarks.html",
@@ -1899,6 +1919,22 @@
       "url": "https://www.theverge.com/tech/803349/apple-macbook-pro-14-m5-2025-review",
       "date": "2025-10-21",
       "verifie": "23/10/2026"
+     },
+     {
+      "src": "Tom's Guide",
+      "score": 9.0,
+      "url": "https://www.tomsguide.com/computing/macbooks/macbook-pro-m5-review",
+      "date": "2025-10-21",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
+      "src": "RTINGS",
+      "score": 8.4,
+      "url": "https://www.rtings.com/laptop/reviews/apple/macbook-pro-14-m5-2025",
+      "date": "2025-11-27",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
      },
      {
       "src": "Tom's Hardware",
@@ -1979,14 +2015,14 @@
    "nrev": 0,
    "prix": 2199.0,
    "synthese": {
-    "texte": "Les trois tests lus décrivent une évolution ciblée du MacBook Pro 14 : le châssis, l'écran mini-LED et les haut-parleurs ne changent pas, mais la puce M5 apporte un gain net. Tom's Hardware mesure environ 10 % de mieux en monocœur et 18 % en multicœur face au M4, Notebookcheck parle de 10 à 19 %. Le SSD est nettement plus rapide (environ 6 500 Mo/s selon le Labo Fnac) et le GPU progresse fortement : le Labo Fnac passe de 35 à 60 images par seconde sur Shadow of the Tomb Raider. L'autonomie est très bonne, avec 18 h 14 chez Tom's Hardware et 17 h 45 chez le Labo Fnac.\n\nLes limites relevées sont les mêmes partout : pas de Wi-Fi 7, du Thunderbolt 4 seulement, des options de mémoire et de stockage chères, une webcam sans Face ID. Notebookcheck signale un ventilateur bruyant sous charge prolongée, alors que la machine reste silencieuse au quotidien, et rappelle que le chargeur n'est plus fourni en Europe.\n\nTous jugent la mise à jour intéressante si vous venez d'un Mac M1 ou M2, ou si vous travaillez la photo, la vidéo ou les gros fichiers. Si vous avez déjà un modèle M4, les testeurs ne voient pas de raison de changer.",
-    "date": "2026-10-23",
-    "n": 10,
-    "tests": 17,
+    "texte": "Les trois tests lus s'accordent sur une mise à jour ciblée : châssis en aluminium, écran Liquid Retina XDR de 14,2 pouces à 120 Hz et connectique sont repris du modèle M4, et IT Pro note qu'il est presque impossible de distinguer les deux à l'œil. Le changement tient à la puce M5, environ 12 à 15 % plus rapide que le M4 selon Tom's Guide, avec un gain bien plus net côté graphique et un SSD plus rapide, que Macworld décrit comme de vrais bonds.\n\nL'autonomie est le point fort récurrent : Tom's Guide dépasse 18 heures sur une charge, et IT Pro en fait l'atout principal de la machine. La connectique reste complète, avec trois ports Thunderbolt 4, un HDMI 2.1, un lecteur de cartes SD et MagSafe 3, et l'écran peut recevoir en option un verre nano-texturé qui limite les reflets.\n\nLes limites relevées : une évolution jugée modeste pour qui possède déjà un modèle M4, l'absence d'écran OLED que regrette Tom's Guide, et un chargeur qui n'est plus fourni dans l'Union européenne d'après IT Pro. Il convient aux créateurs et aux utilisateurs exigeants qui veulent de la puissance graphique et une grande endurance dans un 14 pouces, moins à ceux qui viennent d'un modèle récent.",
+    "date": "2026-12-20",
+    "n": 14,
+    "tests": 21,
     "sources": [
-     "Notebookcheck",
-     "Tom's Hardware",
-     "Labo Fnac"
+     "Tom's Guide",
+     "Macworld",
+     "IT Pro"
     ]
    }
   },
@@ -2012,7 +2048,7 @@
    ],
    "id": "xps14",
    "press": {
-    "avg": 8.435294117647059,
+    "avg": 8.494117647058824,
     "n": 17,
     "tests": 20,
     "scope": "modele",
@@ -2037,6 +2073,15 @@
       "date": "2026-07-20",
       "avant": null,
       "corrige": "23/10/2026",
+      "verifie": "23/10/2026"
+     },
+     {
+      "src": "Les Numériques",
+      "score": 9.0,
+      "url": "https://www.lesnumeriques.com/ordinateur-portable/dell-xps-14-2025-p77675/test.html",
+      "date": "2026-04-20",
+      "avant": 8.0,
+      "corrige": "20/12/2026",
       "verifie": "23/10/2026"
      },
      {
@@ -2106,15 +2151,6 @@
       "verifie": "23/10/2026"
      },
      {
-      "src": "Les Numériques",
-      "score": 8.0,
-      "url": "https://www.lesnumeriques.com/ordinateur-portable/dell-xps-14-2025-p77675/test.html",
-      "date": "2026-04-20",
-      "avant": 10.0,
-      "corrige": "23/10/2026",
-      "verifie": "23/10/2026"
-     },
-     {
       "src": "Stuff",
       "score": 8.0,
       "url": "https://www.stuff.tv/review/dell-xps-14-review-my-favourite-windows-ultraportable-laptop-is-finally-back/",
@@ -2176,7 +2212,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 2699.0,
+     "price": 3149.0,
      "url": "https://www.amazon.fr/dp/B0H6Z7WYQW?tag=geekconcept-21",
      "name": "Dell XPS 14 - Intel Core Ultra X7 358H, 32GB RAM, 512GB SSD",
      "cfg": "32 Go · 512 Go",
@@ -2186,7 +2222,7 @@
    "img": "xps14.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 2699.0,
+   "prix": 3149.0,
    "synthese": {
     "texte": "Le retour du XPS 14 en 2026, avec une puce Intel Panther Lake, est bien accueilli par Clubic, Notebookcheck et Tom's Hardware, qui ont testé la version Core Ultra X7 358H, Arc B390 et OLED 2,8K à 120 Hz. Le nouveau châssis, plus léger (environ 1,4 kg), et la partie graphique intégrée, proche d'une RTX 4050 selon Notebookcheck, sont les progrès les plus cités. Clubic mesure environ 17 heures en lecture vidéo et 12 heures en usage polyvalent, avec une machine qui chauffe peu et reste discrète.\n\nLes réserves portent d'abord sur le clavier : touches plates sans espacement pour Tom's Hardware, retour jugé trop plat par Notebookcheck, à essayer avant d'acheter selon Clubic. Le processeur est bridé en multicœur sur la durée, jusqu'à 25 % chez Notebookcheck. Tom's Hardware rappelle que l'OLED consomme davantage : 12 h 23 en navigation contre 20 h 41 pour la version LCD. Plus aucun lecteur de carte, uniquement de l'USB-C, pas d'obturateur de webcam et un écran légèrement plus petit qu'avant complètent la liste.\n\nLes trois médias le recommandent comme ultraportable Windows haut de gamme. Si l'autonomie compte plus que le contraste, Tom's Hardware oriente vers la dalle LCD ; si vous tapez beaucoup, testez d'abord le clavier.",
     "date": "2026-11-09",
@@ -2367,7 +2403,7 @@
    ],
    "id": "proart-px13",
    "press": {
-    "avg": 8.511111111111113,
+    "avg": 8.733333333333333,
     "n": 9,
     "tests": 13,
     "scope": "modele",
@@ -2392,6 +2428,15 @@
       "date": "2026-02-25",
       "avant": 8.0,
       "corrige": "23/10/2026",
+      "verifie": "23/10/2026"
+     },
+     {
+      "src": "Les Numériques",
+      "score": 9.0,
+      "url": "https://www.lesnumeriques.com/ordinateur-portable/asus-proart-gopro-edition-p77841/test.html",
+      "date": "2026-02-25",
+      "avant": 7.0,
+      "corrige": "20/12/2026",
       "verifie": "23/10/2026"
      },
      {
@@ -2443,15 +2488,6 @@
       "verifie": "23/10/2026"
      },
      {
-      "src": "Les Numériques",
-      "score": 7.0,
-      "url": "https://www.lesnumeriques.com/ordinateur-portable/asus-proart-gopro-edition-p77841/test.html",
-      "date": "2026-02-25",
-      "avant": 8.0,
-      "corrige": "23/10/2026",
-      "verifie": "23/10/2026"
-     },
-     {
       "src": "Fortress of Solitude",
       "score": null,
       "url": "https://www.fortressofsolitude.co.za/asus-proart-gopro-edition-px13-laptop-review/",
@@ -2496,7 +2532,8 @@
      "url": "https://www.amazon.fr/dp/B0GX2CF5WJ?tag=geekconcept-21",
      "name": "ASUS ProArt PX13 13.3 Pouces 3K OLED 60Hz Pc Portable (processeur AMD Ryzen AI Max+ 395 Jusqu’à 5.1 GHz, 64Go LPDDR5X, 1",
      "cfg": "64 Go",
-     "asin": "B0GX2CF5WJ"
+     "asin": "B0GX2CF5WJ",
+     "dispo": false
     }
    ],
    "img": "proart-px13.webp",
@@ -2775,7 +2812,7 @@
    ],
    "id": "zenbook-duo",
    "press": {
-    "avg": 8.693939393939393,
+    "avg": 8.663636363636362,
     "n": 33,
     "tests": 42,
     "scope": "modele",
@@ -2806,15 +2843,6 @@
       "url": "https://lecafedugeek.fr/test-asus-zenbook-duo-2026-ux8407aa-le-pc-portable-ultime-pour-travailler-partout/",
       "date": "2026-03-03",
       "avant": 9.0,
-      "corrige": "10/10/2026",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "Les Numériques",
-      "score": 10.0,
-      "url": "https://www.lesnumeriques.com/ordinateur-portable/asus-zenbook-duo-2026-ux8407aa-p77743/test.html",
-      "date": "2026-02-09",
-      "avant": null,
       "corrige": "10/10/2026",
       "verifie": "23/10/2026"
      },
@@ -2864,6 +2892,15 @@
       "score": 9.0,
       "url": "https://www.frandroid.com/marques/2953795_test-de-lasus-zenbook-duo-2026-le-core-ultra-x9-388h-au-firmament",
       "date": "2026-01-26",
+      "verifie": "23/10/2026"
+     },
+     {
+      "src": "Les Numériques",
+      "score": 9.0,
+      "url": "https://www.lesnumeriques.com/ordinateur-portable/asus-zenbook-duo-2026-ux8407aa-p77743/test.html",
+      "date": "2026-02-09",
+      "avant": 10.0,
+      "corrige": "20/12/2026",
       "verifie": "23/10/2026"
      },
      {
@@ -3109,7 +3146,7 @@
     },
     {
      "m": "Amazon",
-     "price": 1999.0,
+     "price": 1819.99,
      "url": "https://www.amazon.fr/dp/B09B328ZW5?tag=geekconcept-21",
      "name": "ASUS Zenbook Duo UX8406CA 14 Pouces FHD OLED (Intel Core Ultra 9 285H, 16Go LPDDR5X, 1To SSD, Intel Arc Graphics, Window",
      "cfg": "16 Go · 1 To",
@@ -3119,7 +3156,7 @@
    "img": "zenbook-duo.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 1999.0,
+   "prix": 1819.99,
    "synthese": {
     "texte": "Deux dalles OLED de 14 pouces identiques, un clavier Bluetooth magnétique qui se retire et une béquille au dos : c'est ce dispositif que Notebookcheck, PCWorld et Frandroid saluent d'abord, car il permet de déplacer les fenêtres d'un écran à l'autre sans souci d'échelle et d'empiler les deux affichages comme un petit poste fixe. Le passage à Arrow Lake apporte environ 20 % de puissance processeur et graphique selon Notebookcheck, et PCWorld note que la machine ne fait jamais attendre, même avec des applications ouvertes sur les deux dalles.\n\nL'autonomie partage davantage. PCWorld la juge moyenne et constate une chute d'un peu plus d'un tiers quand les deux écrans sont allumés ; Frandroid relève 9 à 10 heures sur un écran, 6 à 7 heures avec les deux ; Notebookcheck parle au contraire d'un progrès, avec des dalles 1200p moins gourmandes que la version 2,8K. Frandroid trouve aussi le mode livre peu stable et a croisé quelques bugs logiciels, quand PCWorld reproche à l'outil ScreenXpert d'être mal expliqué.\n\nLes réserves communes portent sur le poids et l'épaisseur, plus élevés qu'un 14 pouces classique, la mémoire soudée, un SSD difficile d'accès et l'absence de lecteur de cartes. Ce portable s'adresse à ceux qui travaillent réellement sur deux écrans en déplacement ; pour un usage sur une seule dalle, un ultraportable plus léger rend les mêmes services.",
     "date": "2026-11-09",
@@ -3154,7 +3191,7 @@
    ],
    "id": "aero-x16",
    "press": {
-    "avg": 7.06,
+    "avg": 7.26,
     "n": 5,
     "tests": 8,
     "scope": "modele",
@@ -3190,10 +3227,12 @@
      },
      {
       "src": "Les Numériques",
-      "score": 6.0,
+      "score": 7.0,
       "url": "https://www.lesnumeriques.com/ordinateur-portable/gigabyte-aero-x16-rtx-5070-p76848/test.html",
       "date": "2025-07-21",
-      "verifie": "23/10/2026"
+      "verifie": "23/10/2026",
+      "avant": 6.0,
+      "corrige": "20/12/2026"
      },
      {
       "src": "Tom's Hardware",
@@ -3282,9 +3321,9 @@
    ],
    "id": "mba15-m5",
    "press": {
-    "avg": 9.040000000000001,
-    "n": 5,
-    "tests": 7,
+    "avg": 9.3,
+    "n": 4,
+    "tests": 4,
     "scope": "gamme",
     "src": [
      "",
@@ -3292,26 +3331,18 @@
     ],
     "notes": [
      {
-      "src": "IT Pro",
+      "src": "Macwelt",
       "score": 10.0,
-      "url": "https://www.itpro.com/hardware/laptops/the-apple-macbook-air-15in-m4-is-surprisingly-affordable-and-also-blue-but-it-doesnt-last-as-long-as-the-pro",
-      "date": "2025-08-08",
-      "verifie": "23/10/2026"
+      "url": "https://www.macwelt.de/article/3081566/test-macbook-air-15-zoll.html",
+      "date": "2026-03-09",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
      },
      {
       "src": "Notebookcheck",
       "score": 9.2,
       "url": "https://www.notebookcheck.com/Apple-MacBook-Air-15-M5-Test-Extrem-leistungsstark-luefterlos-und-ohne-Konkurrenz.1245705.0.html",
       "date": "2026-03-09",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "TechRadar",
-      "score": 9.0,
-      "url": "https://www.techradar.com/computing/macbooks/apple-macbook-air-15-inch-m4-review",
-      "date": "2025-03-12",
-      "avant": 8.0,
-      "corrige": "10/10/2026",
       "verifie": "23/10/2026"
      },
      {
@@ -3322,23 +3353,14 @@
       "verifie": "23/10/2026"
      },
      {
-      "src": "RTINGS",
-      "score": 8.0,
-      "url": "https://www.rtings.com/laptop/reviews/apple/macbook-air-15-m4-2025",
-      "date": "2025-04-04"
-     },
-     {
-      "src": "TechRadar",
-      "score": null,
-      "url": "https://www.techradar.com/tablets/ipad-air/apple-macbook-air-15-inch-m4-review-roundup-should-you-buy-apples-new-lightweight-laptop",
-      "date": "2025-03-27"
-     },
-     {
       "src": "Tom's Guide",
-      "score": null,
+      "score": 9.0,
       "url": "https://www.tomsguide.com/computing/macbooks/macbook-air-m5-review",
       "date": "2026-03-09",
-      "ajout": "23/10/2026"
+      "ajout": "23/10/2026",
+      "avant": null,
+      "corrige": "20/12/2026",
+      "verifie": "20/12/2026"
      }
     ],
     "src_initiale": [
@@ -3350,7 +3372,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 1499.0,
+     "price": 1473.0,
      "url": "https://www.amazon.fr/dp/B0GR1P9K35?tag=geekconcept-21",
      "name": "Apple MacBook Air 15 Pouces Portable avec Puce M5 : Conçu pour l’IA, Écran Liquid Retina 15,3 Pouces, Mémoire unifiée 16",
      "cfg": "",
@@ -3367,16 +3389,16 @@
    "img": "mba15-m5.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 1499.0,
+   "prix": 1473.0,
    "synthese": {
-    "texte": "Même dalle, mesures différentes : Notebookcheck relève plus de 500 cd/m² sur l'écran IPS mat, sans scintillement, mais un étalonnage d'usine tirant légèrement vers le bleu, alors que Tom's Guide mesure environ 454 nits et des couleurs très fidèles. Les deux regrettent que l'affichage reste bloqué à 60 Hz.\n\nLa puce M5 fait l'unanimité pour le travail courant, dans un châssis sans ventilateur donc totalement silencieux. Le jeu sépare les avis : Notebookcheck n'a constaté aucune baisse de fréquence et juge Cyberpunk 2077 jouable en détails réduits, quand Tom's Guide n'y obtient que 27 images par seconde en réglages moyens. Sur la génération M4, RTINGS signalait déjà un bridage thermique sous charge prolongée. L'autonomie mesurée dépasse 15 h 30 de navigation chez Tom's Guide et atteint 17,2 h au test Wi-Fi de Notebookcheck ; les haut-parleurs sont salués par Notebookcheck comme par RTINGS.\n\nRestent la mémoire et le SSD soudés, deux seuls ports USB-C (plus MagSafe et une prise casque) et, selon Tom's Guide, des progrès modestes face au modèle M4. Si vous cherchez un grand écran silencieux pour la bureautique, les études ou de la retouche photo, ce MacBook Air répond présent ; pour du rendu soutenu ou du jeu exigeant, un portable ventilé sera plus adapté, et un propriétaire de M4 peut s'abstenir.",
-    "date": "2026-11-10",
-    "n": 5,
-    "tests": 7,
+    "texte": "Les trois tests lus décrivent une évolution mesurée du MacBook Air 15 pouces : même châssis fin, même écran Liquid Retina de 15,3 pouces, mais une puce M5, un stockage de base porté à 512 Go avec un SSD plus rapide, et le Wi-Fi 7. Macwelt juge la puissance largement suffisante pour l'usage courant ; The Verge le mesure un cran sous le MacBook Pro 14 M5, ce que Macwelt explique par l'absence de ventilateur et des cœurs un peu moins cadencés.\n\nL'autonomie fait l'unanimité : Tom's Guide mesure environ 15 heures et demie de navigation web, sans atteindre les 18 heures annoncées, et The Verge tient 13 à 14 heures en usage réel. Les six haut-parleurs sont salués par The Verge et Macwelt, tout comme la caméra Center Stage de 12 mégapixels.\n\nLes réserves portent sur l'écran limité à 60 Hz, sans ProMotion, que Macwelt trouve aussi moins lumineux et moins contrasté que celui d'un MacBook Pro, et sur une évolution modeste face au modèle M4 selon Tom's Guide. Il convient à qui veut un grand écran dans un portable léger et silencieux pour la bureautique, la navigation et la retouche légère, moins à qui a besoin d'une puissance soutenue pour la vidéo ou le jeu.",
+    "date": "2026-12-20",
+    "n": 4,
+    "tests": 4,
     "sources": [
-     "Notebookcheck",
      "Tom's Guide",
-     "RTINGS"
+     "The Verge",
+     "Macwelt"
     ]
    }
   },
@@ -3697,9 +3719,9 @@
    ],
    "id": "omen-max-16",
    "press": {
-    "avg": 7.846153846153846,
-    "n": 13,
-    "tests": 14,
+    "avg": 7.833333333333333,
+    "n": 12,
+    "tests": 13,
     "scope": "modele",
     "src": [
      "",
@@ -3759,13 +3781,6 @@
       "score": 8.0,
       "url": "https://www.t3.com/tech/laptops/hp-omen-max-16-review-2025",
       "date": "2025-10-06",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "TechRadar",
-      "score": 8.0,
-      "url": "https://www.techradar.com/computing/gaming-laptops/hp-omen-max-16",
-      "date": "2026-01-14",
       "verifie": "23/10/2026"
      },
      {
@@ -4167,13 +4182,14 @@
      "url": "https://www.amazon.fr/dp/B0GX6RN4V2?tag=geekconcept-21",
      "name": "Lenovo LOQ 15IRX10 | Gaming Laptop | i7 | RTX 5060",
      "cfg": "RTX 5060",
-     "asin": "B0GX6RN4V2"
+     "asin": "B0GX6RN4V2",
+     "dispo": false
     }
    ],
    "img": "loq15.webp",
    "rating": 4.5,
    "nrev": 2,
-   "prix": 1329.0,
+   "prix": 1349.99,
    "synthese": {
     "texte": "Le LOQ 15 se décline en Ryzen 7 250 (testé par Notebookcheck, Tom's Hardware et PC Gamer) et en Core i7-14700HX (testé par Presse-citron), toujours avec une RTX 5060. En 1080p, les quatre médias obtiennent des jeux fluides : Tom's Hardware dépasse 100 images par seconde dans Shadow of the Tomb Raider, PC Gamer passe la plupart des titres au-delà de 60, Presse-citron profite largement du DLSS 4. La chauffe reste contenue (moins de 70 °C la plupart du temps chez PC Gamer), et Notebookcheck apprécie les deux emplacements de mémoire et de SSD ainsi que l'écran qui s'ouvre à 180°.\n\nLes défauts relevés sont nombreux. Les versions AMD testées n'ont qu'une barrette de 16 Go, donc un seul canal mémoire, et un SSD de 512 Go jugé trop juste par PC Gamer et Tom's Hardware. L'autonomie est courte : 89 minutes chez PC Gamer, un peu moins de 7 heures en usage léger chez Tom's Hardware. Notebookcheck mesure 51 dB(A) en mode performance, Presse-citron 55 dB. Presse-citron trouve aussi l'écran IPS terne et réfléchissant, le clavier mou et le pavé tactile décentré.\n\nPour Notebookcheck comme pour Tom's Hardware, la RTX 5060 n'apporte parfois qu'un faible gain sur l'ancienne RTX 4060. C'est un PC de jeu 1080p pour budget serré ; prévoyez d'ajouter une barrette de mémoire.",
     "date": "2026-11-09",
@@ -4273,7 +4289,7 @@
     },
     {
      "m": "Amazon",
-     "price": 1499.0,
+     "price": 1819.09,
      "url": "https://www.amazon.fr/dp/B0F2GP7S8Y?tag=geekconcept-21",
      "name": "MSI Katana 15 HX B14WGK-018FR : Intel Core i7-14650HX - 16GB DDR5 (2x8gb) - SSD 1TB NVMe PCIe - Nvidia RTX 5070 8GB GDDR",
      "cfg": "16 Go · 1 To · RTX 5070",
@@ -4371,7 +4387,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 1199.0,
+     "price": 1499.99,
      "url": "https://www.amazon.fr/dp/B0972BWN25?tag=geekconcept-21",
      "name": "MSI Cyborg 15 B2RWFKG-015FR : Intel Core 7 240H - 16GB DDR5 - SSD 512GB - Nvidia RTX5060 8GB - 15.6' Full HD 144Hz - Win",
      "cfg": "16 Go · 512 Go · RTX 5060",
@@ -4388,7 +4404,7 @@
    "img": "cyborg15.webp",
    "rating": 4.8,
    "nrev": 4,
-   "prix": 1199.0,
+   "prix": 1199.99,
    "synthese": {
     "texte": "Aucun des tests lus ne porte sur la version RTX 5060 de cette fiche : Notebookcheck et Chip.de ont eu la déclinaison RTX 5050 limitée à 45 W, SlashGear une version RTX 5070, toutes avec le Core 7 240H. Ce qu'ils disent du châssis et de l'écran vaut pour l'ensemble du modèle ; leurs mesures en jeu ne se transposent pas telles quelles.\n\nLe look divise moins que l'écran. La façade en partie transparente est remarquée, la charnière s'ouvre à 180 degrés, l'ensemble pèse environ 2,2 kg et Chip.de range le clavier RGB à quatre zones parmi ses points forts, même si Notebookcheck trouve la disposition des touches propre à MSI déroutante au début. Le bruit reste contenu : 45 dB(A) dans Cyberpunk 2077 chez Notebookcheck, niveau jugé acceptable par Chip.de, et SlashGear décrit une machine fraîche et silencieuse. Sur la dalle 144 Hz, en revanche, les avis s'opposent : SlashGear vante ses couleurs, alors que Notebookcheck mesure 65 % du sRGB et Chip.de 70 %, avec une luminosité autour de 265 à 270 cd/m², d'où une image pâle et peu adaptée aux pièces claires.\n\nAvec la RTX 5050 bridée, les jeux récents tournent en 1080p en détails moyens à élevés, DLSS aidant ; Chip.de relève 54 images par seconde dans Cyberpunk 2077 sans ray tracing. L'autonomie reste courte, de 3 h 15 en bureautique à 6 h 22 en vidéo selon Chip.de. Un portable pour jouer en Full HD, si vous acceptez un écran moyen.",
     "date": "2026-11-10",
@@ -4467,12 +4483,11 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 2085.3,
+     "price": 3638.73,
      "url": "https://www.amazon.fr/dp/B0F9X8733S?tag=geekconcept-21",
      "name": "MSI Crosshair 16 HX AI D2XWGKG-012FR : Intel Core Ultra 9 275HX - 16 GB DDR5 - SSD 1TB - Nvidia RTX 5070 8GB - 16' QHD+ ",
      "cfg": "16 Go · 1 To · RTX 5070",
-     "asin": "B0F9X8733S",
-     "dispo": false
+     "asin": "B0F9X8733S"
     },
     {
      "m": "Darty",
@@ -4782,9 +4797,9 @@
    ],
    "id": "nitro-v16",
    "press": {
-    "avg": 8.566666666666666,
-    "n": 3,
-    "tests": 4,
+    "avg": 7.825,
+    "n": 8,
+    "tests": 9,
     "scope": "gamme",
     "src": [
      "",
@@ -4810,11 +4825,51 @@
       "verifie": "23/10/2026"
      },
      {
+      "src": "PC Gamer",
+      "score": 8.1,
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/acer-nitro-v-16-ai-review",
+      "date": "2026-03-04",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
       "src": "Trusted Reviews",
       "score": 8.0,
       "url": "https://www.trustedreviews.com/reviews/acer-nitro-16s-ai",
       "date": "2026-01-07",
       "verifie": "23/10/2026"
+     },
+     {
+      "src": "Notebookcheck",
+      "score": 7.8,
+      "url": "https://www.notebookcheck.com/Preiswerter-Gaming-Laptop-mit-super-Laufzeit-Acer-Nitro-V-16-AI-im-Test.1146412.0.html",
+      "date": "2025-11-04",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
+      "src": "GamesRadar",
+      "score": 7.0,
+      "url": "https://www.gamesradar.com/hardware/laptops/acer-nitro-v-16-ai-review",
+      "date": "2026-02-13",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
+      "src": "PCWorld",
+      "score": 7.0,
+      "url": "https://www.pcworld.com/article/2969619/acer-nitro-v-16-ai-review.html",
+      "date": "2025-11-21",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
+      "src": "Tom's Guide",
+      "score": 7.0,
+      "url": "https://www.tomsguide.com/computing/gaming-laptops/acer-nitro-16-ai-review",
+      "date": "2026-03-19",
+      "ajout": "20/12/2026",
+      "verifie": "20/12/2026"
      },
      {
       "src": "Expert Reviews",
@@ -4836,7 +4891,8 @@
      "url": "https://www.amazon.fr/dp/B0GDGJ9LZ6?tag=geekconcept-21",
      "name": "Acer Nitro V 16 | PC Portable Gaming 16\" WUXGA 165Hz | AMD Ryzen 7 260 | NVIDIA GeForce RTX 5060 | 16 Go RAM | 1 to SSD ",
      "cfg": "16 Go · 1 To · RTX 5060",
-     "asin": "B0GDGJ9LZ6"
+     "asin": "B0GDGJ9LZ6",
+     "dispo": false
     },
     {
      "m": "Darty",
@@ -4849,7 +4905,18 @@
    "img": "nitro-v16.webp",
    "rating": 4.3,
    "nrev": 42,
-   "prix": 1199.0
+   "prix": 1599.99,
+   "synthese": {
+    "texte": "Les tests lus ne portent pas sur la même configuration que notre fiche, équipée d'une RTX 5060 : RTX 5050 chez PCWorld, RTX 5070 avec Ryzen AI 7 260 chez PC Gamer, qui rappelle qu'Acer décline ce modèle en de nombreuses versions. Tous décrivent un portable de jeu d'entrée de gamme centré sur l'essentiel : des performances suffisantes en jeu, un écran 16:10 à haute fréquence (1920 x 1200 à 180 Hz, ou 2560 x 1600 à 100 Hz selon les versions) et une connectique complète avec HDMI 2.1, USB-C, Ethernet et lecteur microSD.\n\nLe point qui revient partout est l'autonomie : PC Gamer la juge nettement supérieure à celle des concurrents, PCWorld la trouve étonnamment bonne pour un PC de jeu, et Tom's Guide la classe parmi ses atouts, avec un stockage, une mémoire et une carte Wi-Fi remplaçables.\n\nLes réserves : un châssis en plastique sobre, un écran qui fléchit à l'ouverture et un clavier simplement fonctionnel selon PCWorld ; Tom's Guide pointe une couverture des couleurs moyenne, l'absence de fréquence variable, un stockage de 512 Go limité sur sa version et de nombreux logiciels préinstallés. Il convient à qui cherche un PC de jeu abordable et endurant, moins à qui veut un écran fidèle pour la retouche.",
+    "date": "2026-12-20",
+    "n": 8,
+    "tests": 9,
+    "sources": [
+     "PC Gamer",
+     "Tom's Guide",
+     "PCWorld"
+    ]
+   }
   },
   "yoga-slim7": {
    "cat": "polyvalent",
@@ -4872,9 +4939,9 @@
    ],
    "id": "yoga-slim7",
    "press": {
-    "avg": 8.457894736842107,
-    "n": 19,
-    "tests": 20,
+    "avg": 8.36470588235294,
+    "n": 17,
+    "tests": 18,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
@@ -4887,12 +4954,6 @@
       "url": "https://www.itpro.com/hardware/laptops/yoga-slim-7i-gen-9-aura-edition-review-a-compact-15-3in-notebook-with-stellar-battery-life-and-a-great-keyboard",
       "date": "2025-02-03",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "TechPowerUp",
-      "score": 10.0,
-      "url": "https://www.techpowerup.com/review/lenovo-yoga-slim-7i-gen-11-aura-14iph11/",
-      "date": "2026-06-30"
      },
      {
       "src": "Chip.de",
@@ -4925,12 +4986,6 @@
       "url": "https://www.notebookcheck.com/Windows-ARM-mit-Snapdragon-X2E-im-Einsatz-im-Lenovo-Yoga-Slim-7-14Q8Y11.1342844.0.html",
       "date": "2026-07-16",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "Fortress of Solitude",
-      "score": 8.5,
-      "url": "https://www.fortressofsolitude.co.za/lenovo-yoga-slim-7-15-review-the-ultra-light-laptop-redefining-productivity/",
-      "date": "2025-08-18"
      },
      {
       "src": "Notebookcheck",
@@ -5085,9 +5140,9 @@
    ],
    "id": "yoga-slim7x",
    "press": {
-    "avg": 8.45625,
-    "n": 16,
-    "tests": 19,
+    "avg": 8.42,
+    "n": 15,
+    "tests": 18,
     "scope": "modele",
     "src": [
      "Synthèse CommentChoisir",
@@ -5126,12 +5181,6 @@
       "score": 9.0,
       "url": "https://techaeris.com/2024/08/28/lenovo-yoga-slim-7x-review/",
       "date": "2024-08-28"
-     },
-     {
-      "src": "TechAeris",
-      "score": 9.0,
-      "url": "https://techaeris.com/2026/07/13/lenovo-yoga-slim-7x-review-2/",
-      "date": "2026-07-13"
      },
      {
       "src": "Trusted Reviews",
@@ -5758,9 +5807,9 @@
    ],
    "id": "zenbook-s16",
    "press": {
-    "avg": 8.346428571428572,
-    "n": 28,
-    "tests": 33,
+    "avg": 8.35925925925926,
+    "n": 27,
+    "tests": 32,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
@@ -5886,12 +5935,6 @@
       "url": "https://charlestech.fr/test-asus-zenbook-s16-um5606w/",
       "date": "2024-09-18",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "Chip.de",
-      "score": 8.0,
-      "url": "https://www.chip.de/test/eines-der-besten-notebooks-asus-zenbook-s-16-oled-im-test_331227",
-      "date": "2024-11-15"
      },
      {
       "src": "Digital Citizen",
@@ -6027,7 +6070,8 @@
      "url": "https://www.amazon.fr/dp/B0GX27SV6Z?tag=geekconcept-21",
      "name": "ASUS Zenbook S 16 16.0\" 3K OLED 120Hz PC Portable (processeur AMD Ryzen AI 7 445 4.6GHz, 16Go LPDDR5X, 1To SSD, AMD Rade",
      "cfg": "16 Go · 1 To",
-     "asin": "B0GX27SV6Z"
+     "asin": "B0GX27SV6Z",
+     "dispo": false
     },
     {
      "m": "Darty",
@@ -6040,7 +6084,7 @@
    "img": "zenbook-s16.webp",
    "rating": null,
    "nrev": 0,
-   "prix": 1699.0,
+   "prix": 1699.99,
    "synthese": {
     "texte": "Le Zenbook S 16 se distingue d'abord par son châssis : à peine plus d'un centimètre d'épaisseur, environ 1,5 kg, et malgré tout une connectique complète (deux USB4, un USB-A, HDMI, lecteur SD) que Notebookcheck met en avant dans ses deux tests, celui de la version Ryzen AI 9 HX 370 comme celui de la mouture 2026 en Ryzen AI 9 465. Le clavier, le très grand pavé tactile et l'autonomie sont aussi salués, PCWorld compris, qui relève une bonne endurance en lecture vidéo.\n\nLe désaccord porte sur la puissance et la chaleur. Notebookcheck juge le processeur compétitif face à des puces Intel plus gourmandes et la machine très discrète au quotidien, tout en notant un bloc secteur compact qui chauffe trop. PCWorld, qui a testé la puce Ryzen AI 9 365, trouve au contraire les performances multicœurs en retrait face aux concurrents de même prix, la partie graphique sans vrai progrès sur la génération précédente, et un dessous franchement inconfortable sous charge. Sur la version 2026, Notebookcheck signale des ventilateurs très bruyants en mode Performance, les deux autres profils restant calmes.\n\nL'OLED 120 Hz plaît pour son contraste et ses couleurs, mais il reflète beaucoup et scintille (PWM) ; la dalle tactile de 2026 gagne nettement en luminosité, au prix d'un léger grain sur fond clair. La mémoire est soudée. Ce portable vise un usage quotidien polyvalent plutôt que le jeu : PCWorld ne juge les titres récents jouables qu'en détails minimaux.",
     "date": "2026-11-09",
@@ -6219,9 +6263,9 @@
    ],
    "id": "yoga7-2in1",
    "press": {
-    "avg": 7.872727272727272,
-    "n": 11,
-    "tests": 11,
+    "avg": 8.025,
+    "n": 8,
+    "tests": 8,
     "scope": "gamme",
     "src": [
      "",
@@ -6267,23 +6311,9 @@
      },
      {
       "src": "Notebookcheck",
-      "score": 8.4,
-      "url": "https://www.notebookcheck.com/Lenovo-Yoga-7-2-in-1-16ILL10-Test-Kleine-Updates-an-den-richtigen-Stellen.1016623.0.html",
-      "date": "2025-05-16",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "Notebookcheck",
       "score": 8.2,
       "url": "https://www.notebookcheck.com/Der-ultimative-Allrounder-Lenovo-Yoga-7a-2-in-1-14-G11-Convertible-im-Test.1288730.0.html",
       "date": "2026-05-12",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "Frandroid",
-      "score": 8.0,
-      "url": "https://www.frandroid.com/marques/lenovo/3174033_test-du-lenovo-yoga-7x-slim-gen-11-tout-ce-quon-aime-a-un-detail-pres",
-      "date": "2026-08-06",
       "verifie": "23/10/2026"
      },
      {
@@ -6300,15 +6330,6 @@
       "score": 6.0,
       "url": "https://leclaireur.fnac.com/test/652784-test-labo-du-lenovo-yoga-7-16akp1-un-ordinateur-tres-endurant-mais-imparfait/",
       "date": "2026-02-03",
-      "verifie": "23/10/2026"
-     },
-     {
-      "src": "MUO",
-      "score": 6.0,
-      "url": "https://www.makeuseof.com/lenovo-yoga-7-slim-review/",
-      "date": "2026-04-26",
-      "avant": null,
-      "corrige": "10/10/2026",
       "verifie": "23/10/2026"
      }
     ],
@@ -6749,24 +6770,15 @@
    ],
    "id": "aspire-go-15",
    "press": {
-    "avg": 7.666666666666667,
-    "n": 9,
-    "tests": 10,
+    "avg": 7.375,
+    "n": 8,
+    "tests": 9,
     "scope": "gamme",
     "src": [
      "",
      ""
     ],
     "notes": [
-     {
-      "src": "Digital Weekly",
-      "score": 10.0,
-      "url": "https://www.arsguide.com/acer-aspire-go-15-review/",
-      "date": "2024-07-27",
-      "avant": null,
-      "corrige": "10/10/2026",
-      "verifie": "23/10/2026"
-     },
      {
       "src": "Notebookcheck",
       "score": 8.1,
@@ -6846,7 +6858,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 599.0,
+     "price": 529.0,
      "url": "https://www.amazon.fr/dp/B0G1N5HMY7?tag=geekconcept-21",
      "name": "Acer Aspire Go 15 | PC Portable | 15.6\" FHD 60 Hz | Intel Core 3 N355",
      "cfg": "",
@@ -6872,10 +6884,10 @@
    "nrev": 109,
    "prix": 489.99,
    "synthese": {
-    "texte": "Acer vend plusieurs configurations sous le nom Aspire Go 15, et les tests n'ont pas tous porté sur la même : Ryzen 5 et 8 Go pour le Labo Fnac, Core i5 et 16 Go chez Notebookcheck, Core i3-N355 et 16 Go chez PCWorld. Tous y voient un 15,6 pouces d'entrée de gamme fluide en bureautique, sur le Web et pour les cours, avec pavé numérique et connectique variée, mais un boîtier en plastique et un clavier sans rétroéclairage.\n\nL'autonomie varie nettement selon la version : le Labo Fnac a mesuré près de 14 heures sur la variante Ryzen, Notebookcheck presque 10 heures, alors que PCWorld s'arrête à un peu moins de 7 heures en lecture vidéo et la qualifie de moyenne. L'écran Full HD partage aussi : lumineux et mat mais pauvre en couleurs pour Notebookcheck, correct pour le prix selon PCWorld qui a pourtant dû pousser la luminosité au maximum, peu contrasté pour le Labo Fnac. Aucun ne le recommande pour les jeux exigeants, et la puce Intel N testée par PCWorld peine dès que la charge monte.\n\nCe PC convient aux familles, aux étudiants ou à qui remplace un vieil ordinateur pour des usages simples. Avant d'acheter, regardez le processeur et la mémoire de l'offre : ce sont eux qui expliquent l'écart entre les résultats des tests.",
-    "date": "2026-11-09",
-    "n": 9,
-    "tests": 10,
+    "texte": "Acer vend plusieurs configurations sous le nom Aspire Go 15, et les tests lus n'ont pas porté sur la même : Ryzen 5 et 8 Go de mémoire pour le Labo Fnac, Core i5 et 16 Go chez Notebookcheck, Core i3-N355 et 16 Go chez PCWorld. Tous y voient un 15,6 pouces d'entrée de gamme fluide en bureautique, sur le Web et pour les études, avec un écran IPS Full HD jugé correct : lumineux, mat et sans scintillement selon Notebookcheck.\n\nL'autonomie divise. Le Labo Fnac mesure près de 14 heures et Notebookcheck parle d'une batterie endurante, alors que PCWorld range une petite batterie parmi les compromis de la version Core i3-N355. Le châssis est en plastique : PCWorld le trouve solide malgré un léger fléchissement du clavier, et Notebookcheck regrette un clavier non rétroéclairé.\n\nLes limites communes tiennent à la gamme : faible couverture des couleurs, haut-parleurs et webcam moyens pour Notebookcheck, logiciels préinstallés pour PCWorld, et aucune ambition en jeu selon le Labo Fnac. Il convient aux familles et aux étudiants qui veulent un grand écran pour la bureautique et la navigation, pas à ceux qui comptent jouer ou retoucher des photos. Vérifiez la configuration exacte avant l'achat.",
+    "date": "2026-12-20",
+    "n": 8,
+    "tests": 9,
     "sources": [
      "Labo Fnac",
      "Notebookcheck",
@@ -7014,7 +7026,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 599.99,
+     "price": 521.99,
      "url": "https://www.amazon.fr/dp/B0GX1WCY17?tag=geekconcept-21",
      "name": "Lenovo IdeaPad Slim 3 | Laptop | Athlon | 8Go | 128 Go | sans Chargeur",
      "cfg": "8 Go · 128 Go",
@@ -7035,7 +7047,7 @@
      "cfg": "15AMN8 · Ryzen 5 · 8 Go · 512 Go",
      "ean": "0199275183737",
      "edid": "10018724",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "img": "ideapad-slim3.webp",
@@ -7076,9 +7088,9 @@
    ],
    "id": "ideapad1",
    "press": {
-    "avg": 6.033333333333334,
-    "n": 6,
-    "tests": 6,
+    "avg": 6.04,
+    "n": 5,
+    "tests": 5,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
@@ -7111,12 +7123,6 @@
       "avant": null,
       "corrige": "10/10/2026",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "Digital Weekly",
-      "score": 6.0,
-      "url": "https://www.pcverge.com/lenovo-ideapad-1i/",
-      "date": "2023-03-06"
      },
      {
       "src": "PCMag",
@@ -7210,7 +7216,7 @@
    "offers": [
     {
      "m": "Amazon",
-     "price": 209.0,
+     "price": 249.0,
      "url": "https://www.amazon.fr/dp/B0G6LDR5WC?tag=geekconcept-21",
      "name": "Acer Chromebook 315 | 15.6\" | Kompanio 540 | 4GB | 64GB | ChromeOS",
      "cfg": "4 Go · 64 Go",
@@ -7231,13 +7237,13 @@
      "cfg": "4 Go · 64 Go",
      "ean": "4711721178829",
      "edid": "10018899",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "img": "chromebook-315.webp",
    "rating": 4.0,
    "nrev": 1,
-   "prix": 209.0
+   "prix": 249.0
   },
   "chromebook-plus-514": {
    "cat": "lowcost",
@@ -7261,9 +7267,9 @@
    ],
    "id": "chromebook-plus-514",
    "press": {
-    "avg": 7.745454545454546,
-    "n": 11,
-    "tests": 11,
+    "avg": 7.92,
+    "n": 10,
+    "tests": 10,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
@@ -7351,19 +7357,13 @@
       "avant": 6.0,
       "corrige": "23/10/2026",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "Actualidad Gadget",
-      "score": 6.0,
-      "url": "https://www.actualidadgadget.com/acer-chromebook-plus-514-un-chromebook-que-parece-un-pc/",
-      "date": "2024-04-27"
      }
     ]
    },
    "offers": [
     {
      "m": "Amazon",
-     "price": 299.0,
+     "price": 399.0,
      "url": "https://www.amazon.fr/dp/B0BBKYTKXR?tag=geekconcept-21",
      "name": "Acer Chromebook Plus 514 I 14\" WUXGA | Core 3 | 8Go | 128Go | ChromeOS",
      "cfg": "8 Go · 128 Go",
@@ -7380,7 +7380,7 @@
    "img": "chromebook-plus-514.webp",
    "rating": 4.8,
    "nrev": 4,
-   "prix": 299.0,
+   "prix": 399.0,
    "synthese": {
     "texte": "Trois générations portent ce nom, et les tests lus ne décrivent pas la même machine : Frandroid a eu la version Ryzen 3 de 2023, Wired la variante Intel Core i3-N305 de 2024, IT Pro la mouture 2025 en Core 3 100U, celle de cette fiche. À l'usage, le constat reste stable : ChromeOS tourne sans à-coups avec une douzaine d'onglets ou plusieurs applis Workspace ouvertes, le clavier offre une course confortable et le pavé tactile suit bien les gestes. Le châssis en plastique, certifié MIL-STD-810H selon IT Pro et Frandroid, paraît solide, mais tous trouvent le design terne.\n\nL'écran fait débat. Frandroid a mesuré 254 cd/m² sur le modèle 2023 et le juge difficile à lire en plein jour ; IT Pro relève 321 cd/m² sur la version 2025, nettement mieux, mais moins de 58 % du sRGB, donc des couleurs peu fidèles. Wired le trouve net mais fade et regrette l'absence de rétroéclairage du clavier. L'autonomie progresse : 10 à 11 heures de bureautique chez Frandroid, près de 12 heures de vidéo chez IT Pro, qui signale aussi que la configuration de base n'a que 128 Go en UFS 3.1, plus lent qu'un SSD NVMe.\n\nPour les cours, la bureautique et la visio, cet ordinateur fait le travail. Si vous retouchez des photos sérieusement ou comptez sur des applis Android et Linux gourmandes, IT Pro conseille de viser plus de puissance et de mémoire.",
     "date": "2026-11-10",
@@ -7414,13 +7414,13 @@
    ],
    "id": "chromebook-duet",
    "press": {
-    "avg": 7.633333333333333,
+    "avg": 7.733333333333333,
     "n": 6,
     "tests": 7,
     "scope": "modele",
     "src": [
-     "Synthèse CommentChoisir",
-     "https://www.commentchoisir.fr/test-Lenovo_Chromebook+Duet.htm"
+     "",
+     ""
     ],
     "notes": [
      {
@@ -7433,6 +7433,15 @@
       "verifie": "23/10/2026"
      },
      {
+      "src": "TechAeris",
+      "score": 8.6,
+      "url": "https://techaeris.com/2024/12/30/lenovo-chromebook-duet-gen-9-review/",
+      "date": "2024-12-30",
+      "avant": 8.0,
+      "corrige": "20/12/2026",
+      "verifie": "20/12/2026"
+     },
+     {
       "src": "PCWorld",
       "score": 8.0,
       "url": "https://www.pcworld.com/article/2514710/lenovo-chromebook-duet-review-2.html",
@@ -7440,12 +7449,6 @@
       "avant": null,
       "corrige": "10/10/2026",
       "verifie": "23/10/2026"
-     },
-     {
-      "src": "TechAeris",
-      "score": 8.0,
-      "url": "https://techaeris.com/2024/12/30/lenovo-chromebook-duet-gen-9-review/",
-      "date": "2024-12-30"
      },
      {
       "src": "Wired",
@@ -7478,7 +7481,12 @@
       "url": "https://www.rtings.com/laptop/reviews/lenovo/chromebook-duet-gen-9-11-2024",
       "date": "2025-08-29"
      }
-    ]
+    ],
+    "src_initiale": [
+     "Synthèse CommentChoisir",
+     "https://www.commentchoisir.fr/test-Lenovo_Chromebook+Duet.htm"
+    ],
+    "releve_source": "20/12/2026"
    },
    "offers": [
     {
@@ -7494,7 +7502,8 @@
      "url": "https://www.amazon.fr/dp/B0F9PPTY7Z?tag=geekconcept-21",
      "name": "Lenovo Chrombook Duet 11M889 83HH000NGE",
      "cfg": "",
-     "asin": "B0F9PPTY7Z"
+     "asin": "B0F9PPTY7Z",
+     "dispo": false
     }
    ],
    "img": "chromebook-duet.webp",
@@ -7535,21 +7544,15 @@
    ],
    "id": "vivobook-14",
    "press": {
-    "avg": 7.333333333333333,
-    "n": 3,
-    "tests": 5,
+    "avg": 7.0,
+    "n": 2,
+    "tests": 4,
     "scope": "gamme",
     "src": [
      "Synthèse CommentChoisir",
      "https://www.commentchoisir.fr/test-Asus_Vivobook+14.htm"
     ],
     "notes": [
-     {
-      "src": "Actualidad Gadget",
-      "score": 8.0,
-      "url": "https://www.actualidadgadget.com/ponemos-a-prueba-el-nuevo-asus-vivobook-14-flip-tp3407/",
-      "date": "2025-10-24"
-     },
      {
       "src": "India Today",
       "score": 8.0,
@@ -7739,7 +7742,7 @@
      "cfg": "4 Go · 128 Go",
      "ean": "0199275252853",
      "edid": "10018811",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -19217,7 +19220,7 @@
      "cfg": "",
      "ean": "4549292194692",
      "edid": "10018462",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20014,7 +20017,7 @@
      "cfg": "",
      "ean": "4549292247985",
      "edid": "10020364",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20099,7 +20102,7 @@
      "cfg": "version XP-2205",
      "ean": "8715946702797",
      "edid": "975904",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20172,7 +20175,7 @@
      "cfg": "version TS4150i",
      "ean": "4549292248067",
      "edid": "10016130",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -20309,7 +20312,7 @@
      "cfg": "",
      "ean": "4549292237368",
      "edid": "10017501",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -20386,7 +20389,7 @@
      "cfg": "",
      "ean": "4549292247947",
      "edid": "10020365",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20548,7 +20551,7 @@
      "cfg": "",
      "ean": "0198154304485",
      "edid": "10012839",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -20619,7 +20622,7 @@
      "cfg": "",
      "ean": "4038986182980",
      "edid": "10010548",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20682,7 +20685,8 @@
      "cfg": "",
      "ean": "8715946737331",
      "edid": "10013177",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20",
+     "dispo": false
     }
    ],
    "press": {
@@ -20751,7 +20755,7 @@
      "cfg": "",
      "ean": "0196786388484",
      "edid": "10003125",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20820,7 +20824,7 @@
      "cfg": "",
      "ean": "0197029469199",
      "edid": "993267",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -20890,7 +20894,7 @@
      "cfg": "",
      "ean": "0197498438948",
      "edid": "10002597",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -20960,7 +20964,7 @@
      "cfg": "",
      "ean": "0198828789815",
      "edid": "10013176",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -21054,7 +21058,7 @@
      "name": "DELL 5420 CORE-I5-1145G7 2.6GHZ - RAM 16 Go - SSD 250 Go - WINDOWS",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "4741",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "latitude-5420.webp",
@@ -21119,7 +21123,7 @@
      "name": "LENOVO T14 G1 AMD RYZEN 5 PRO 4650U - RAM 8Go - SSD 500Go- Windows",
      "cfg": "Ryzen 5 · 8 Go · SSD 500 Go · Windows 11 · grade B · reconditionné",
      "ppid": "5106",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "thinkpad-t14-gen1.webp",
@@ -21190,7 +21194,7 @@
      "name": "LENOVO T490 - GRADE B - Core I5 - RAM 16 GO - SSD 250 GO - Windows",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "3052",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "thinkpad-t490.webp",
@@ -21261,7 +21265,7 @@
      "name": "LENOVO THINKPAD T480 - I5 - WINDOWS 11 - SSD 250 GO - RAM 8 GO",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "2289",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "thinkpad-t480.webp",
@@ -21339,7 +21343,7 @@
      "name": "DELL E7490 - Windows 11 - SSD 250 Go - Ram 8 Go - N°160415 - GRADE B",
      "cfg": "8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "2903",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "latitude-7490.webp",
@@ -21425,7 +21429,7 @@
      "name": "LENOVO t470s - Core I5 - RAM 8 GO - SSD 500 GO - Windows 11",
      "cfg": "Core i5 · 8 Go · SSD 500 Go · Windows 11 · grade B · reconditionné",
      "ppid": "3888",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "thinkpad-t470s.webp",
@@ -21480,7 +21484,7 @@
      "name": "HP 840 G6 I5 - RAM 8 Go - SSD 250 Go - WINDOWS 11-290725209",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · reconditionné",
      "ppid": "4668",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": null,
@@ -21544,7 +21548,7 @@
      "name": "DELL LATITUDE 5510 I5 Gen 10 RAM 8 Go - SSD 250 Go - WINDOWS 11",
      "cfg": "Core i5 · 8 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "5137",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "latitude-5510.webp",
@@ -21607,7 +21611,7 @@
      "name": "LENOVO THINKPAD L14 Génération 1 – Intel Core i5-10310U – RAM 16 Go",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · reconditionné",
      "ppid": "5166",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": null,
@@ -21692,7 +21696,7 @@
      "name": "LENOVO X280 - GRADE B - Core I5 - RAM 16 GO - SSD 250 Go - Windows",
      "cfg": "Core i5 · 16 Go · SSD 250 Go · Windows 11 · grade B · reconditionné",
      "ppid": "4071",
-     "releve": "2026-12-14"
+     "releve": "2026-12-20"
     }
    ],
    "img": "thinkpad-x280.webp",
@@ -22498,7 +22502,7 @@
      "cfg": "",
      "ean": "6977328066381",
      "edid": "10011577",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -22676,7 +22680,7 @@
      "cfg": "",
      "ean": "6978515257025",
      "edid": "10016676",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -22898,7 +22902,7 @@
      "cfg": "",
      "ean": "6978794732749",
      "edid": "10016684",
-     "releve": "2026-12-16",
+     "releve": "2026-12-20",
      "dispo": false
     }
    ],
@@ -23043,7 +23047,7 @@
      "cfg": "",
      "ean": "6979181924129",
      "edid": "10020078",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -24429,7 +24433,7 @@
      "cfg": "",
      "ean": "6974653813628",
      "edid": "10020540",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -24538,7 +24542,7 @@
      "cfg": "",
      "ean": "6977328063854",
      "edid": "10009023",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -24903,7 +24907,7 @@
      "cfg": "",
      "ean": "6976233676067",
      "edid": "10019413",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -26054,7 +26058,7 @@
      "cfg": "",
      "ean": "3700342483376",
      "edid": "10009171",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -29357,7 +29361,8 @@
      "cfg": "",
      "ean": "6942351417325",
      "edid": "10011457",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20",
+     "dispo": false
     }
    ],
    "press": {
@@ -29432,7 +29437,7 @@
     ],
     "releve_source": "06/12/2026"
    },
-   "prix": 799.0,
+   "prix": 902.99,
    "img": "hisense-u7q-pro-65.webp",
    "rating": null,
    "nrev": 0,
@@ -29485,7 +29490,7 @@
      "cfg": "",
      "ean": "8806096058640",
      "edid": "10015474",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -30203,7 +30208,7 @@
      "cfg": "",
      "ean": "1200130034282",
      "edid": "10018105",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -30726,7 +30731,7 @@
      "cfg": "",
      "ean": "1200130024849",
      "edid": "10013118",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -30875,7 +30880,7 @@
      "cfg": "",
      "ean": "1200130018589",
      "edid": "10005191",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -31821,7 +31826,7 @@
      "cfg": "",
      "ean": "4895252501599",
      "edid": "10009498",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -33303,7 +33308,7 @@
      "cfg": "",
      "ean": "0195949689673",
      "edid": "10008780",
-     "releve": "2026-12-16"
+     "releve": "2026-12-20"
     }
    ],
    "press": {
@@ -44309,10 +44314,10 @@
  "prix_date": "octobre 2026",
  "familles": {
   "portable": {
-   "date": "20/11/2026",
-   "prix_date": "novembre 2026",
-   "iso": "2026-11-20",
-   "tente": "2026-11-20"
+   "date": "20/12/2026",
+   "prix_date": "décembre 2026",
+   "iso": "2026-12-20",
+   "tente": "2026-12-20"
   },
   "bureau": {
    "date": "14/12/2026",
@@ -44339,7 +44344,7 @@
    "tente": "2026-11-25"
   },
   "tv": {
-   "date": "14/12/2026",
+   "date": "20/12/2026",
    "prix_date": "novembre 2026",
    "iso": "2026-12-06",
    "tente": "2026-12-06"
@@ -44358,7 +44363,7 @@
   }
  },
  "dates": {
-  "Acer Store": "20/11/2026",
+  "Acer Store": "20/12/2026",
   "Amazon": "16/12/2026",
   "Geekom": "14/12/2026"
  },
