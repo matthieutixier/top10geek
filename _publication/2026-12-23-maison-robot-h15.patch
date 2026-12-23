@@ -1,0 +1,361 @@
+diff --git a/_source/catalog_usages.py b/_source/catalog_usages.py
+index ab7dc99..e481a7d 100644
+--- a/_source/catalog_usages.py
++++ b/_source/catalog_usages.py
+@@ -139,13 +139,13 @@ add("rowenta-x-force-flex-14-60", BAL, "Rowenta X-Force Flex 14.60", "Fabriqué
+ # ============================================================ BALAIS LAVEURS
+ _ed_h15 = {"url": _ed_url("https://www.electrodepot.fr/nettoyeur-de-sols-dreame-h15-pro.html"),
+            "name": "Aspirateur Laveur Dreame H15 Pro", "price": 339.0, "ean": "6977328063854", "edid": "10009023"}
+-add("dreame-h15-pro", LAV, "Dreame H15 Pro", "21 000 Pa · eau chaude", TOP,
+-    "Le balai laveur le plus testé : aspiration puissante, lavage à l'eau chaude et taches vite effacées ; prix élevé.",
+-    ["Aspiration puissante, lavage à l'eau chaude très efficace", "Mode automatique", "Conception à plat"],
++add("dreame-h15-pro", LAV, "Dreame H15 Pro", "21 000 Pa · autonettoyage à 100 °C", TOP,
++    "Un balai laveur salué pour son aspiration, son racloir qui nettoie jusqu'aux bords et son autonettoyage à 100 °C ; prix élevé et pas d'éclairage à l'avant.",
++    ["Aspiration puissante, taches vite effacées", "Mode automatique", "Conception à plat"],
+     ["Prix élevé", "Application nécessaire pour toutes les fonctions", "Pas de LED à l'avant"],
+     ("21 000 Pa", "Autonettoyant"), "Dreame H15 Pro",
+     "B0DT9Y8RWH", "Dreame H15 Pro aspirateur laveur sans fil", 349.0,  # Amazon (relevé 27/10/2026)
+-    "Vous voulez le balai laveur le plus éprouvé par la presse.",
++    "Vous voulez un balai laveur qui efface vite les taches tenaces et nettoie le long des plinthes.",
+     "Vous voulez un modèle à moins de 250 €.", ed=_ed_h15)
+ 
+ add("dreame-h12-pro", LAV, "Dreame H12 Pro", "Rouleau bord à bord · séchage", "Le mieux noté",
+diff --git a/_source/cc_fiches_usages.json b/_source/cc_fiches_usages.json
+index cab21d2..d1249b6 100644
+--- a/_source/cc_fiches_usages.json
++++ b/_source/cc_fiches_usages.json
+@@ -701,15 +701,6 @@
+  "Dreame H15 Pro": {
+   "source": "https://www.commentchoisir.fr/test-Dreame_H15+Pro.htm",
+   "tests": [
+-   {
+-    "media": "Labo Fnac",
+-    "note10": 9.0,
+-    "date": "22/07/2025",
+-    "url": "https://leclaireur.fnac.com/test/611849-test-du-dreame-h15-pro-heat/",
+-    "avant": 10.0,
+-    "corrige": "20/11/2026",
+-    "verifie": "20/11/2026"
+-   },
+    {
+     "media": "Basic Tutorials",
+     "note10": 9.4,
+@@ -729,20 +720,6 @@
+     "date": "20/09/2025",
+     "url": "https://basic-tutorials.de/tests/technik-gadgets/dreame-h15-pro-test/"
+    },
+-   {
+-    "media": "Journal du Geek",
+-    "note10": 9.0,
+-    "date": "05/06/2025",
+-    "url": "https://www.journaldugeek.com/test/test-dreame-h15-pro-heat-laspirateur-laveur-a-eau-chaude-qui-change-tout/",
+-    "verifie": "20/11/2026"
+-   },
+-   {
+-    "media": "Mac Sources",
+-    "note10": 9.0,
+-    "date": "22/10/2025",
+-    "url": "https://macsources.com/dreame-h15-pro-carpetflex-wet-dry-vacuum-review/",
+-    "verifie": "20/11/2026"
+-   },
+    {
+     "media": "Trusted Reviews",
+     "note10": 9.0,
+@@ -752,52 +729,6 @@
+     "corrige": "20/11/2026",
+     "verifie": "20/11/2026"
+    },
+-   {
+-    "media": "Maison et Domotique",
+-    "note10": 8.3,
+-    "date": "03/06/2025",
+-    "url": "https://www.maison-et-domotique.com/162198-test-dreame-h15-pro-heat/",
+-    "avant": 8.0,
+-    "corrige": "20/11/2026",
+-    "verifie": "20/11/2026"
+-   },
+-   {
+-    "media": "PhonAndroid",
+-    "note10": 8.0,
+-    "date": "10/06/2025",
+-    "url": "https://www.phonandroid.com/test-dreame-h15-pro-heat.html"
+-   },
+-   {
+-    "media": "CharlesTech",
+-    "note10": 8.5,
+-    "date": "24/06/2025",
+-    "url": "https://charlestech.fr/test-dreame-h15-pro-heat/",
+-    "avant": 8.0,
+-    "corrige": "20/11/2026",
+-    "verifie": "20/11/2026"
+-   },
+-   {
+-    "media": "Neozone",
+-    "note10": 8.2,
+-    "date": "17/07/2025",
+-    "url": "https://www.neozone.org/tests/je-teste-laspirateur-balai-dreame-h15-pro-heat-sans-fil-qui-lave-les-sols-a-85/",
+-    "avant": 8.0,
+-    "corrige": "20/11/2026",
+-    "verifie": "20/11/2026"
+-   },
+-   {
+-    "media": "Chip.de",
+-    "note10": 8.0,
+-    "date": "23/07/2025",
+-    "url": "https://www.chip.de/test/Dreame-H15-Pro-Heat-im-Test_186131305.html"
+-   },
+-   {
+-    "media": "Les Numériques",
+-    "note10": 8.0,
+-    "date": "02/08/2025",
+-    "url": "https://www.lesnumeriques.com/nettoyeur-sol/dreame-h15-pro-heat-p76915/test.html",
+-    "verifie": "20/11/2026"
+-   },
+    {
+     "media": "Presse-citron",
+     "note10": 7.5,
+@@ -819,20 +750,6 @@
+     "date": "26/08/2025",
+     "url": "https://www.presse-citron.net/test-dreame-h15-pro-foamwash-le-premier-aspirateur-laveur-a-projeter-une-mousse-nettoyante/"
+    },
+-   {
+-    "media": "LeCafeDuGeek",
+-    "note10": 8.0,
+-    "date": "30/09/2025",
+-    "url": "https://lecafedugeek.fr/test-dreame-h15-pro-foamwash-lallie-qui-aspire-et-serpille-sans-effort/",
+-    "verifie": "20/11/2026"
+-   },
+-   {
+-    "media": "Clubic",
+-    "note10": 8.0,
+-    "date": "15/07/2025",
+-    "url": "https://www.clubic.com/test-produit-572451-test-dreame-h15-pro-heat.html",
+-    "verifie": "20/11/2026"
+-   },
+    {
+     "media": "Clubic",
+     "note10": 8.0,
+@@ -852,13 +769,6 @@
+     "date": "04/11/2025",
+     "url": "https://www.frandroid.com/test/2848869_test-dreame-h15-pro-foamwash"
+    },
+-   {
+-    "media": "Tom's Guide (US)",
+-    "note10": 6.0,
+-    "date": "05/12/2025",
+-    "url": "https://www.tomsguide.com/home/home-appliances/dreame-h15-pro-heat-review",
+-    "verifie": "20/11/2026"
+-   },
+    {
+     "media": "Connect.de",
+     "note10": null,
+@@ -883,12 +793,6 @@
+     "date": "16/12/2025",
+     "url": "https://www.smartzone.de/dreame-h15-pro-heat-test/"
+    },
+-   {
+-    "media": "AndroidWorld",
+-    "note10": null,
+-    "date": "14/06/2025",
+-    "url": "https://www.smartworld.it/recensioni/dreame-h15-pro-heat"
+-   },
+    {
+     "media": "PCtipp",
+     "note10": null,
+diff --git a/_source/data.json b/_source/data.json
+index 336e4cb..d429f1a 100644
+--- a/_source/data.json
++++ b/_source/data.json
+@@ -24477,11 +24477,11 @@
+   "dreame-h15-pro": {
+    "cat": "s-aspirateur-laveur",
+    "short": "Dreame H15 Pro",
+-   "ref": "21 000 Pa · eau chaude",
++   "ref": "21 000 Pa · autonettoyage à 100 °C",
+    "badge": "Le choix de la bande",
+-   "verdict": "Le balai laveur le plus testé : aspiration puissante, lavage à l'eau chaude et taches vite effacées ; prix élevé.",
++   "verdict": "Un balai laveur salué pour son aspiration, son racloir qui nettoie jusqu'aux bords et son autonettoyage à 100 °C ; prix élevé et pas d'éclairage à l'avant.",
+    "strengths": [
+-    "Aspiration puissante, lavage à l'eau chaude très efficace",
++    "Aspiration puissante, taches vite effacées",
+     "Mode automatique",
+     "Conception à plat"
+    ],
+@@ -24516,9 +24516,9 @@
+     }
+    ],
+    "press": {
+-    "avg": 8.18125,
+-    "n": 16,
+-    "tests": 20,
++    "avg": 8.225,
++    "n": 4,
++    "tests": 7,
+     "scope": "modele",
+     "src": [
+      "",
+@@ -24532,29 +24532,6 @@
+       "date": "2025-02-26",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "Journal du Geek",
+-      "score": 9.0,
+-      "url": "https://www.journaldugeek.com/test/test-dreame-h15-pro-heat-laspirateur-laveur-a-eau-chaude-qui-change-tout/",
+-      "date": "2025-06-05",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Labo Fnac",
+-      "score": 9.0,
+-      "url": "https://leclaireur.fnac.com/test/611849-test-du-dreame-h15-pro-heat/",
+-      "date": "2025-07-22",
+-      "avant": 10.0,
+-      "corrige": "20/11/2026",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Mac Sources",
+-      "score": 9.0,
+-      "url": "https://macsources.com/dreame-h15-pro-carpetflex-wet-dry-vacuum-review/",
+-      "date": "2025-10-22",
+-      "verifie": "20/11/2026"
+-     },
+      {
+       "src": "Trusted Reviews",
+       "score": 9.0,
+@@ -24564,66 +24541,6 @@
+       "corrige": "20/11/2026",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "CharlesTech",
+-      "score": 8.5,
+-      "url": "https://charlestech.fr/test-dreame-h15-pro-heat/",
+-      "date": "2025-06-24",
+-      "avant": 8.0,
+-      "corrige": "20/11/2026",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Maison et Domotique",
+-      "score": 8.3,
+-      "url": "https://www.maison-et-domotique.com/162198-test-dreame-h15-pro-heat/",
+-      "date": "2025-06-03",
+-      "avant": 8.0,
+-      "corrige": "20/11/2026",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Neozone",
+-      "score": 8.2,
+-      "url": "https://www.neozone.org/tests/je-teste-laspirateur-balai-dreame-h15-pro-heat-sans-fil-qui-lave-les-sols-a-85/",
+-      "date": "2025-07-17",
+-      "avant": 8.0,
+-      "corrige": "20/11/2026",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Chip.de",
+-      "score": 8.0,
+-      "url": "https://www.chip.de/test/Dreame-H15-Pro-Heat-im-Test_186131305.html",
+-      "date": "2025-07-23"
+-     },
+-     {
+-      "src": "Clubic",
+-      "score": 8.0,
+-      "url": "https://www.clubic.com/test-produit-572451-test-dreame-h15-pro-heat.html",
+-      "date": "2025-07-15",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "LeCafeDuGeek",
+-      "score": 8.0,
+-      "url": "https://lecafedugeek.fr/test-dreame-h15-pro-foamwash-lallie-qui-aspire-et-serpille-sans-effort/",
+-      "date": "2025-09-30",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "Les Numériques",
+-      "score": 8.0,
+-      "url": "https://www.lesnumeriques.com/nettoyeur-sol/dreame-h15-pro-heat-p76915/test.html",
+-      "date": "2025-08-02",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "PhonAndroid",
+-      "score": 8.0,
+-      "url": "https://www.phonandroid.com/test-dreame-h15-pro-heat.html",
+-      "date": "2025-06-10"
+-     },
+      {
+       "src": "Presse-citron",
+       "score": 7.5,
+@@ -24640,19 +24557,6 @@
+       "date": "2025-08-02",
+       "verifie": "20/11/2026"
+      },
+-     {
+-      "src": "Tom's Guide (US)",
+-      "score": 6.0,
+-      "url": "https://www.tomsguide.com/home/home-appliances/dreame-h15-pro-heat-review",
+-      "date": "2025-12-05",
+-      "verifie": "20/11/2026"
+-     },
+-     {
+-      "src": "AndroidWorld",
+-      "score": null,
+-      "url": "https://www.smartworld.it/recensioni/dreame-h15-pro-heat",
+-      "date": "2025-06-14"
+-     },
+      {
+       "src": "ChinaHandys",
+       "score": null,
+@@ -24678,16 +24582,16 @@
+    "rating": null,
+    "nrev": 0,
+    "synthese": {
+-    "texte": "Sur 16 notes de presse, Dreame H15 Pro affiche 8,2/10 de moyenne. Labo Fnac place la barre à 10, tandis que Tom's Guide (US) descend à 6. Entre ces deux pôles, Basic Tutorials, Journal du Geek et Mac Sources se placent dans la zone centrale, la médiane étant à 8. L'écart entre les notes extrêmes est de 4 points.\n\nLes tests recensés retiennent une aspiration puissante, un lavage à l'eau chaude efficace, un mode automatique et la pose à plat sous les meubles. Côté réserves : un prix élevé, une application nécessaire pour accéder à toutes les fonctions, l'absence de lumière à l'avant et un dosage du détergent manuel.",
+-    "date": "2026-10-28",
+-    "n": 16,
+-    "tests": 20,
++    "texte": "Les tests de la Dreame H15 Pro, la version qui ne chauffe pas l'eau de lavage (à ne pas confondre avec la H15 Pro Heat), saluent d'abord son efficacité sur les taches. Trusted Reviews la voit venir à bout des salissures les plus tenaces et de débris assez gros ; Connect.de a sali une cuisine de jus d'orange, ketchup, sauce soja et huile, effacés du premier coup, et Basic Tutorials note que même la confiture séchée part rapidement.\n\nLe bras robotisé, qui plaque un racloir au sol quand on tire l'appareil vers soi, revient dans plusieurs tests : Basic Tutorials et Connect.de lui attribuent un nettoyage soigné jusqu'aux plinthes et un sol qui sèche vite. Presse-citron juge l'autonettoyage de la brosse à 100 °C efficace et l'autonomie conforme aux attentes ; Frandroid retient un séchage rapide et un rouleau qui ne s'emmêle pas.\n\nLes réserves se recoupent : pas d'éclairage à l'avant (Presse-citron, Frandroid, Basic Tutorials), un réservoir d'eau propre plus petit et une base plus encombrante pour Presse-citron, une autonomie et un entretien des réservoirs critiqués par Frandroid, qui relève aussi quelques traces. Trusted Reviews trouve le mode automatique peu réactif.",
++    "date": "2026-12-23",
++    "n": 4,
++    "tests": 7,
+     "sources": [
+-     "Labo Fnac",
+-     "Tom's Guide (US)",
++     "Trusted Reviews",
++     "Connect.de",
+      "Basic Tutorials",
+-     "Journal du Geek",
+-     "Mac Sources"
++     "Presse-citron",
++     "Frandroid"
+     ]
+    }
+   },
+diff --git a/_source/syntheses_usages.json b/_source/syntheses_usages.json
+index b93c78c..d9653d2 100644
+--- a/_source/syntheses_usages.json
++++ b/_source/syntheses_usages.json
+@@ -1,13 +1,13 @@
+ [
+  {
+   "id": "dreame-h15-pro",
+-  "texte": "Sur 16 notes de presse, Dreame H15 Pro affiche 8,2/10 de moyenne. Labo Fnac place la barre à 10, tandis que Tom's Guide (US) descend à 6. Entre ces deux pôles, Basic Tutorials, Journal du Geek et Mac Sources se placent dans la zone centrale, la médiane étant à 8. L'écart entre les notes extrêmes est de 4 points.\n\nLes tests recensés retiennent une aspiration puissante, un lavage à l'eau chaude efficace, un mode automatique et la pose à plat sous les meubles. Côté réserves : un prix élevé, une application nécessaire pour accéder à toutes les fonctions, l'absence de lumière à l'avant et un dosage du détergent manuel.",
++  "texte": "Les tests de la Dreame H15 Pro, la version qui ne chauffe pas l'eau de lavage (à ne pas confondre avec la H15 Pro Heat), saluent d'abord son efficacité sur les taches. Trusted Reviews la voit venir à bout des salissures les plus tenaces et de débris assez gros ; Connect.de a sali une cuisine de jus d'orange, ketchup, sauce soja et huile, effacés du premier coup, et Basic Tutorials note que même la confiture séchée part rapidement.\n\nLe bras robotisé, qui plaque un racloir au sol quand on tire l'appareil vers soi, revient dans plusieurs tests : Basic Tutorials et Connect.de lui attribuent un nettoyage soigné jusqu'aux plinthes et un sol qui sèche vite. Presse-citron juge l'autonettoyage de la brosse à 100 °C efficace et l'autonomie conforme aux attentes ; Frandroid retient un séchage rapide et un rouleau qui ne s'emmêle pas.\n\nLes réserves se recoupent : pas d'éclairage à l'avant (Presse-citron, Frandroid, Basic Tutorials), un réservoir d'eau propre plus petit et une base plus encombrante pour Presse-citron, une autonomie et un entretien des réservoirs critiqués par Frandroid, qui relève aussi quelques traces. Trusted Reviews trouve le mode automatique peu réactif.",
+   "sources": [
+-   "Labo Fnac",
+-   "Tom's Guide (US)",
++   "Trusted Reviews",
++   "Connect.de",
+    "Basic Tutorials",
+-   "Journal du Geek",
+-   "Mac Sources"
++   "Presse-citron",
++   "Frandroid"
+   ]
+  },
+  {
