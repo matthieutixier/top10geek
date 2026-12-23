@@ -139,13 +139,13 @@ add("rowenta-x-force-flex-14-60", BAL, "Rowenta X-Force Flex 14.60", "Fabriqué 
 # ============================================================ BALAIS LAVEURS
 _ed_h15 = {"url": _ed_url("https://www.electrodepot.fr/nettoyeur-de-sols-dreame-h15-pro.html"),
            "name": "Aspirateur Laveur Dreame H15 Pro", "price": 339.0, "ean": "6977328063854", "edid": "10009023"}
-add("dreame-h15-pro", LAV, "Dreame H15 Pro", "21 000 Pa · eau chaude", TOP,
-    "Le balai laveur le plus testé : aspiration puissante, lavage à l'eau chaude et taches vite effacées ; prix élevé.",
-    ["Aspiration puissante, lavage à l'eau chaude très efficace", "Mode automatique", "Conception à plat"],
+add("dreame-h15-pro", LAV, "Dreame H15 Pro", "21 000 Pa · autonettoyage à 100 °C", TOP,
+    "Un balai laveur salué pour son aspiration, son racloir qui nettoie jusqu'aux bords et son autonettoyage à 100 °C ; prix élevé et pas d'éclairage à l'avant.",
+    ["Aspiration puissante, taches vite effacées", "Mode automatique", "Conception à plat"],
     ["Prix élevé", "Application nécessaire pour toutes les fonctions", "Pas de LED à l'avant"],
     ("21 000 Pa", "Autonettoyant"), "Dreame H15 Pro",
     "B0DT9Y8RWH", "Dreame H15 Pro aspirateur laveur sans fil", 349.0,  # Amazon (relevé 27/10/2026)
-    "Vous voulez le balai laveur le plus éprouvé par la presse.",
+    "Vous voulez un balai laveur qui efface vite les taches tenaces et nettoie le long des plinthes.",
     "Vous voulez un modèle à moins de 250 €.", ed=_ed_h15)
 
 add("dreame-h12-pro", LAV, "Dreame H12 Pro", "Rouleau bord à bord · séchage", "Le mieux noté",

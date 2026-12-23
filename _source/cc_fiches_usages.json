@@ -702,15 +702,6 @@
   "source": "https://www.commentchoisir.fr/test-Dreame_H15+Pro.htm",
   "tests": [
    {
-    "media": "Labo Fnac",
-    "note10": 9.0,
-    "date": "22/07/2025",
-    "url": "https://leclaireur.fnac.com/test/611849-test-du-dreame-h15-pro-heat/",
-    "avant": 10.0,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
     "media": "Basic Tutorials",
     "note10": 9.4,
     "date": "26/02/2025",
@@ -730,72 +721,12 @@
     "url": "https://basic-tutorials.de/tests/technik-gadgets/dreame-h15-pro-test/"
    },
    {
-    "media": "Journal du Geek",
-    "note10": 9.0,
-    "date": "05/06/2025",
-    "url": "https://www.journaldugeek.com/test/test-dreame-h15-pro-heat-laspirateur-laveur-a-eau-chaude-qui-change-tout/",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Mac Sources",
-    "note10": 9.0,
-    "date": "22/10/2025",
-    "url": "https://macsources.com/dreame-h15-pro-carpetflex-wet-dry-vacuum-review/",
-    "verifie": "20/11/2026"
-   },
-   {
     "media": "Trusted Reviews",
     "note10": 9.0,
     "date": "15/04/2025",
     "url": "https://www.trustedreviews.com/reviews/dreame-h15-pro-wet-and-dry-vacuum-cleaner",
     "avant": 8.0,
     "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Maison et Domotique",
-    "note10": 8.3,
-    "date": "03/06/2025",
-    "url": "https://www.maison-et-domotique.com/162198-test-dreame-h15-pro-heat/",
-    "avant": 8.0,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "PhonAndroid",
-    "note10": 8.0,
-    "date": "10/06/2025",
-    "url": "https://www.phonandroid.com/test-dreame-h15-pro-heat.html"
-   },
-   {
-    "media": "CharlesTech",
-    "note10": 8.5,
-    "date": "24/06/2025",
-    "url": "https://charlestech.fr/test-dreame-h15-pro-heat/",
-    "avant": 8.0,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Neozone",
-    "note10": 8.2,
-    "date": "17/07/2025",
-    "url": "https://www.neozone.org/tests/je-teste-laspirateur-balai-dreame-h15-pro-heat-sans-fil-qui-lave-les-sols-a-85/",
-    "avant": 8.0,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Chip.de",
-    "note10": 8.0,
-    "date": "23/07/2025",
-    "url": "https://www.chip.de/test/Dreame-H15-Pro-Heat-im-Test_186131305.html"
-   },
-   {
-    "media": "Les Numériques",
-    "note10": 8.0,
-    "date": "02/08/2025",
-    "url": "https://www.lesnumeriques.com/nettoyeur-sol/dreame-h15-pro-heat-p76915/test.html",
     "verifie": "20/11/2026"
    },
    {
@@ -820,20 +751,6 @@
     "url": "https://www.presse-citron.net/test-dreame-h15-pro-foamwash-le-premier-aspirateur-laveur-a-projeter-une-mousse-nettoyante/"
    },
    {
-    "media": "LeCafeDuGeek",
-    "note10": 8.0,
-    "date": "30/09/2025",
-    "url": "https://lecafedugeek.fr/test-dreame-h15-pro-foamwash-lallie-qui-aspire-et-serpille-sans-effort/",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Clubic",
-    "note10": 8.0,
-    "date": "15/07/2025",
-    "url": "https://www.clubic.com/test-produit-572451-test-dreame-h15-pro-heat.html",
-    "verifie": "20/11/2026"
-   },
-   {
     "media": "Clubic",
     "note10": 8.0,
     "date": "13/11/2025",
@@ -851,13 +768,6 @@
     "note10": 7.0,
     "date": "04/11/2025",
     "url": "https://www.frandroid.com/test/2848869_test-dreame-h15-pro-foamwash"
-   },
-   {
-    "media": "Tom's Guide (US)",
-    "note10": 6.0,
-    "date": "05/12/2025",
-    "url": "https://www.tomsguide.com/home/home-appliances/dreame-h15-pro-heat-review",
-    "verifie": "20/11/2026"
    },
    {
     "media": "Connect.de",
@@ -882,12 +792,6 @@
     "note10": null,
     "date": "16/12/2025",
     "url": "https://www.smartzone.de/dreame-h15-pro-heat-test/"
-   },
-   {
-    "media": "AndroidWorld",
-    "note10": null,
-    "date": "14/06/2025",
-    "url": "https://www.smartworld.it/recensioni/dreame-h15-pro-heat"
    },
    {
     "media": "PCtipp",
