@@ -105,12 +105,6 @@
     "url": "https://gadgets360.com/home-appliances/reviews/dyson-v12-detect-slim-vacuum-cleaner-review-price-in-india-2775578#rss-gadgets-reviews"
    },
    {
-    "media": "Digit",
-    "note10": null,
-    "date": "23/02/2022",
-    "url": "https://www.digit.in/reviews/vacuum-cleaner/dyson-pure-cool-air-purifier-review-india-review-272055.html"
-   },
-   {
     "media": "Wired",
     "note10": 8.0,
     "date": "23/11/2022",
@@ -149,15 +143,16 @@
     "media": "Expert Reviews",
     "note10": 8.0,
     "date": "09/09/2025",
-    "url": "https://www.expertreviews.co.uk/home-garden/vacuums-cleaning/dyson-v16-piston-animal-review"
+    "url": "https://www.expertreviews.co.uk/home-garden/vacuums-cleaning/dyson-v16-piston-animal-review",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Les Numériques",
-    "note10": 7.0,
+    "note10": 8.0,
     "date": "10/09/2025",
     "url": "https://www.lesnumeriques.com/aspirateur-balai/dyson-v16-piston-animal-submarine-p76957/test.html",
-    "avant": 8.0,
-    "corrige": "20/11/2026",
+    "avant": 7.0,
+    "corrige": "23/12/2026",
     "verifie": "20/11/2026"
    },
    {
@@ -183,9 +178,12 @@
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.2,
     "date": "17/08/2026",
-    "url": "https://www.chip.de/test-kaufberatung/haushalt-garten/dyson-v16-piston-animal-submarine-ds60-492969-01-im-test_8f21720c-92c0-4d14-9799-05fad42c0f8a.html"
+    "url": "https://www.chip.de/test-kaufberatung/haushalt-garten/dyson-v16-piston-animal-submarine-ds60-492969-01-im-test_8f21720c-92c0-4d14-9799-05fad42c0f8a.html",
+    "avant": 8.0,
+    "corrige": "23/12/2026",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Frandroid",
@@ -447,7 +445,8 @@
     "media": "91mobiles.com",
     "note10": 8.0,
     "date": "27/08/2022",
-    "url": "https://www.91mobiles.com/hub/samsung-jet-90-complete-review/"
+    "url": "https://www.91mobiles.com/hub/samsung-jet-90-complete-review/",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Gadgets360",
@@ -505,7 +504,8 @@
     "media": "Chip.de",
     "note10": 8.0,
     "date": "27/03/2025",
-    "url": "https://www.chip.de/test/Dreame-Z30-im-Test_185789425.html"
+    "url": "https://www.chip.de/test/Dreame-Z30-im-Test_185789425.html",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Tech Advisor",
@@ -1037,9 +1037,12 @@
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.4,
     "date": "07/06/2024",
-    "url": "https://www.chip.de/test/Dreame-H12-Pro-im-Test_185311651.html"
+    "url": "https://www.chip.de/test/Dreame-H12-Pro-im-Test_185311651.html",
+    "avant": 8.0,
+    "corrige": "23/12/2026",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Mac Sources",
@@ -1181,6 +1184,22 @@
     "note10": null,
     "date": "24/03/2025",
     "url": "https://technplay.com/test-tineco-floor-one-s7-pro-un-menage-presque-sans-effort/"
+   },
+   {
+    "media": "Clubic",
+    "note10": 8.0,
+    "origine": "ajout",
+    "date": "21/03/2024",
+    "url": "https://www.clubic.com/test-produit-521377-test-tineco-floor-one-s7-pro.html",
+    "verifie": "23/12/2026"
+   },
+   {
+    "media": "Journal du Geek",
+    "note10": 9.0,
+    "origine": "ajout",
+    "date": "19/07/2024",
+    "url": "https://www.journaldugeek.com/test/test-du-tineco-floor-s7-pro-champion-de-la-maniabilite/",
+    "verifie": "23/12/2026"
    }
   ]
  },
@@ -1501,15 +1520,6 @@
    },
    {
     "media": "Journal du Geek",
-    "note10": 8.0,
-    "date": "22/05/2026",
-    "url": "https://www.journaldugeek.com/test/test-du-mova-lidax-ultra-1200-votre-jardin-merite-mieux-quun-robot-aveugle/",
-    "avant": 8.0,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
-   {
-    "media": "Journal du Geek",
     "note10": 9.0,
     "date": "04/10/2026",
     "url": "https://www.journaldugeek.com/test/test-mova-v70-ultra-complete-peut-on-encore-vraiment-innover-sur-un-robot-aspirateur/"
@@ -1527,7 +1537,8 @@
     "media": "Tom's Guide (FR)",
     "note10": 8.0,
     "date": "15/07/2026",
-    "url": "https://www.tomsguide.fr/test-mova-v70-ultra-complete-un-robot-aspirateur-qui-va-dans-tous-les-petits-coins/"
+    "url": "https://www.tomsguide.fr/test-mova-v70-ultra-complete-un-robot-aspirateur-qui-va-dans-tous-les-petits-coins/",
+    "verifie": "23/12/2026"
    },
    {
     "media": "TechRadar",
@@ -1619,6 +1630,30 @@
     "note10": null,
     "date": "28/09/2026",
     "url": "https://www.connect.de/testbericht/dji-romo-p2-test-3213594.html"
+   },
+   {
+    "media": "Clubic",
+    "note10": 9.0,
+    "origine": "ajout",
+    "date": "03/11/2026",
+    "url": "https://www.clubic.com/test-produit-636880-test-dji-romo-p2.html",
+    "verifie": "23/12/2026"
+   },
+   {
+    "media": "Labo Fnac",
+    "note10": 10.0,
+    "origine": "ajout",
+    "date": "08/11/2026",
+    "url": "https://leclaireur.fnac.com/test/700224-test-dji-romo-p2/",
+    "verifie": "23/12/2026"
+   },
+   {
+    "media": "Presse-citron",
+    "note10": 8.6,
+    "origine": "ajout",
+    "date": "16/11/2026",
+    "url": "https://www.presse-citron.net/dji-romo-p2-test/",
+    "verifie": "23/12/2026"
    }
   ]
  },
@@ -1684,9 +1719,12 @@
    },
    {
     "media": "Chip.de",
-    "note10": 8.0,
+    "note10": 8.6,
     "date": "13/05/2026",
-    "url": "https://www.chip.de/test-kaufberatung/haushalt-garten/narwal-flow-2-im-test_085b82f1-a4f4-4b5e-b28f-e6997cd1f7bd.html"
+    "url": "https://www.chip.de/test-kaufberatung/haushalt-garten/narwal-flow-2-im-test_085b82f1-a4f4-4b5e-b28f-e6997cd1f7bd.html",
+    "avant": 8.0,
+    "corrige": "23/12/2026",
+    "verifie": "23/12/2026"
    },
    {
     "media": "Journal du Geek",
@@ -1812,12 +1850,6 @@
     "note10": 8.0,
     "date": "26/05/2025",
     "url": "https://www.chip.de/test/roborock-saros-10r-im-test_339895"
-   },
-   {
-    "media": "tuttoteK",
-    "note10": 8.0,
-    "date": "27/05/2025",
-    "url": "https://www.tuttotek.it/elettronica/recensioni-elettronica/recensione-roborock-saros-10r-stile-e-tecnologia-da-vendere"
    },
    {
     "media": "RTings",
@@ -1992,6 +2024,21 @@
     "avant": null,
     "corrige": "20/11/2026",
     "verifie": "20/11/2026"
+   },
+   {
+    "media": "TechRadar",
+    "note10": null,
+    "origine": "ajout",
+    "date": "04/07/2026",
+    "url": "https://www.techradar.com/home/robot-vacuums/for-a-brand-that-made-robot-vacuums-accessible-my-faith-in-ecovacs-is-shaken-after-using-the-deebot-t90-pro-omni"
+   },
+   {
+    "media": "L&B Tech",
+    "note10": 6.7,
+    "origine": "ajout",
+    "date": "27/04/2026",
+    "url": "https://www.lbtechreviews.com/test/smart-home/ecovacs-deebot-t90-pro-omni",
+    "verifie": "23/12/2026"
    }
   ]
  },
@@ -2056,18 +2103,6 @@
     "note10": 9.0,
     "date": "15/02/2024",
     "url": "https://charlestech.fr/test-dreame-l10s-pro-ultra-heat/"
-   },
-   {
-    "media": "CNET France",
-    "note10": 8.0,
-    "date": "04/11/2022",
-    "url": "https://www.cnetfrance.fr/produits/test-dreame-l10s-pro-39948810.htm#xtor=RSS-2"
-   },
-   {
-    "media": "AndroidPit",
-    "note10": 8.0,
-    "date": "25/11/2022",
-    "url": "https://www.nextpit.fr/dreame-l10s-pro-test-complet"
    },
    {
     "media": "Tech Jio",
@@ -2189,12 +2224,6 @@
     "verifie": "20/11/2026"
    },
    {
-    "media": "Actualidad Gadget",
-    "note10": 8.0,
-    "date": "24/06/2022",
-    "url": "https://www.actualidadgadget.com/dreame-d10-plus-analisis-precio-caracteristicas/"
-   },
-   {
     "media": "AndroidPC.es",
     "note10": 8.0,
     "date": "27/06/2022",
@@ -2215,12 +2244,6 @@
     "avant": 8.0,
     "corrige": "20/11/2026",
     "verifie": "20/11/2026"
-   },
-   {
-    "media": "AndroidPit",
-    "note10": 7.0,
-    "date": "24/06/2022",
-    "url": "https://www.nextpit.fr/dreame-d10-plus-test-complet"
    },
    {
     "media": "Journal du Geek",

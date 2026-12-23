@@ -77,13 +77,11 @@
  },
  {
   "id": "dji-romo-p2",
-  "texte": "Avec 7 médias et une moyenne de 9/10, le DJI Romo P2 reçoit des avis plutôt contrastés : 10 pour FrAndroid, 8 pour AndroidWorld et Les Numériques. Entre ces deux pôles, TechTest, Basic Tutorials et Journal du Geek se placent dans la zone centrale, la médiane étant à 9. Les différences de barème entre rédactions expliquent en partie les 2 points d'écart observés.\n\nLes tests recensés saluent la cartographie et l'évitement d'obstacles, la puissance sur tapis épais et parquet, des jambes robotisées qui franchissent 8,5 cm et un bras oscillant qui lave sous les meubles. Ils notent un tarif premium, un design transparent qui ne fera pas l'unanimité et un assistant vocal indisponible dans certains pays au lancement.",
+  "texte": "Les tests du DJI Romo P2 convergent d'abord sur la navigation. Les Numériques décrit une cartographie rapide et fidèle dès le premier passage, un robot qui passe sous les chaises, derrière un rideau et le long des plinthes, et un châssis qui se soulève pour franchir des seuils jusqu'à 4 cm, non sans cogner parfois l'obstacle avant de le passer ou frôler un câble. Presse-citron juge lui aussi la détection des obstacles très réussie et note la compatibilité Matter, l'application DJI restant nécessaire pour les réglages avancés.\n\nSur le nettoyage, Clubic constate une aspiration très efficace sur sols durs et de bons résultats sur un tapis à poils longs, même si les débris enfouis dans les fibres ne partent pas tous. Les deux serpillières rondes viennent à bout des traces fraîches (huile, sauce, boue) en deux passages environ ; une tache de sauce très incrustée demande un nettoyage ciblé ou une finition à la main. Les Numériques mesure 50 dB(A) en mode normal et 57 dB(A) en boost.\n\nCôté réserves, Presse-citron relève une autonomie réelle en retrait des 180 minutes annoncées : il restait 35 % de batterie après 70 minutes de lavage et d'aspiration sur une cinquantaine de mètres carrés. Le magazine signale aussi le mode « Données locales », qui garde cartes et images sur le robot depuis la faille de sécurité corrigée par DJI.",
   "sources": [
-   "Frandroid",
-   "AndroidWorld",
    "Les Numériques",
-   "TechTest",
-   "Basic Tutorials"
+   "Clubic",
+   "Presse-citron"
   ]
  },
  {
@@ -110,13 +108,11 @@
  },
  {
   "id": "tineco-floor-one-s7-pro",
-  "texte": "Le Tineco Floor One S7 Pro cumule 7 notes comprises entre 6 et 9,5. La plus généreuse vient de TechTest, la plus sévère de Neozone ; la moyenne s'établit à 8,3/10. Au centre, Basic Tutorials, CharlesTech et Chip.de tranchent sans excès, autour d'une médiane de 8. L'écart entre les notes extrêmes est de 3,5 points.\n\nLes tests recensés citent une forte aspiration, le lavage à la serpillière, l'auto-propulsion qui rend le passage sans effort, plusieurs modes et une belle forme. Ils retiennent aussi un réservoir d'eau de 0,85 L, le réservoir d'eau sale à vider et rincer après chaque usage, une autonomie courte et un prix salé.",
+  "texte": "Les tests du Tineco Floor One S7 Pro s'accordent sur son efficacité. Tom's Guide (FR) l'a confronté à de la litière, du café moulu, de l'huile, du miel ou des poils de chat : l'appareil a toujours laissé un sol propre, quitte à passer en mode Max sur deux ou trois passages, seules les taches séchées résistant davantage. Clubic décrit un aspirateur laveur qui absorbe jus de fruits, œuf ou ketchup en quelques mouvements, sans laisser de trace.\n\nLa tête motorisée SmoothPower, qui accompagne le geste en avant comme en arrière, lui vaut le titre de « champion de la maniabilité » chez Journal du Geek ; Clubic rappelle toutefois ses 5,1 kg, pesants sur une longue séance, et une brosse de 25,6 cm qui ne passe pas dans les espaces étroits. Journal du Geek mesure une autonomie proche des 40 minutes annoncées en mode automatique et cite le lavage à l'eau jusqu'à 60 °C, avec électrolyse de l'eau propre.\n\nL'application Tineco Life est jugée soignée mais peu utile au quotidien par Tom's Guide (FR) comme par Journal du Geek, alors que l'assistant vocal, qui annonce le mode choisi et le moment de vider le bac, est apprécié.",
   "sources": [
-   "TechTest",
-   "Neozone",
-   "Basic Tutorials",
-   "CharlesTech",
-   "Chip.de"
+   "Tom's Guide (FR)",
+   "Clubic",
+   "Journal du Geek"
   ]
  },
  {
@@ -213,22 +209,21 @@
  },
  {
   "id": "ecovacs-deebot-t90-pro-omni",
-  "texte": "Les tests s'accordent sur le cœur du T90 Pro Omni : un rouleau de lavage de 27 cm rincé en continu à l'eau propre. Frandroid le juge excellent sur les sols durs et Journal du Geek n'y voit aucune trace sur parquet ni sur lames PVC. Le robot ne mesure qu'environ 9,5 cm de haut, ce qui l'aide à passer sous les meubles, et la recharge PowerBoost (10 % de batterie en trois minutes pendant le rinçage du rouleau) allonge les cycles : Clubic relève près de quatre heures d'autonomie.\n\nLes avis divergent sur l'intelligence embarquée. Frandroid et Journal du Geek décrivent une détection d'obstacles enfin au niveau, câbles mis à part ; Clubic trouve au contraire la navigation parfois chaotique et l'évitement trop prudent, et ImTest a vu un verre transparent poussé à plusieurs reprises. ImTest est aussi le plus sévère sur le nettoyage : bonne aspiration sur sol dur, mais des résidus après le lavage et sur tapis.\n\nAutres réserves : une application touffue et un assistant IA jugé superflu (Frandroid, Clubic), un bac de 250 mL qui multiplie les retours à la station, un manque de mordant sur tapis épais et des angles mal traités, la brosse latérale n'étant pas montée sur un bras extensible (Journal du Geek). Clubic critique aussi la qualité des plastiques. Pour un logement surtout en sols durs, c'est un laveur convaincant ; les tapis épais et les pièces encombrées restent ses points faibles.",
+  "texte": "Le Deebot T90 Pro Omni lave les sols avec une serpillière à rouleau rincée en continu. Clubic le trouve convaincant sur les taches du quotidien et retient une aspiration de 30 000 Pa très efficace ainsi qu'une grande autonomie, épaulée par la recharge PowerBoost : Journal du Geek précise que le robot récupère 10 % de batterie en trois minutes pendant le nettoyage du rouleau, ce qui évite les longues pauses sur les grandes surfaces.\n\nLes avis se séparent sur la navigation. Journal du Geek décrit un évitement précis des chaussures, câbles et jouets, une cartographie fiable et une application complète. Clubic parle au contraire de trajectoires parfois erratiques, d'une détection d'obstacles trop prudente et d'une application riche mais complexe, et L&B Tech a vu le robot perdre le fil, faire des détours et ne cartographier qu'une partie de deux pièces.\n\nAutres réserves : Journal du Geek regrette une brosse latérale non extensible qui laisse les angles imparfaits, quand L&B Tech trouve au contraire le nettoyage des bords efficace mais observe que les petites pattes de levage ne suffisent pas devant certains seuils. Clubic relève enfin des plastiques de qualité moyenne.",
   "sources": [
-   "Frandroid",
-   "Journal du Geek",
    "Clubic",
-   "ImTest"
+   "Journal du Geek",
+   "L&B Tech"
   ]
  },
  {
   "id": "dreame-x50-ultra-complete",
+  "texte": "Le Dreame X50 Ultra Complete se distingue par ses pattes qui le hissent sur les seuils : TechRadar l'a vu franchir des marches de 6 cm, et apprécie aussi sa tourelle qui se rétracte pour passer sous les meubles. Le site salue un nettoyage rigoureux le long des bords, un apprentissage rapide du logement et le lavage des serpillières à l'eau chaude dans la station.\n\nLabo Fnac juge l'aspiration puissante sur tous les types de tapis et le lavage des sols très propre, avec des fonctions utiles aux propriétaires d'animaux, une cartographie fiable, la gestion de plusieurs étages et une bonne autonomie ; seules les taches les plus incrustées résistent. Tom's Guide (US) confirme de très bons résultats sur sols durs, une navigation sûre et une station facile à entretenir.\n\nLes réserves varient selon les rédactions. Tom's Guide (US) trouve les performances sur moquette en retrait et l'aspiration moins forte que sur d'autres modèles haut de gamme de Dreame, alors que Labo Fnac s'en dit satisfait. TechRadar note une batterie qui se vide vite et une reconnaissance d'objets inégale : le robot n'a pas repéré une fausse déjection d'animal pendant son essai.",
   "sources": [
-   "Presse-citron",
-   "Chip.de",
-   "Tech Advisor"
-  ],
-  "texte": "Le X50 Ultra Complete se distingue par ses pattes motorisées qui le hissent sur les seuils. Presse-citron mesure 42 mm en une fois et jusqu'à 60 mm sur un double seuil, Tech Advisor obtient 4,2 cm sur une marche et 6 cm en marches enchaînées, et Chip.de retient lui aussi 42 mm. Sa tourelle LiDAR escamotable lui permet en outre de se glisser sous des meubles bas.\n\nSur le nettoyage, les trois tests sont élogieux. Chip.de mesure 76,4 % de poussière ramassée au réglage maximal et juge le lavage très bon sur les taches du quotidien ; Tech Advisor décrit un robot qui aspire et lave bien en demandant très peu d'interventions. La station rince les serpillières à 80 °C, les sèche et traite l'eau aux UV. Presse-citron nuance : face aux taches tenaces, il peine davantage que les modèles à serpillière vibrante.\n\nLes reproches se recoupent. La détection d'obstacles reste perfectible : Chip.de l'a vu emporter des briques Lego et Tech Advisor signale des câbles encore gênants. Le robot prend son temps, l'autonomie est jugée courte (environ 89 minutes au maximum chez Chip.de) et la détection des tapis dans l'application manque de fiabilité selon Tech Advisor. La station est encombrante. Un modèle pour qui veut automatiser au maximum un logement à seuils, en acceptant des cycles assez longs."
+   "TechRadar",
+   "Labo Fnac",
+   "Tom's Guide (US)"
+  ]
  },
  {
   "id": "roborock-qrevo-s-pro",
@@ -241,11 +236,11 @@
  },
  {
   "id": "dreame-l10s-ultra",
+  "texte": "Les tests du Dreame L10s Ultra, la version d'origine sortie en 2022, saluent d'abord sa base, qui vide le robot, remplit son réservoir et lave ses serpillières. Les Numériques la juge très complète et relève une navigation sans faute, une bonne couverture des surfaces et une autonomie de 3 h 16 en puissance standard (2 h 01 au maximum), mais près de 4 h 40 pour une recharge complète.\n\nJournal du Geek décrit un robot méticuleux dans les coins, qui contourne pieds de chaises et gamelles des animaux et reconnaît les tapis pour lever ses patins et passer en aspiration turbo ; seuls les câbles l'arrêtent, au point de s'y emmêler. Frandroid met en avant une aspiration efficace, une cartographie et une détection fiables, un système auto-nettoyant efficace et la compatibilité avec les assistants domestiques.\n\nLe lavage reste le point faible : Les Numériques le trouve décevant et note une brosse latérale qui éjecte des débris ; Frandroid le dit perfectible, cite un entretien régulier et réserve le robot aux grands logements à sols durs, la base occupant beaucoup de place. Sur tapis, Les Numériques mesure 82 % de grains ramassés en mode standard et 88,8 % en boost.",
   "sources": [
    "Les Numériques",
-   "L&B Tech",
-   "Notebookcheck"
-  ],
-  "texte": "Cette fiche réunit des tests de trois générations du L10s Ultra : la version d'origine de 2022, la Gen 2 et la Gen 3. Elles partagent le principe d'une station qui vide le robot, remplit son réservoir et lave ses serpillières, mais l'aspiration a beaucoup progressé, de 5 300 Pa à l'origine à 10 000 Pa pour la Gen 2 et 25 000 Pa pour la Gen 3.\n\nSur la première version, Les Numériques salue une base très complète, une navigation sans faute et une bonne aspiration (environ 95 % des grains ramassés sur moquette fine), avec 3 h 16 d'autonomie en mode standard ; le lavage déçoit et la brosse latérale éjecte des débris. L&B Tech recommande la Gen 2 aux familles : aspiration efficace, obstacles bien contournés, seuils franchis jusqu'à 20 mm, mais une station volumineuse et un robot bruyant à pleine puissance, pendant la vidange et pendant le séchage.\n\nNotebookcheck juge la Gen 3 solide plutôt que brillante : forte aspiration adaptée aux tapis, nettoyage jusqu'aux bords, application réussie, mais de petits obstacles mal détectés, pas de lavage des serpillières à l'eau chaude et des seuils limités à 2 cm. Les qualités et défauts relevés varient donc selon la version : vérifiez la génération proposée par le marchand avant d'acheter."
+   "Journal du Geek",
+   "Frandroid"
+  ]
  }
 ]
