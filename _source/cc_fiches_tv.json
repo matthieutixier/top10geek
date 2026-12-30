@@ -81,6 +81,22 @@
     "origine": "inline",
     "date": "02/01/2026",
     "url": "https://www.trustedreviews.com/reviews/lg-oled65g5"
+   },
+   {
+    "media": "Clubic",
+    "note10": 9.0,
+    "origine": "ajout",
+    "date": "30/05/2025",
+    "url": "https://www.clubic.com/test-produit-566370-test-lg-oled-g5-evo.html",
+    "verifie": "30/12/2026"
+   },
+   {
+    "media": "Labo Fnac",
+    "note10": 10.0,
+    "origine": "ajout",
+    "date": "03/04/2025",
+    "url": "https://leclaireur.fnac.com/test/585669-test-labo-lg-oled65g55lw-g5-tout-simplement-le-meilleur-televiseur-aujourdhui/",
+    "verifie": "30/12/2026"
    }
   ],
   "pros": [
@@ -331,6 +347,30 @@
     "date": "04/02/2026",
     "url": "https://www.ign.com/articles/samsung-qn90f-review",
     "verifie": "20/11/2026"
+   },
+   {
+    "media": "What Hi-Fi?",
+    "note10": 10.0,
+    "origine": "ajout",
+    "date": "06/10/2025",
+    "url": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-qn90f-qe65qn90f",
+    "verifie": "30/12/2026"
+   },
+   {
+    "media": "Tom's Guide",
+    "note10": 8.0,
+    "origine": "ajout",
+    "date": "11/11/2025",
+    "url": "https://www.tomsguide.com/tvs/qled-tvs/samsung-qn90f-neo-qled-tv-review",
+    "verifie": "30/12/2026"
+   },
+   {
+    "media": "Expert Reviews",
+    "note10": 10.0,
+    "origine": "ajout",
+    "date": "27/03/2025",
+    "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/samsung-qn90f-review",
+    "verifie": "30/12/2026"
    }
   ],
   "pros": [
@@ -477,16 +517,6 @@
  "LG QNED85": {
   "source": "https://www.commentchoisir.fr/test-LG_QNED85.htm",
   "tests": [
-   {
-    "media": "RTings",
-    "note10": 7.2,
-    "origine": "inline",
-    "date": "12/11/2024",
-    "url": "https://www.rtings.com/tv/reviews/lg/qned85t",
-    "avant": 7.2,
-    "corrige": "20/11/2026",
-    "verifie": "20/11/2026"
-   },
    {
     "media": "RTings",
     "note10": null,

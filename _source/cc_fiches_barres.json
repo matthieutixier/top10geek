@@ -134,6 +134,30 @@
     "avant": null,
     "corrige": "20/11/2026",
     "verifie": "20/11/2026"
+   },
+   {
+    "media": "What Hi-Fi?",
+    "note10": 8.0,
+    "origine": "ajout",
+    "date": "22/12/2025",
+    "url": "https://www.whathifi.com/tv-home-cinema/soundbars/samsung-hw-qs700f",
+    "verifie": "30/12/2026"
+   },
+   {
+    "media": "TechRadar",
+    "note10": 9.0,
+    "origine": "ajout",
+    "date": "15/06/2025",
+    "url": "https://www.techradar.com/televisions/samsung-hw-qs700f-review",
+    "verifie": "30/12/2026"
+   },
+   {
+    "media": "Engadget",
+    "note10": 8.4,
+    "origine": "ajout",
+    "date": "10/07/2025",
+    "url": "https://www.engadget.com/home/home-theater/samsung-hw-qs700f-soundbar-review-sophisticated-design-automatic-adjustments-180035549.html",
+    "verifie": "30/12/2026"
    }
   ],
   "pros": [

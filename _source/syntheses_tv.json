@@ -2,21 +2,24 @@
  {
   "id": "lg-oled-g5",
   "sources": [
+   "Clubic",
    "TechRadar",
    "01net",
-   "What Hi-Fi?"
+   "What Hi-Fi?",
+   "Labo Fnac"
   ],
-  "texte": "Les trois tests lus portent sur la version 65 pouces, pas sur le 55 pouces de cette fiche ; What Hi-Fi? précise que le 55 pouces reçoit bien la nouvelle dalle Primary RGB Tandem, contrairement aux 48 et 97 pouces. La luminosité revient dans chaque test : TechRadar mesure 2 268 nits sur une fenêtre de 10 % en mode Filmmaker et 01net 2 340 cd/m², assez pour regarder dans une pièce éclairée sans perdre les détails sombres. Côté couleurs, TechRadar relève un Delta-E moyen de 1,2 et 01net de 3,46 en réglage d'usine, ce dernier signalant aussi un léger banding sur certains dégradés sombres.\n\nPour le jeu, les quatre ports HDMI 2.1 acceptent la 4K à 165 Hz avec VRR, G-Sync et FreeSync Premium, et TechRadar mesure 9,2 ms de latence en mode Boost. La postérisation en Dolby Vision diffusé en streaming, constatée au lancement, a été corrigée par une mise à jour logicielle selon What Hi-Fi?.\n\nLe son 4.2 de 60 W déçoit davantage : dialogues ternes dans les films pour What Hi-Fi?, manque de basses profondes pour 01net, et les deux conseillent d'ajouter une barre de son. Il faut aussi composer avec l'absence de HDR10+ et de DTS, une bannière publicitaire en haut de l'accueil webOS et une télécommande privée de touche de sélection des entrées."
+  "texte": "Les tests lus portent sur le 65 pouces, mais Clubic précise que ses mesures valent aussi pour le 55 pouces de cette fiche, doté de la nouvelle dalle Primary RGB Tandem, contrairement aux 48 et 97 pouces restés en W-OLED ; What Hi-Fi? fait le même constat. Le pic sur une fenêtre de 10 % atteint 2 476 cd/m² chez Clubic, 2 340 cd/m² chez 01net et 2 268 nits chez TechRadar, soit plus de 55 % de mieux que le G4 selon Clubic. En mode Filmmaker, Clubic mesure un Delta E moyen de 1,36 en SDR et 0,62 en HDR, quand 01net relève 3,46 et un léger banding dans certains dégradés sombres ; le Labo Fnac décrit un signal restitué sans dégradation.\n\nL'écran reste brillant : Clubic trouve les reflets bien contenus, sans l'effet d'un filtre mat. Les quatre HDMI 2.1 gèrent la 4K à 120 Hz et plus avec VRR, G-Sync et FreeSync Premium, avec une latence très faible selon Clubic et TechRadar. What Hi-Fi? signale qu'une mise à jour a corrigé la postérisation du Dolby Vision en streaming ; le HDR10+ manque toujours.\n\nLe son 4.2 ne suit pas : manque de punch pour Clubic, dialogues ternes pour What Hi-Fi?, simple appoint pour le Labo Fnac, qui conseille un système home cinéma. Clubic regrette aussi la télécommande non rétroéclairée et les publicités imposées avant certains jeux de webOS."
  },
  {
   "id": "samsung-qn90f-50",
   "sources": [
-   "TechRadar",
-   "RTings",
+   "What Hi-Fi?",
+   "Expert Reviews",
    "Les Numériques",
-   "Clubic"
+   "Clubic",
+   "RTings"
   ],
-  "texte": "Aucun des tests lus ne porte sur le 50 pouces : Les Numériques, Clubic et TechRadar ont mesuré un 65 pouces, RTings un 75 pouces. RTings précise que le 50\" se passe du traitement Neo Quantum HDR+ des grandes tailles, qu'il sera donc probablement moins lumineux et moins coloré, et qu'il n'a qu'un son 2.2 de 40 W. Clubic ajoute qu'il conserve une dalle 120 Hz, sans les fréquences supérieures réservées aux versions de 55 pouces et plus.\n\nSur ces grands modèles, le filtre antireflet convainc les quatre rédactions : Les Numériques mesure une réflectance de 8 %, et TechRadar n'a constaté aucun reflet sous l'éclairage de sa pièce. Le pic HDR sur fenêtre de 10 % atteint 2 630 cd/m² chez Les Numériques et 2 672 cd/m² chez Clubic, et la latence en jeu tourne autour de 10 ms. En revanche, RTings trouve les couleurs plus ternes en pièce très éclairée, et Clubic note des noirs un peu moins profonds face à un reflet direct.\n\nLes angles de vision divisent : Les Numériques les juge limités, avec des halos très visibles de côté, quand Clubic, TechRadar et RTings les trouvent larges pour un écran LCD. RTings relève aussi davantage de blooming en mode Jeu. Le Dolby Vision manque toujours, et Les Numériques décrit un son plat et pauvre en graves : prévoyez une barre de son si l'audio compte pour vous."
+  "texte": "Aucun des tests lus ne porte sur le 50 pouces : What Hi-Fi?, Expert Reviews, Les Numériques et Clubic ont mesuré un 65 pouces. RTings, qui a testé un 75 pouces, prévient que le 50\" se passe du traitement Neo Quantum HDR+ des grandes tailles et n'a qu'un son 2.2 de 40 W ; Clubic ajoute qu'il reste limité à 120 Hz.\n\nSur son 65 pouces, What Hi-Fi? compte 720 zones de rétroéclairage et constate que les halos autour des objets lumineux ont presque disparu, sans que ces objets soient assombris. Le filtre antireflet convainc partout : Les Numériques mesure une réflectance de 8 %, et Expert Reviews relève près de 2 500 cd/m² sur une fenêtre HDR de 10 % en mode Filmmaker. What Hi-Fi? et Expert Reviews conseillent tous deux de remonter le réglage Shadow Detail pour ne pas perdre les détails sombres, le premier trouvant aussi les couleurs HDR un peu désaturées en Filmmaker.\n\nLes angles de vision divisent : Les Numériques les juge limités, avec des halos visibles de côté, et Expert Reviews déconseille de regarder le HDR de biais, alors que Clubic et RTings les trouvent larges pour un LCD. En jeu, What Hi-Fi? mesure 9,8 ms en 60 Hz. Pas de Dolby Vision ni de boîtier One Connect, et le son Atmos paraît d'abord étriqué selon What Hi-Fi?, Les Numériques le décrivant plat : prévoyez une barre de son."
  },
  {
   "id": "sony-bravia-3-55",
@@ -101,12 +104,13 @@
  {
   "id": "samsung-s90f-65",
   "sources": [
-   "Labo Fnac",
+   "TechRadar",
+   "T3",
    "Frandroid",
    "PhonAndroid",
    "RTings"
   ],
-  "texte": "Les quatre tests lus portent sur le 65 pouces, et ce détail compte : selon Frandroid et PhonAndroid, c'est la seule diagonale de la série dotée d'une dalle QD-OLED, les autres tailles recevant une dalle W-OLED. Leurs constats ne valent donc pas pour les autres formats. En mode Filmmaker, Frandroid a mesuré un Delta E moyen de 1,39 en SDR et 1,33 en HDR, un pic de 1 493 cd/m² sur 10 % de l'écran et 291 cd/m² en plein écran. Le Labo Fnac relève une dalle uniforme, des angles de vision larges et des couleurs justes, mais une échelle de gris un peu hésitante.\n\nPhonAndroid prévient que le mode d'optimisation IA actif par défaut modifie les couleurs : passez en Filmmaker. Ni Dolby Vision ni DTS, rappelle RTings. La dalle brillante, sans le filtre antireflet du S95F, divise : Frandroid la juge nettement sensible aux reflets et la conseille pour une pièce sombre, quand PhonAndroid et RTings trouvent les reflets bien contenus ; RTings note que les noirs tirent vers le gris en pièce éclairée.\n\nPour le jeu, les quatre HDMI 2.1 gèrent la 4K à 144 Hz, le VRR et l'ALLM, avec 9,3 ms de retard mesurés par Frandroid. Le son 2.1 de 40 W suffit pour la télévision selon PhonAndroid, Frandroid le trouvant court en basses dans l'action. PhonAndroid regrette la télécommande non rétroéclairée, le compte Samsung obligatoire, la publicité dans Tizen et la prise de contrôle forcée des appareils HDMI."
+  "texte": "TechRadar et Frandroid insistent sur ce point : seule la version 65 pouces de cette fiche reçoit à coup sûr une dalle QD-OLED, d'autres diagonales passant à une dalle W-OLED ; T3, qui l'a aussi testée en 65 pouces, le pense sans que Samsung le confirme. TechRadar mesure environ 1 500 nits sur une fenêtre de 10 %, près de 50 % de plus que le S90D, un chiffre proche des 1 493 cd/m² relevés par Frandroid, qui note aussi un Delta E moyen de 1,39 en SDR en mode Filmmaker.\n\nCe mode divise : T3 le trouve toujours trop sombre et juge le mode IA beaucoup trop lumineux, quand PhonAndroid conseille de quitter l'optimisation IA activée par défaut. Les reflets partagent aussi les rédactions : Frandroid réserve cet écran brillant aux pièces sombres, alors que TechRadar et T3 les trouvent rarement gênants dans un salon ordinaire ; RTings voit les noirs tirer vers le gris en pièce éclairée. Ni Dolby Vision ni DTS.\n\nLes quatre HDMI 2.1 acceptent la 4K à 144 Hz avec VRR, FreeSync Premium Pro et G-Sync, et TechRadar relève un temps de réponse parmi les plus courts qu'il ait mesurés. Le son manque de grave pour T3 comme pour Frandroid : une barre de son reste conseillée. PhonAndroid regrette encore la télécommande non rétroéclairée, le compte Samsung obligatoire et la publicité dans Tizen."
  },
  {
   "id": "samsung-qn80f-65",
@@ -168,15 +172,16 @@
    "SoundGuys",
    "RTings"
   ],
-  "texte": "Avec deux tweeters orientés vers le plafond et quatre woofers, la Beam Ultra passe à une configuration 7.1.2. Les Numériques relève une extension jusqu'à 45 Hz environ, rare pour ce gabarit, mais trouve le grave un peu ronronnant en sortie de boîte. 01net, qui l'a testée dans une pièce d'un peu moins de 30 m², juge qu'elle se passe de caisson dans un salon moyen, et SoundGuys arrive à la même conclusion dans un appartement. RTings nuance : le grave profond reste en deçà des modèles livrés avec caisson.\n\nLa scène latérale déborde largement de la barre, alors que la hauteur Atmos demeure modeste selon trois des tests. Les voix ressortent nettement grâce au canal central et à l'amélioration des dialogues réglable sur quatre niveaux, même si Les Numériques les a parfois trouvées couvertes par les basses dans les scènes chargées, et RTings un peu artificielles en Atmos. En musique, 01net et RTings décrivent un rendu centré sur les médiums, aux aigus légèrement en retrait.\n\nVérifiez que votre téléviseur dispose d'une prise HDMI eARC : la barre n'a ni entrée HDMI pour faire passer une console, ni télécommande, ne décode pas le DTS:X et ne gère pas Alexa. L'adaptateur optique n'est plus fourni."
+  "texte": "RTings décrit la Beam Ultra comme une barre autonome 5.1.2, avec deux haut-parleurs orientés vers le plafond. Les Numériques relève une extension jusqu'à 45 Hz environ, rare pour ce gabarit, mais trouve le grave un peu ronronnant en sortie de boîte. 01net, qui l'a testée dans une pièce d'un peu moins de 30 m², juge qu'elle se passe de caisson dans un salon moyen, et SoundGuys arrive à la même conclusion dans un appartement. RTings nuance : le grave profond reste en deçà des modèles livrés avec caisson, même si les scènes d'action gardent du punch.\n\nLa scène latérale déborde largement de la barre, alors que la hauteur Atmos demeure modeste selon trois des tests. Les voix ressortent nettement grâce au canal central et au mode d'amélioration des dialogues, même si Les Numériques les a parfois trouvées couvertes par les basses dans les scènes chargées, et RTings un peu artificielles en Atmos. En musique, 01net et RTings décrivent un rendu centré sur les médiums, aux aigus légèrement en retrait.\n\nVérifiez que votre téléviseur dispose d'une prise HDMI eARC : la barre n'a ni entrée HDMI pour faire passer une console, ni télécommande ; le DTS:X est ramené au DTS selon RTings, et Alexa n'est pas pris en charge. L'adaptateur optique n'est plus fourni."
  },
  {
   "id": "samsung-hw-qs700f",
-  "texte": "Cette barre 3.1.2 à caisson sans fil compact convainc RTings, Chip.de et TechAeris par ses dialogues : le canal central rend les voix présentes, et le mode d'amplification des voix est salué par Chip.de. Les basses du petit caisson sont jugées fortes et sans saturation, et RTings note qu'elle monte haut avec peu de compression.\n\nL'effet Dolby Atmos laisse plus mitigé. Chip.de le trouve correct sans égaler un vrai système surround, et RTings le juge peu enveloppant, avec une scène stéréo étroite et des aigus atténués à corriger à l'égaliseur. Faute d'enceintes arrière, le contenu 5.1 est ramené en stéréo. Son format convertible, posé à plat ou fixé au mur, adapte la diffusion à l'orientation, ce que relèvent les trois médias.\n\nTechAeris regrette un passage vidéo limité à la 4K à 60 Hz, gênant pour les joueurs. Le calibrage à la pièce exige un téléviseur Samsung compatible selon RTings, mais TechAeris l'a utilisée sans souci avec d'autres marques. Chip.de et les deux autres médias se contredisent sur Chromecast, absent pour le premier, présent pour RTings et TechAeris. Elle convient à qui veut surtout mieux comprendre les dialogues à la télévision, sans installation multi-enceintes.",
+  "texte": "Cette barre 3.1.2 livrée avec un caisson sans fil se distingue par son système Convertible Fit : un gyroscope détecte si elle est posée ou fixée au mur et inverse le rôle des haut-parleurs avant et verticaux. Engadget n'a pas perçu de grande différence entre les deux positions ; TechRadar trouve la musique un peu plus ouverte au mur, mais l'Atmos moins étendu en hauteur dans cette position.\n\nLes voix ressortent nettement pour What Hi-Fi? et Engadget, qui les trouve parfois trop en avant en musique, alors que TechRadar juge le canal central un peu étouffé quand la barre est posée sur un meuble. Le petit caisson apporte des basses puissantes selon les trois rédactions. L'Atmos divise davantage : TechRadar salue un placement précis des effets, quand What Hi-Fi? décrit une scène à peine plus large que l'écran et un équilibre un peu criard qui fatigue à la longue ; Engadget et RTings la jugent moins enveloppante qu'une barre à plus de canaux.\n\nPlusieurs fonctions supposent un téléviseur Samsung récent, rappelle Engadget : calibrage SpaceFit Sound Pro, Q-Symphony et Dolby Atmos sans fil. Le passage vidéo est limité à la 4K à 60 Hz selon Engadget, alors que la fiche technique de TechRadar annonce 120 Hz : vérifiez ce point si vous comptez y brancher une console.",
   "sources": [
-   "RTings",
-   "Chip.de",
-   "TechAeris"
+   "What Hi-Fi?",
+   "TechRadar",
+   "Engadget",
+   "RTings"
   ]
  },
  {
