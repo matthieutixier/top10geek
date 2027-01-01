@@ -1,7 +1,7 @@
 {
 "": {
-"d": "2026-12-30",
-"h": "41b170bd41a4"
+"d": "2027-01-01",
+"h": "10fa7e309688"
 },
 "a-propos": {
 "d": "2026-10-30",
@@ -24,8 +24,8 @@
 "h": "2ca19a885953"
 },
 "aspirateur-robot/dreame-aqua10-ultra/": {
-"d": "2026-12-30",
-"h": "bd170cd91ad4"
+"d": "2027-01-01",
+"h": "9e695fd136fa"
 },
 "aspirateur-robot/dreame-d10-plus-gen-2/": {
 "d": "2026-12-30",
@@ -36,24 +36,24 @@
 "h": "a791e9919a32"
 },
 "aspirateur-robot/dreame-h14/": {
-"d": "2026-12-30",
-"h": "c42a01b43d25"
+"d": "2027-01-01",
+"h": "8adc7afc6062"
 },
 "aspirateur-robot/dreame-h15-pro/": {
-"d": "2026-12-30",
-"h": "cf3f4e1278c2"
+"d": "2027-01-01",
+"h": "c2764204e381"
 },
 "aspirateur-robot/dreame-l10s-pro-gen-3/": {
 "d": "2026-12-30",
 "h": "a645b72d4f1b"
 },
 "aspirateur-robot/dreame-l10s-ultra/": {
-"d": "2026-12-30",
-"h": "fe67dc93639c"
+"d": "2027-01-01",
+"h": "ab6d11dc11a7"
 },
 "aspirateur-robot/dreame-l40-ultra/": {
-"d": "2026-12-30",
-"h": "374939b9f390"
+"d": "2027-01-01",
+"h": "5d2cd44d9e28"
 },
 "aspirateur-robot/dreame-r20/": {
 "d": "2026-12-30",
@@ -172,8 +172,8 @@
 "h": "5d9b53c4e8b4"
 },
 "audio/apple-airpods-4-anc/": {
-"d": "2026-12-30",
-"h": "467361b24353"
+"d": "2027-01-01",
+"h": "e71f843f4fb6"
 },
 "audio/apple-airpods-max-2/": {
 "d": "2026-12-09",
@@ -244,12 +244,12 @@
 "h": "68eced5425a0"
 },
 "audio/jbl-go-5/": {
-"d": "2026-12-30",
-"h": "04ebbf1c55b3"
+"d": "2027-01-01",
+"h": "0efaeded3642"
 },
 "audio/jbl-grip/": {
-"d": "2026-12-30",
-"h": "cae8d13e840a"
+"d": "2027-01-01",
+"h": "597422aaac99"
 },
 "audio/jbl-live-780nc/": {
 "d": "2026-12-14",
@@ -376,8 +376,8 @@
 "h": "8cd43d4280fc"
 },
 "black-friday/": {
-"d": "2026-12-30",
-"h": "59a589c8de22"
+"d": "2027-01-01",
+"h": "279b4ec58873"
 },
 "ecran-pc/": {
 "d": "2026-12-25",
@@ -504,76 +504,88 @@
 "h": "bba2552ec940"
 },
 "etude-notes-presse/": {
-"d": "2026-12-30",
-"h": "31201c923ab2"
+"d": "2027-01-01",
+"h": "4ea47a23e290"
 },
 "imprimante/": {
-"d": "2026-12-30",
-"h": "f7a9ea223977"
+"d": "2027-01-01",
+"h": "768982cc692d"
+},
+"imprimante/brother-mfc-l3760cdw/": {
+"d": "2027-01-01",
+"h": "0199b54b58fb"
 },
 "imprimante/canon-pixma-ts7550i/": {
-"d": "2026-12-30",
-"h": "897c7513e87d"
+"d": "2027-01-01",
+"h": "77597c50dadc"
 },
 "imprimante/canon-selphy-cp1500/": {
-"d": "2026-12-30",
-"h": "73dcd91bcb58"
+"d": "2027-01-01",
+"h": "c7234434c20d"
 },
 "imprimante/canon-selphy-qx20/": {
-"d": "2026-12-30",
-"h": "1a75c4818253"
+"d": "2027-01-01",
+"h": "94118aadf147"
 },
 "imprimante/epson-ecotank-et-2856/": {
-"d": "2026-12-30",
-"h": "2660315a80cb"
+"d": "2027-01-01",
+"h": "4075efb2e906"
+},
+"imprimante/epson-ecotank-et-3950/": {
+"d": "2027-01-01",
+"h": "4012700c02ac"
 },
 "imprimante/epson-ecotank-et-4856/": {
-"d": "2026-12-30",
-"h": "5b16f30287d9"
+"d": "2027-01-01",
+"h": "bd5c62c677b0"
 },
 "imprimante/epson-ecotank-photo-et-8550/": {
-"d": "2026-12-30",
-"h": "5cf578a0621a"
+"d": "2027-01-01",
+"h": "a2e42275c90b"
 },
 "imprimante/fujifilm-instax-link-wide/": {
-"d": "2026-12-30",
-"h": "03b3bb3f161e"
+"d": "2027-01-01",
+"h": "a62aa4c32096"
+},
+"imprimante/fujifilm-instax-mini-link-3/": {
+"d": "2027-01-01",
+"h": "ad9ee5a1f803"
 },
 "imprimante/kodak-step/": {
-"d": "2026-12-30",
-"h": "27231169afed"
+"d": "2027-01-01",
+"h": "5a5ee3ba33fe"
 },
 "imprimante/laser-couleur/": {
-"d": "2026-12-30",
-"h": "42e1f23f05dc"
+"d": "2027-01-01",
+"h": "69f167b87575"
 },
 "imprimante/laser-noir-et-blanc/": {
-"d": "2026-12-30",
-"h": "3cdba01452df"
+"d": "2027-01-01",
+"h": "6f630cfed3b4"
 },
 "imprimante/petit-prix/": {
-"d": "2026-12-30",
-"h": "0aac19792dae"
+"d": "2027-01-01",
+"h": "7e30c5e46a95"
 },
 "imprimante/photo/": {
-"d": "2026-12-30",
-"h": "34a22ec04f53"
+"d": "2027-01-01",
+"h": "e4c134cb6a13"
 },
 "imprimante/reservoir/": {
-"d": "2026-12-30",
-"h": "b9d405a8b581"
+"d": "2027-01-01",
+"h": "5c7f3ef56af4"
 },
 "imprimante/xerox-c320/": {
-"d": "2026-12-30",
-"h": "e942b7cba676"
+"d": "2027-01-01",
+"h": "aabae22a8fc3"
 },
 "mentions-legales": {
 "d": "2026-10-30",
 "h": "3bb8f8bf5af3"
 },
 "methode": {
-"d": "2026-12-30",
-"h": "3eab77d889c0"
+"d": "2027-01-01",
+"h": "5e6d8fb09beb"
 },
 "ordinateur-de-bureau/": {
 "d": "2026-12-14",
@@ -824,8 +836,8 @@
 "h": "6e01ac836991"
 },
 "pc-portable/lenovo-ideapad-slim-3/": {
-"d": "2026-12-30",
-"h": "4e67759ddc58"
+"d": "2027-01-01",
+"h": "3c6deb603d5e"
 },
 "pc-portable/lenovo-ideapad-slim-3x-15/": {
 "d": "2026-12-20",
